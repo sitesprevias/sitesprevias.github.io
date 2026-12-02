@@ -54,8 +54,19 @@
     "lina-estetica": "2026-12-04T20:00:00-03:00",
     "petalas-esmalteria": "2026-12-04T20:00:00-03:00",
     // empresa de crédito (protótipo): ajustar pra envio + 72h quando mandar
-    "mr-promotora-de-credito": "2026-12-05T20:00:00-03:00"
+    "mr-promotora-de-credito": "2026-12-05T20:00:00-03:00",
     // euro-barber: em negociação, não expira
+    // lote 02/12 (Gama e Sobradinho): enviadas 02/12 à tarde, 72h
+    "studio-ketlyn-boaventura": "2026-12-05T16:00:00-03:00",
+    "studio-jessika-torres": "2026-12-05T16:00:00-03:00",
+    "espaco-gama-unhas-e-estetica": "2026-12-05T16:00:00-03:00",
+    "salao-maranata": "2026-12-05T16:00:00-03:00",
+    "studio-dio-fernandes": "2026-12-05T16:00:00-03:00",
+    "barbearia-ewerton-sousa": "2026-12-05T16:00:00-03:00",
+    "barbearia-miragem": "2026-12-05T16:00:00-03:00",
+    "barbearia-espaco-rota-020": "2026-12-05T16:00:00-03:00",
+    "talison-barbearia": "2026-12-05T16:00:00-03:00",
+    "barbearia-mineiro": "2026-12-05T16:00:00-03:00",
   };
 
   var partes = location.pathname.split("/").filter(Boolean);

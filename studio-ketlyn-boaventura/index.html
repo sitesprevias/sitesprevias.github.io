@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script src="../expira.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio Ketlyn Boaventura · Cílios e sobrancelhas em Gama</title>
+<meta name="description" content="Studio Ketlyn Boaventura, cílios e sobrancelhas em Gama (Brasília). Nota 5,0 no Google. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#1a0f15">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Studio Ketlyn Boaventura · Cílios e sobrancelhas em Gama">
+<meta property="og:description" content="Studio Ketlyn Boaventura, cílios e sobrancelhas em Gama (Brasília). Nota 5,0 no Google. Agende pelo WhatsApp.">
+<meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qd5qRnKBAV3gpHfXmkJ6DRDB_BjqMV4uAzy8qguyOrRnHYUCMi9Gb2xXixvdgKK9V2Nw3colDkkdujzdItr7C0W2qpqb3_xkPU8eLIzsZJQA1P9uzWJAqoz7InvNxF5zfsTH5Now=w1200-h630-k-no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   personalize aqui as cores e fontes
+   ========================================================= */
+:root{
+  --verde-900:#120a0e;   /* fundo mais escuro */
+  --verde-800:#1a0f15;   /* fundo principal (verde garrafa da logo) */
+  --verde-700:#26161f;   /* cor exata do fundo da logo */
+  --verde-600:#3a2030;   /* parede do salão */
+  --creme:#fbf0f3;       /* letras da logo */
+  --creme-2:rgba(251,240,243,.82);
+  --cobre:#d98fa6;       /* bigode da logo */
+  --cobre-2:#f2b8c8;
+  --madeira:#6b3f22;
+  --linha:rgba(251,240,243,.12);
+  --texto-suave:rgba(251,240,243,.72);
+  --radius:18px;
+  --serif:"Playfair Display", Georgia, serif;
+  --sans:"Manrope", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --gutter:clamp(16px,5vw,48px);
+  --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--verde-800);color:var(--creme);font-family:var(--sans);font-size:16px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+::selection{background:var(--cobre);color:var(--verde-900)}
+
+/* granulado sutil por cima de tudo */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.06;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- tipografia ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--cobre-2);font-weight:700}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
+.eyebrow.left::after{display:none}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,6.5vw,3.4rem);margin:14px 0 16px}
+h2 em,h1 em{font-style:italic;color:var(--cobre-2);font-weight:500}
+.lead{color:var(--texto-suave);font-size:1.05rem;max-width:56ch}
+section{position:relative;padding:clamp(72px,12vw,128px) 0}
+.center{text-align:center}.center .lead{margin:0 auto}
+
+/* ---------- botões ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:999px;font-weight:800;font-size:.98rem;letter-spacing:.01em;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s;min-height:54px;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-zap{background:linear-gradient(135deg,var(--cobre-2),var(--cobre));color:#1a1108;box-shadow:0 10px 30px -10px rgba(242,184,200,.65),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-zap:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(242,184,200,.8),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-ghost{border:1px solid rgba(251,240,243,.35);color:var(--creme);backdrop-filter:blur(6px);background:rgba(18,10,14,.25)}
+.btn-ghost:hover{background:rgba(251,240,243,.1);transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.pulse{position:relative}
+.pulse::after{content:"";position:absolute;inset:-4px;border-radius:inherit;border:2px solid var(--cobre-2);opacity:0;animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{opacity:.7;transform:scale(.96)}100%{opacity:0;transform:scale(1.12)}}
+
+/* ---------- header ---------- */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,backdrop-filter .35s,border-color .35s;border-bottom:1px solid transparent}
+.top.solid{background:rgba(18,10,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--linha)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{height:40px;width:auto;border-radius:8px}
+.nav{display:none;gap:28px;font-size:.9rem;font-weight:600;color:var(--texto-suave)}
+.nav a{position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--cobre-2);transition:right .3s}
+.nav a:hover{color:var(--creme)}.nav a:hover::after{right:0}
+.top .btn{padding:10px 18px;min-height:42px;font-size:.88rem}
+@media(min-width:900px){.nav{display:flex}}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:flex-end;padding:96px 0 clamp(80px,12vh,140px);overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:-6%;z-index:-2;background:url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qd5qRnKBAV3gpHfXmkJ6DRDB_BjqMV4uAzy8qguyOrRnHYUCMi9Gb2xXixvdgKK9V2Nw3colDkkdujzdItr7C0W2qpqb3_xkPU8eLIzsZJQA1P9uzWJAqoz7InvNxF5zfsTH5Now=w1600-h1100-k-no') center 30%/cover no-repeat;animation:kenburns 22s ease-in-out infinite alternate;will-change:transform}
+@media(max-width:700px){.hero{min-height:0;padding-top:330px;padding-bottom:72px}
+  .hero-bg{inset:0;background-size:auto 440px;background-position:center 56px;animation-name:kenburns-m;transform-origin:50% 30%}
+  .hero::before{background:linear-gradient(180deg,rgba(18,10,14,.5) 0,rgba(18,10,14,0) 120px,rgba(18,10,14,0) 230px,rgba(26,15,21,.85) 380px,var(--verde-800) 496px)}
+  .scroll-hint{display:none}}
+@keyframes kenburns-m{from{transform:scale(1)}to{transform:scale(1.08)}}
+@keyframes kenburns{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.14) translate3d(-1.5%,-2%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  radial-gradient(120% 70% at 50% 18%,rgba(18,10,14,0) 0%,rgba(18,10,14,.55) 55%,rgba(18,10,14,.96) 100%),
+  linear-gradient(180deg,rgba(18,10,14,.55) 0%,rgba(18,10,14,.15) 30%,rgba(26,15,21,.92) 78%,var(--verde-800) 100%)}
+.hero .wrap{position:relative}
+.hero-badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:rgba(18,10,14,.55);border:1px solid var(--linha);font-size:.8rem;font-weight:700;backdrop-filter:blur(8px)}
+.chip .dot{width:8px;height:8px;border-radius:50%;background:#5ad17a;box-shadow:0 0 0 4px rgba(90,209,122,.18)}
+.chip .dot.off{background:#d9785a;box-shadow:0 0 0 4px rgba(217,120,90,.18)}
+.chip .star{color:var(--cobre-2)}
+.hero h1{font-size:clamp(2.4rem,10.2vw,6.2rem);max-width:13ch;text-shadow:0 4px 40px rgba(0,0,0,.45)}
+.hero p.lead{margin:18px 0 28px;color:var(--creme-2);font-size:clamp(1.02rem,3.6vw,1.2rem)}
+.hero-ctas{display:flex;flex-direction:column;gap:12px;max-width:420px}
+@media(min-width:560px){.hero-ctas{flex-direction:row;max-width:none}}
+.scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:26px;height:42px;border:1.5px solid rgba(251,240,243,.4);border-radius:14px}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--cobre-2);animation:wheel 1.8s infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* ---------- faixa rolante ---------- */
+.marquee{border-block:1px solid var(--linha);background:var(--verde-900);overflow:hidden;padding:16px 0}
+.marquee-track{display:flex;gap:42px;width:max-content;animation:marquee 32s linear infinite;font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--creme-2)}
+.marquee-track span{display:inline-flex;align-items:center;gap:42px}
+.marquee-track span::after{content:"✦";font-style:normal;font-size:.8rem;color:var(--cobre)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- sobre ---------- */
+.about-grid{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.about-grid{grid-template-columns:1.05fr 1fr;gap:64px}}
+.about-photo{position:relative;border-radius:calc(var(--radius) + 6px);overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.about-photo img{width:100%;height:115%;object-fit:cover;object-position:35% center;will-change:transform}
+.about-photo .tag{position:absolute;left:16px;bottom:16px;right:16px;padding:14px 16px;border-radius:14px;background:rgba(18,10,14,.72);backdrop-filter:blur(10px);border:1px solid var(--linha);font-family:var(--serif);font-style:italic;font-size:1.05rem}
+.about-photo .since{position:absolute;top:16px;right:16px;width:86px;height:86px;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--cobre);color:var(--verde-900);font-weight:800;font-size:.68rem;letter-spacing:.14em;line-height:1.2;animation:spin 18s linear infinite}
+.about-photo .since b{display:block;font-family:var(--serif);font-size:1.4rem;letter-spacing:0}
+@keyframes spin{50%{transform:rotate(8deg)}}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.feat{padding:18px 16px;border-radius:16px;background:linear-gradient(160deg,rgba(251,240,243,.06),rgba(251,240,243,.015));border:1px solid var(--linha);transition:transform .3s,border-color .3s}
+.feat:hover{transform:translateY(-4px);border-color:rgba(242,184,200,.45)}
+.feat .ic{font-size:1.4rem;margin-bottom:8px}
+.feat h3{font-family:var(--sans);font-size:.98rem;font-weight:800;margin-bottom:4px}
+.feat p{font-size:.86rem;color:var(--texto-suave);line-height:1.45}
+
+/* ---------- promo ---------- */
+.promo{padding:0}
+.promo-card{position:relative;overflow:hidden;border-radius:calc(var(--radius) + 6px);padding:30px 24px;background:
+  radial-gradient(90% 140% at 100% 0%,rgba(242,184,200,.35),transparent 60%),linear-gradient(135deg,var(--verde-600),var(--verde-700));border:1px solid rgba(242,184,200,.35);display:grid;gap:18px}
+@media(min-width:800px){.promo-card{grid-template-columns:1.2fr 1fr auto;align-items:center;padding:36px 40px}}
+.promo-card h3{font-size:clamp(1.5rem,5vw,2.1rem)}
+.promo-card p{color:var(--texto-suave);font-size:.95rem}
+.promo-prices{display:flex;gap:10px;flex-wrap:wrap}
+.pp{flex:1 1 90px;padding:12px 14px;border-radius:14px;background:rgba(18,10,14,.45);border:1px solid var(--linha)}
+.pp small{display:block;font-size:.72rem;color:var(--texto-suave);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.pp b{font-family:var(--serif);font-size:1.45rem;color:var(--cobre-2)}
+
+/* ---------- serviços ---------- */
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:28px calc(var(--gutter) * -1) 22px;padding:0 var(--gutter);scroll-snap-type:x mandatory}
+.tabs::-webkit-scrollbar{display:none}
+.tab{scroll-snap-align:start;flex:none;padding:11px 18px;border-radius:999px;border:1px solid var(--linha);font-weight:700;font-size:.9rem;color:var(--texto-suave);transition:all .25s}
+.tab[aria-selected="true"]{background:var(--creme);color:var(--verde-900);border-color:var(--creme)}
+.svc-list{display:grid;gap:10px}
+@media(min-width:800px){.svc-list{grid-template-columns:1fr 1fr;gap:12px 16px}}
+.svc{display:flex;align-items:center;gap:14px;padding:16px 16px 16px 18px;border-radius:16px;background:rgba(251,240,243,.035);border:1px solid var(--linha);transition:background .25s,border-color .25s,transform .25s;animation:fadeUp .45s both}
+.svc:hover{background:rgba(251,240,243,.07);border-color:rgba(242,184,200,.4)}
+.svc-info{flex:1;min-width:0}
+.svc-name{font-weight:800;font-size:1rem}
+.svc-meta{font-size:.8rem;color:var(--texto-suave);display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:2px}
+.svc-meta .hot{color:var(--verde-900);background:var(--cobre-2);border-radius:6px;padding:1px 7px;font-weight:800;font-size:.68rem;letter-spacing:.04em;text-transform:uppercase}
+.svc-price{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--cobre-2);white-space:nowrap;text-align:right;line-height:1.1}
+.svc-price small{display:block;font-family:var(--sans);font-size:.62rem;color:var(--texto-suave);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.svc-go{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(242,184,200,.14);color:var(--cobre-2);transition:background .25s,transform .25s}
+.svc:hover .svc-go{background:var(--cobre);color:var(--verde-900);transform:rotate(-12deg)}
+.svc-go svg{width:18px;height:18px}
+.svc-note{margin-top:18px;font-size:.84rem;color:var(--texto-suave)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- galeria ---------- */
+.gallery{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px calc(var(--gutter) * -1) 0;padding:0 var(--gutter) 8px;scrollbar-width:none}
+.gallery::-webkit-scrollbar{display:none}
+@media(min-width:800px){.gallery{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;overflow:visible;margin:40px 0 0;padding:0}
+  .g-1{grid-column:span 2;grid-row:span 2}.g-2{grid-column:span 2}.g-6{grid-column:span 2}}
+.g{scroll-snap-align:center;position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;background:var(--verde-700);border:1px solid var(--linha)}
+@media(min-width:800px){.g{aspect-ratio:auto}}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.g:hover img{transform:scale(1.06)}
+.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(18,10,14,.9));font-weight:700;font-size:.88rem}
+.g.ph{display:grid;place-items:center;text-align:center;background:
+  repeating-linear-gradient(135deg,rgba(251,240,243,.035) 0 12px,transparent 12px 24px),linear-gradient(160deg,var(--verde-600),var(--verde-900));border:1px dashed rgba(242,184,200,.4)}
+.g.ph .ph-in{padding:20px;color:var(--texto-suave);font-size:.85rem}
+.g.ph .ph-in b{display:block;font-family:var(--serif);font-size:1.2rem;color:var(--creme);margin:8px 0 2px;font-weight:700}
+.g.ph .ph-in i{font-size:1.8rem;font-style:normal;color:var(--cobre-2)}
+.g button{position:absolute;inset:0;width:100%}
+.gal-hint{margin-top:12px;font-size:.8rem;color:var(--texto-suave);text-align:center}
+@media(min-width:800px){.gal-hint{display:none}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:300;background:rgba(18,10,14,.94);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex;animation:fadeUp .3s both}
+.lb img{max-height:86vh;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb .x{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;background:rgba(251,240,243,.12);font-size:1.4rem}
+
+/* ---------- equipe ---------- */
+.team{display:grid;grid-auto-flow:column;grid-auto-columns:64%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px calc(var(--gutter) * -1) 0;padding:0 var(--gutter) 8px;scrollbar-width:none}
+.team::-webkit-scrollbar{display:none}
+@media(min-width:800px){.team{grid-auto-flow:row;grid-template-columns:repeat(5,1fr);overflow:visible;margin:40px 0 0;padding:0}}
+.barber{scroll-snap-align:center;border-radius:var(--radius);overflow:hidden;background:rgba(251,240,243,.04);border:1px solid var(--linha);transition:transform .35s,border-color .35s;display:flex;flex-direction:column}
+.barber:hover{transform:translateY(-6px);border-color:rgba(242,184,200,.45)}
+.barber .ava{aspect-ratio:4/3;display:grid;place-items:center;position:relative;background:radial-gradient(80% 80% at 50% 30%,var(--verde-600),var(--verde-900))}
+.barber .ava span{font-family:var(--serif);font-size:3.4rem;color:var(--cobre-2);font-weight:800}
+.barber .ava small{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--texto-suave)}
+.barber .body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.barber h3{font-size:1.25rem}
+.barber p{font-size:.85rem;color:var(--texto-suave);flex:1}
+.barber .tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.barber .tags span{font-size:.7rem;font-weight:700;padding:4px 8px;border-radius:999px;background:rgba(242,184,200,.13);color:var(--cobre-2)}
+.barber .link{font-weight:800;font-size:.86rem;color:var(--cobre-2);display:inline-flex;gap:6px;align-items:center}
+
+/* ---------- depoimentos ---------- */
+.reviews{background:var(--verde-900);border-block:1px solid var(--linha)}
+.score{display:inline-flex;align-items:center;gap:14px;margin-top:8px}
+.score b{font-family:var(--serif);font-size:3.4rem;line-height:1;color:var(--cobre-2)}
+.score .stars{color:var(--cobre-2);letter-spacing:3px;font-size:1.1rem}
+.score small{display:block;color:var(--texto-suave);font-size:.82rem}
+.quotes{display:grid;gap:12px;margin-top:32px}
+@media(min-width:800px){.quotes{grid-template-columns:repeat(3,1fr);gap:16px}}
+.quote{padding:24px 22px;border-radius:var(--radius);border:1px solid var(--linha);background:linear-gradient(160deg,rgba(251,240,243,.05),transparent);position:relative}
+.quote::before{content:"“";position:absolute;top:-8px;left:16px;font-family:var(--serif);font-size:4.6rem;color:var(--cobre);line-height:1}
+.quote p{font-family:var(--serif);font-size:1.12rem;font-style:italic;margin-top:14px}
+.quote span{display:block;margin-top:12px;font-size:.78rem;color:var(--texto-suave);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+
+/* ---------- agendamento ---------- */
+.book{display:grid;gap:32px}
+.book>*,.about-grid>*,.loc>*{min-width:0}
+@media(min-width:960px){.book{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}}
+.panel{border-radius:calc(var(--radius) + 6px);padding:22px;background:linear-gradient(170deg,rgba(251,240,243,.07),rgba(251,240,243,.02));border:1px solid rgba(242,184,200,.28);box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
+@media(min-width:600px){.panel{padding:30px}}
+.step{margin-bottom:22px}
+.step label,.step .lbl{display:flex;align-items:center;gap:10px;font-weight:800;font-size:.86rem;margin-bottom:10px}
+.step .n{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--cobre);color:var(--verde-900);font-size:.75rem}
+select,input[type=text]{width:100%;min-height:52px;padding:0 16px;border-radius:14px;border:1px solid var(--linha);background:rgba(18,10,14,.6);color:var(--creme);font:inherit;font-size:16px;appearance:none;-webkit-appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%23e0a85c' stroke-width='2'%3E%3Cpath d='M1 1l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:44px}
+select:focus,input:focus{outline:2px solid var(--cobre-2);outline-offset:2px}
+select option{background:var(--verde-800)}
+.pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.pills::-webkit-scrollbar{display:none}
+.pill{flex:none;padding:10px 14px;border-radius:12px;border:1px solid var(--linha);background:rgba(18,10,14,.45);font-weight:700;font-size:.86rem;text-align:center;line-height:1.25;transition:all .2s}
+.pill small{display:block;font-size:.7rem;color:var(--texto-suave);font-weight:600}
+.pill[aria-pressed="true"]{background:var(--creme);color:var(--verde-900);border-color:var(--creme)}
+.pill[aria-pressed="true"] small{color:var(--verde-600)}
+.pill:disabled{opacity:.35;cursor:not-allowed}
+.summary{margin:4px 0 16px;padding:14px 16px;border-radius:14px;background:rgba(18,10,14,.55);border:1px dashed rgba(242,184,200,.4);font-size:.9rem;color:var(--creme-2);white-space:pre-line}
+.panel .btn{width:100%}
+.alt-link{display:block;text-align:center;margin-top:12px;font-size:.84rem;color:var(--texto-suave)}
+.alt-link a{color:var(--cobre-2);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- localização ---------- */
+.loc{display:grid;gap:16px}
+@media(min-width:900px){.loc{grid-template-columns:1fr 1.15fr}}
+.card{border-radius:var(--radius);border:1px solid var(--linha);background:rgba(251,240,243,.035);padding:22px}
+.card h3{font-family:var(--sans);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cobre-2);margin-bottom:10px;font-weight:800}
+.addr{font-size:1.08rem;font-weight:700;line-height:1.45}
+.hours{width:100%;border-collapse:collapse;font-size:.94rem}
+.hours td{padding:9px 0;border-bottom:1px solid var(--linha)}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today td{color:var(--cobre-2)}
+.hours tr.today td:first-child::after{content:" · hoje";font-size:.75rem;font-weight:700}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.actions .btn{padding:12px 14px;min-height:48px;font-size:.88rem}
+.map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--linha);min-height:320px;position:relative;background:var(--verde-700)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.35) contrast(1.05) brightness(.9)}
+
+/* ---------- CTA final + rodapé ---------- */
+.final{text-align:center;overflow:hidden;isolation:isolate}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(26,15,21,.88),rgba(18,10,14,.96)),url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R2Cw_J3vvkFkJXSQBoPWsx-yR4CIpQll8PaR-OBRKZ3Fld427xYEqP6SwFN1pWtl1AGwpej8ZtSZD4cgO2oGonepB5L-stavXKTSe2lG8Qrzs1rbswCK89qYotHD79EUSIoDJ1=w1400-h1000-k-no') center/cover}
+.final h2{max-width:16ch;margin-left:auto;margin-right:auto}
+footer{padding:36px 0 120px;border-top:1px solid var(--linha);font-size:.84rem;color:var(--texto-suave);text-align:center}
+footer .brand{justify-content:center;margin-bottom:14px}
+footer .social{display:flex;gap:18px;justify-content:center;margin:10px 0 16px;font-weight:700;color:var(--creme)}
+footer .demo{display:block;margin-top:14px;font-size:.74rem;opacity:.75}
+@media(min-width:900px){footer{padding-bottom:40px}}
+
+/* ---------- barra fixa mobile ---------- */
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:10px;padding:8px;border-radius:999px;background:rgba(18,10,14,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--linha);box-shadow:0 20px 50px -10px rgba(0,0,0,.7);transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.dock.on{transform:none}
+.dock .btn{flex:1;min-height:50px;padding:12px 16px}
+.dock .mini{flex:none;width:50px;min-height:50px;padding:0;border-radius:50%;border:1px solid var(--linha)}
+@media(min-width:900px){.dock{left:auto;right:24px;bottom:24px;width:auto}.dock .mini{display:none}}
+
+/* ---------- revelar ao rolar ---------- */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+.wordmark{font-family:var(--serif);font-weight:800;font-size:1.25rem;letter-spacing:.01em;line-height:1;color:var(--creme)}
+.wordmark small{display:block;font-family:var(--sans);font-size:.58rem;letter-spacing:.32em;text-transform:uppercase;color:var(--cobre-2);font-weight:700;margin-top:4px}
+footer .wordmark{font-size:1.7rem;text-align:center}
+.svc-price .cons{font-size:.78rem;font-weight:700;color:var(--texto-suave);font-family:var(--sans)}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#inicio" class="brand" aria-label="Studio Ketlyn Boaventura, início"><span class="wordmark">Ketlyn Boaventura<small>Cílios e sobrancelhas</small></span></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#experiencia">A experiência</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#local">Localização</a>
+    </nav>
+    <a href="#agendar" class="btn btn-zap">Agendar</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-bg" role="img" aria-label="Studio Ketlyn Boaventura"></div>
+  <div class="wrap">
+    <div class="hero-badges rv">
+      <span class="chip"><span class="dot" id="openDot"></span><span id="openTxt">Gama</span></span>
+      <span class="chip"><span class="star">★★★★★</span> 5,0 no Google</span>
+    </div>
+    <h1 class="rv d1">Um olhar que <em>fala por você.</em></h1>
+    <p class="lead rv d2">Especialista em Foxy Eyes, extensão de cílios e design de sobrancelhas no Gama. Certificações internacionais, técnica sempre atualizada e nota 5,0 no Google.</p>
+    <div class="hero-ctas rv d3">
+      <a href="#agendar" class="btn btn-zap pulse"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.1-1.6A11.8 11.8 0 0 0 24 12.2c0-3.2-1.2-6.2-3.5-8.6Zm-8.4 18.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.6-.3Z"/></svg>
+        Agendar meu horário
+      </a>
+      <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+    </div>
+  </div>
+  <span class="scroll-hint" aria-hidden="true"></span>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Foxy Eyes</span><span>Extensão de cílios</span><span>Fio a fio</span><span>Volume russo</span><span>Design de sobrancelha</span><span>Henna</span><span>Lash lifting</span><span>Unha em gel</span>
+    <span>Foxy Eyes</span><span>Extensão de cílios</span><span>Fio a fio</span><span>Volume russo</span><span>Design de sobrancelha</span><span>Henna</span><span>Lash lifting</span><span>Unha em gel</span>
+  </div>
+</div>
+
+<section id="experiencia">
+  <div class="wrap about-grid">
+    <figure class="about-photo rv">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R2Cw_J3vvkFkJXSQBoPWsx-yR4CIpQll8PaR-OBRKZ3Fld427xYEqP6SwFN1pWtl1AGwpej8ZtSZD4cgO2oGonepB5L-stavXKTSe2lG8Qrzs1rbswCK89qYotHD79EUSIoDJ1=w1200-h1500-k-no" alt="Studio Ketlyn Boaventura" loading="lazy" data-parallax referrerpolicy="no-referrer">
+      
+      <figcaption class="tag">“Ela sempre inova e sempre está se especializando.”</figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow left rv">A experiência Ketlyn Boaventura</span>
+      <h2 class="rv d1">Técnica de fora, <em>carinho de casa.</em></h2>
+      <p class="lead rv d2">A Ketlyn vive se especializando: cada tendência nova de cílios e sobrancelhas chega primeiro ao studio. Tem cliente que frequenta há mais de 2 anos e diz que ela sempre inova. Atendimento acolhedor, para todas as pessoas.</p>
+      <div class="feats">
+        <div class="feat rv d1"><div class="ic">🦊</div><h3>Foxy Eyes</h3><p>O olhar alongado que é tendência, feito por especialista.</p></div>
+        <div class="feat rv d2"><div class="ic">🌍</div><h3>Certificações internacionais</h3><p>Técnicas aprendidas com referências de fora.</p></div>
+        <div class="feat rv d1"><div class="ic">💅</div><h3>Unha em gel</h3><p>Unha de princesa com ótimo custo-benefício.</p></div>
+        <div class="feat rv d2"><div class="ic">⭐</div><h3>Nota 5,0</h3><p>112 avaliações no Google, todas lá em cima.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="servicos">
+  <div class="wrap">
+    <span class="eyebrow left rv">Serviços</span>
+    <h2 class="rv d1">Escolha o seu <em>cuidado.</em></h2>
+    <p class="lead rv d2">Toque em um serviço para agendar. Os valores são confirmados pelo WhatsApp.</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="svc-list" id="svcList" role="tabpanel"></div>
+    
+  </div>
+</section>
+
+<section id="galeria" style="padding-top:0">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow rv">Galeria</span>
+      <h2 class="rv d1">Um cuidado feito pra <em>você voltar.</em></h2>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure class="g g-1 rv d0"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TA9AfYqjP23DGVGv6Qvj2RWhMi0JRi5K-8IZjUTfT6rfj2XiIaOy6r1DzSuXntLHsa-_UVVuVcW2IaOedny5glefZMDQpsxgP4o1VwnrLEaEh4owtw5UouiK1MzvlKeB9KJ8sm0Q=w1000-h1000-k-no" alt="Olhar marcante · Studio Ketlyn Boaventura" loading="lazy" referrerpolicy="no-referrer"><figcaption>Olhar marcante</figcaption><button aria-label="Ampliar foto: Olhar marcante" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TA9AfYqjP23DGVGv6Qvj2RWhMi0JRi5K-8IZjUTfT6rfj2XiIaOy6r1DzSuXntLHsa-_UVVuVcW2IaOedny5glefZMDQpsxgP4o1VwnrLEaEh4owtw5UouiK1MzvlKeB9KJ8sm0Q=w1600-h1600-k-no"></button></figure>
+      <figure class="g g-2 rv d1"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9StkxitFk1puZQ5gkfpiY_g26Jeu5qr5E3f5WctupMCCkg1L6CffZjNGrgFXJClZW2y8XEUaA2Q1F7roJRwxS8PJb1rEetqO0o69nnbsUDPbATT7XedHIEOnONqYlhXOMpN_PMJ=w1000-h1000-k-no" alt="Design de sobrancelha · Studio Ketlyn Boaventura" loading="lazy" referrerpolicy="no-referrer"><figcaption>Design de sobrancelha</figcaption><button aria-label="Ampliar foto: Design de sobrancelha" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9StkxitFk1puZQ5gkfpiY_g26Jeu5qr5E3f5WctupMCCkg1L6CffZjNGrgFXJClZW2y8XEUaA2Q1F7roJRwxS8PJb1rEetqO0o69nnbsUDPbATT7XedHIEOnONqYlhXOMpN_PMJ=w1600-h1600-k-no"></button></figure>
+      <figure class="g rv d2"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZA4Tp4FN3zpOHKO4wxx987YeP0E4z5MO-vV8D-J3Ot25J6DtIx1C_E1rtfWMxwnrAPco7vaJROsupuP_ULcjx5zPXh28ln_PTPkRaMbZAZllepFe4WDBqDDPdMk8tWdt23MYG1PJfVRk=w1000-h1000-k-no" alt="Cuidado nos detalhes · Studio Ketlyn Boaventura" loading="lazy" referrerpolicy="no-referrer"><figcaption>Cuidado nos detalhes</figcaption><button aria-label="Ampliar foto: Cuidado nos detalhes" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZA4Tp4FN3zpOHKO4wxx987YeP0E4z5MO-vV8D-J3Ot25J6DtIx1C_E1rtfWMxwnrAPco7vaJROsupuP_ULcjx5zPXh28ln_PTPkRaMbZAZllepFe4WDBqDDPdMk8tWdt23MYG1PJfVRk=w1600-h1600-k-no"></button></figure>
+      <figure class="g rv d3"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGkkHWkPNXNGCgLf2hi-vaYS4ZHhGTFBj4k5vrjbBR4aze2EMGwz54p2mkdRVoazMaJlMcm_q2SPe0gaceEgyn8UQik7sqFWfcD9AjSZgXFECU7IAmvD6q_h4G1hiMvAiFWBFvbA=w1000-h1000-k-no" alt="Cílios fio a fio · Studio Ketlyn Boaventura" loading="lazy" referrerpolicy="no-referrer"><figcaption>Cílios fio a fio</figcaption><button aria-label="Ampliar foto: Cílios fio a fio" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGkkHWkPNXNGCgLf2hi-vaYS4ZHhGTFBj4k5vrjbBR4aze2EMGwz54p2mkdRVoazMaJlMcm_q2SPe0gaceEgyn8UQik7sqFWfcD9AjSZgXFECU7IAmvD6q_h4G1hiMvAiFWBFvbA=w1600-h1600-k-no"></button></figure>
+      <figure class="g g-6 rv d0"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RD52SFBKXSD6ADIgFBoQ9SsFPHKDviH2zW8usVV8rh-7iw0uaWsGb8nnAZhtAmlX7Uc8nVbxQ6Swb94dN28CYQgKrg1GuFS_kZ7DpZVD2iw9wD3ZyIYEQ5A-xu--rsujlpqWrkCg=w1000-h1000-k-no" alt="Volume e curvatura · Studio Ketlyn Boaventura" loading="lazy" referrerpolicy="no-referrer"><figcaption>Volume e curvatura</figcaption><button aria-label="Ampliar foto: Volume e curvatura" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RD52SFBKXSD6ADIgFBoQ9SsFPHKDviH2zW8usVV8rh-7iw0uaWsGb8nnAZhtAmlX7Uc8nVbxQ6Swb94dN28CYQgKrg1GuFS_kZ7DpZVD2iw9wD3ZyIYEQ5A-xu--rsujlpqWrkCg=w1600-h1600-k-no"></button></figure>
+      <figure class="g rv d1"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SwDVVx1whPEewFLXnE19BORk10_25Vq35SxTFFs7LFjGX9lI906-QFAXr6ccQmCoioEdrdtIxVRgtElazrPYnc8FuWVj8TmewzNwTMocgx0rA0Q9txWg-KGGod4MugQ4h22DKy=w1000-h1000-k-no" alt="Resultado de cliente · Studio Ketlyn Boaventura" loading="lazy" referrerpolicy="no-referrer"><figcaption>Resultado de cliente</figcaption><button aria-label="Ampliar foto: Resultado de cliente" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SwDVVx1whPEewFLXnE19BORk10_25Vq35SxTFFs7LFjGX9lI906-QFAXr6ccQmCoioEdrdtIxVRgtElazrPYnc8FuWVj8TmewzNwTMocgx0rA0Q9txWg-KGGod4MugQ4h22DKy=w1600-h1600-k-no"></button></figure>
+      <figure class="g rv d2"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SYPmuJMgZS8j52nipzyzpCFz70nwb4wGl-e5GSRGeHDv6jTWCVu6CGE9fp9ELfE-vkrRLx_cB8ShUmPzbjxARKRGjb8cgk6MGfQo7H73xIOR-vZd7m1DpHMDB6ieO-nm9RwqYe=w1000-h1000-k-no" alt="Foxy Eyes · Studio Ketlyn Boaventura" loading="lazy" referrerpolicy="no-referrer"><figcaption>Foxy Eyes</figcaption><button aria-label="Ampliar foto: Foxy Eyes" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SYPmuJMgZS8j52nipzyzpCFz70nwb4wGl-e5GSRGeHDv6jTWCVu6CGE9fp9ELfE-vkrRLx_cB8ShUmPzbjxARKRGjb8cgk6MGfQo7H73xIOR-vZd7m1DpHMDB6ieO-nm9RwqYe=w1600-h1600-k-no"></button></figure>
+      <figure class="g rv d3"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SeGydnTX0RgriZvHkbl6usI15aWBtHRkfSkhEv8yuj9LtSrngVma_l58J2e9WVczq5ApxcMl3DWOWJmsSuQB9GTy-jLfCddbSvnoVY31HzuJs8EIAwPG9esbnYLz78ujxkZ5EoPA=w1000-h1000-k-no" alt="Studio Ketlyn Boaventura · Studio Ketlyn Boaventura" loading="lazy" referrerpolicy="no-referrer"><figcaption>Studio Ketlyn Boaventura</figcaption><button aria-label="Ampliar foto: Studio Ketlyn Boaventura" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SeGydnTX0RgriZvHkbl6usI15aWBtHRkfSkhEv8yuj9LtSrngVma_l58J2e9WVczq5ApxcMl3DWOWJmsSuQB9GTy-jLfCddbSvnoVY31HzuJs8EIAwPG9esbnYLz78ujxkZ5EoPA=w1600-h1600-k-no"></button></figure>
+    </div>
+    <p class="gal-hint">Arraste para o lado →</p>
+  </div>
+</section>
+
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow rv">Quem vem, volta</span>
+      <div class="score rv d1"><b>5,0</b><div><span class="stars">★★★★★</span><small>Nota máxima no Google</small></div></div>
+    </div>
+    <div class="quotes">
+      <blockquote class="quote rv d0"><p>Atendimento maravilhoso! Fiz a sobrancelha e minha unha com gel para o casamento e ficou incrível. Unha de princesa. Primeira vez fazendo unha de gel e ficou impecável e com ótimo custo benefício!</p><span>Ana Luisa · Google</span></blockquote>
+      <blockquote class="quote rv d1"><p>Amo ir no studio. Sempre sou bem atendida. O trabalho dela é impecável. Já tem mais de 2 anos que frequento esse local. Ela sempre inova e sempre está se especializando.</p><span>Jessica Santana Santos · Google</span></blockquote>
+      <blockquote class="quote rv d2"><p>Estúdio impecável, minha mulher vive lá. O atendimento é impecável e as profissionais também.</p><span>João Henrique Freire Rosa · Google</span></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="agendar">
+  <div class="wrap book">
+    <div>
+      <span class="eyebrow left rv">Agendamento</span>
+      <h2 class="rv d1">Seu horário em <em>30 segundos.</em></h2>
+      <p class="lead rv d2">Monte o pedido aqui e ele chega pronto no WhatsApp da Ketlyn Boaventura. É só enviar e a equipe confirma o horário.</p>
+      <div class="feats" style="grid-template-columns:1fr;max-width:420px">
+        <div class="feat rv d2"><h3>① Escolha o serviço</h3><p>Cílios, sobrancelha ou unhas.</p></div>
+        <div class="feat rv d3"><h3>② Dia e período</h3><p>Manhã, tarde ou noite, conforme o horário da casa.</p></div>
+      </div>
+    </div>
+    <form class="panel rv" id="bookForm" autocomplete="on">
+      <div class="step">
+        <label for="fSvc"><span class="n">1</span> Serviço</label>
+        <select id="fSvc" required></select>
+      </div>
+<div class="pills" id="fBarber" hidden></div>
+      <div class="step">
+        <span class="lbl"><span class="n">2</span> Dia</span>
+        <div class="pills" id="fDay"></div>
+      </div>
+      <div class="step">
+        <span class="lbl"><span class="n">3</span> Período</span>
+        <div class="pills" id="fPeriod"></div>
+      </div>
+      <div class="step">
+        <label for="fName"><span class="n">4</span> Seu nome</label>
+        <input type="text" id="fName" placeholder="Como podemos te chamar?" autocomplete="given-name">
+      </div>
+      <div class="summary" id="summary"></div>
+      <button type="submit" class="btn btn-zap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.1-1.6A11.8 11.8 0 0 0 24 12.2c0-3.2-1.2-6.2-3.5-8.6Zm-8.4 18.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.6-.3Z"/></svg>
+        Enviar no WhatsApp
+      </button>
+      
+    </form>
+  </div>
+</section>
+
+<section id="local" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow left rv">Como chegar</span>
+    <h2 class="rv d1">Estamos em <em>Gama.</em></h2>
+    <div class="loc" style="margin-top:28px">
+      <div style="display:grid;gap:16px">
+        <div class="card rv">
+          <h3>Endereço</h3>
+          <p class="addr" id="addr"></p>
+          <div class="actions">
+            <a class="btn btn-ghost" id="mapsBtn" target="_blank" rel="noopener">📍 Abrir no Maps</a>
+            <a class="btn btn-ghost" id="callBtn">📞 Ligar</a>
+          </div>
+        </div>
+        <div class="card rv d1">
+          <h3>Horário de funcionamento</h3>
+          <table class="hours" id="hours"></table>
+        </div>
+      </div>
+      <div class="map rv d2">
+        <iframe id="mapFrame" title="Mapa da Studio Ketlyn Boaventura" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow rv">Seu momento está reservado</span>
+    <h2 class="rv d1">Bora marcar o seu <em>novo olhar?</em></h2>
+    <p class="lead rv d2" style="margin-bottom:28px">Chama no WhatsApp e garanta o seu horário hoje.</p>
+    <a href="#" class="btn btn-zap pulse rv d3" data-zap>Falar no WhatsApp agora</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#inicio" class="brand"><span class="wordmark">Ketlyn Boaventura<small>Cílios e sobrancelhas</small></span></a>
+    <div class="social">
+      <a href="https://www.instagram.com/studio_ketlynboaventura/" target="_blank" rel="noopener">Instagram @studio_ketlynboaventura</a>
+      <a href="#" data-zap>WhatsApp</a>
+    </div>
+    <div id="footAddr"></div>
+    <small class="demo">Prévia de demonstração feita com dados públicos do Google. Ainda não é o site oficial da Ketlyn Boaventura.</small>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <a href="#" class="btn btn-ghost mini" aria-label="Ligar" id="dockCall">📞</a>
+  <a href="#agendar" class="btn btn-zap">Agendar no WhatsApp</a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button class="x" aria-label="Fechar">✕</button><img alt="" referrerpolicy="no-referrer"></div>
+
+<script>
+const LOJA = {
+  nome: "Studio Ketlyn Boaventura",
+  whatsapp: "5561995150859",
+  telefoneVisivel: "(61) 99515-0859",
+  endereco: "Setor Leste, Quadra 17 · Gama, Brasília - DF, 72450-170",
+  mapsBusca: "Studio Ketlyn Boaventura, St. Leste Q 17, Gama, Brasília - DF",
+  horarios: { 0:null, 1:null, 2:[9.0, 20.0], 3:[9.0, 20.0], 4:[9.0, 20.0], 5:[9.0, 20.0], 6:[9.0, 18.0] }
+};
+const SERVICOS = [
+  { cat:"Cílios", nome:"Foxy Eyes", preco:null, min:null, top:true },
+  { cat:"Cílios", nome:"Extensão fio a fio", preco:null, min:null, top:true },
+  { cat:"Cílios", nome:"Volume brasileiro / russo", preco:null, min:null },
+  { cat:"Cílios", nome:"Manutenção de cílios", preco:null, min:null },
+  { cat:"Cílios", nome:"Lash lifting", preco:null, min:null },
+  { cat:"Sobrancelhas", nome:"Design de sobrancelha", preco:null, min:null, top:true },
+  { cat:"Sobrancelhas", nome:"Design com henna", preco:null, min:null },
+  { cat:"Sobrancelhas", nome:"Brow lamination", preco:null, min:null },
+  { cat:"Unhas", nome:"Unha em gel", preco:null, min:null, top:true },
+  { cat:"Unhas", nome:"Manutenção do gel", preco:null, min:null }
+];
+const EQUIPE = [
+
+];
+/* ================= a partir daqui, lógica ================= */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const brl = v => v == null ? "Consultar" : "R$ " + v.toLocaleString("pt-BR");
+const brlH = v => v == null ? '<span class="cons">sob consulta</span>' : brl(v);
+const zapURL = msg => `https://wa.me/${LOJA.whatsapp}?text=${encodeURIComponent(msg)}`;
+const DIAS = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
+
+// hora de Brasília
+function agoraBSB(){ const s = new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"}); return new Date(s); }
+
+// links fixos
+$$("[data-zap]").forEach(a => { a.href = zapURL(`Olá, Ketlyn Boaventura! Vim pelo site e quero agendar um horário.`); a.target="_blank"; a.rel="noopener"; });
+$("#callBtn").href = $("#dockCall").href = "tel:+" + LOJA.whatsapp;
+$("#addr").textContent = LOJA.endereco;
+$("#footAddr").textContent = LOJA.endereco + " · " + LOJA.telefoneVisivel;
+$("#mapsBtn").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(LOJA.mapsBusca);
+$("#mapFrame").src = "https://www.google.com/maps?q=" + encodeURIComponent(LOJA.mapsBusca) + "&output=embed";
+
+// horários + aberto agora
+(function(){
+  const now = agoraBSB(), d = now.getDay(), h = now.getHours() + now.getMinutes()/60;
+  const fmt = n => (n%1 ? `${Math.floor(n)}h${String(Math.round(n%1*60)).padStart(2,"0")}` : `${n}h`);
+  const order = [1,2,3,4,5,6,0];
+  $("#hours").innerHTML = order.map(i => {
+    const hr = LOJA.horarios[i];
+    return `<tr class="${i===d?"today":""}"><td>${DIAS[i]}</td><td>${hr?`${fmt(hr[0])} às ${fmt(hr[1])}`:"Fechado"}</td></tr>`;
+  }).join("");
+  const hoje = LOJA.horarios[d]; const aberto = hoje && h >= hoje[0] && h < hoje[1];
+  if(aberto){ $("#openTxt").textContent = `Aberto agora · fecha às ${fmt(hoje[1])}`; }
+  else { $("#openDot").classList.add("off");
+    let k=1; while(k<8 && !LOJA.horarios[(d+k)%7]) k++;
+    const prox = (hoje && h < hoje[0]) ? `hoje às ${fmt(hoje[0])}` : `${k===1?"amanhã":DIAS[(d+k)%7].toLowerCase()} às ${fmt(LOJA.horarios[(d+k)%7][0])}`;
+    $("#openTxt").textContent = `Fechado · abre ${prox}`; }
+})();
+
+// serviços com abas
+const cats = [...new Set(SERVICOS.map(s => s.cat))];
+const allCats = ["Mais pedidos", ...cats];
+function renderSvc(cat){
+  const list = cat === "Mais pedidos" ? SERVICOS.filter(s => s.top || s.promo) : SERVICOS.filter(s => s.cat === cat);
+  $("#svcList").innerHTML = list.map((s,i) => `
+    <button class="svc" style="animation-delay:${i*40}ms;text-align:left;width:100%" data-pick="${s.nome}">
+      <div class="svc-info"><div class="svc-name">${s.nome}</div>
+        <div class="svc-meta">${s.min?`<span>⏱ ${s.min} min</span>`:""}${s.promo?'<span class="hot">Promo</span>':""}${s.top&&!s.promo?'<span class="hot">Favorito</span>':""}</div></div>
+      <div class="svc-price">${s.aPartir&&s.preco!=null?"<small>a partir de</small>":""}${brlH(s.preco)}</div>
+      <span class="svc-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </button>`).join("");
+}
+$("#tabs").innerHTML = allCats.map((c,i) => `<button class="tab" role="tab" aria-selected="${i===0}" data-cat="${c}">${c}</button>`).join("");
+$("#tabs").addEventListener("click", e => { const t = e.target.closest(".tab"); if(!t) return;
+  $$(".tab").forEach(x => x.setAttribute("aria-selected", x===t)); renderSvc(t.dataset.cat); });
+renderSvc(allCats[0]);
+
+// equipe
+if($("#team")) $("#team").innerHTML = EQUIPE.map((b,i) => `
+  <article class="barber rv ${["","d1","d2","d3","d1"][i]}">
+    <div class="ava"><span>${b.nome[0]}</span></div>
+    <div class="body"><h3>${b.nome}</h3><div class="tags">${b.tags.map(t=>`<span>${t}</span>`).join("")}</div><p>${b.desc}</p>
+    <a href="#agendar" class="link" data-barber="${b.nome}">Agendar com ${b.nome} →</a></div>
+  </article>`).join("");
+
+// formulário de agendamento
+const state = { barber:"Sem preferência", day:null, period:null };
+$("#fSvc").innerHTML = cats.map(c => `<optgroup label="${c}">${SERVICOS.filter(s=>s.cat===c).map(s=>`<option value="${s.nome}">${s.nome}${s.preco==null?"":" · "+(s.aPartir?"a partir de ":"")+brl(s.preco)}</option>`).join("")}</optgroup>`).join("");
+$("#fSvc").value = "Foxy Eyes";
+
+function pills(el, items, key){
+  el.innerHTML = items.map(it => `<button type="button" class="pill" aria-pressed="false" data-v="${it.v}" ${it.dis?"disabled":""}>${it.l}${it.s?`<small>${it.s}</small>`:""}</button>`).join("");
+  el.addEventListener("click", e => { const b = e.target.closest(".pill"); if(!b||b.disabled) return; setPill(el,key,b.dataset.v); });
+}
+function setPill(el,key,v){ state[key]=v; [...el.children].forEach(c=>c.setAttribute("aria-pressed", c.dataset.v===v)); if(key==="day") updPeriods(); upd(); }
+
+pills($("#fBarber"), [{v:"Sem preferência",l:"Sem preferência"}, ...EQUIPE.map(b=>({v:b.nome,l:b.nome}))], "barber");
+setPill($("#fBarber"),"barber","Sem preferência");
+
+const now = agoraBSB(), days = [];
+for(let k=0; days.length<7 && k<10; k++){
+  const d = new Date(now); d.setDate(now.getDate()+k); const hr = LOJA.horarios[d.getDay()];
+  if(!hr) continue; if(k===0 && now.getHours()+1 >= hr[1]) continue;
+  const lbl = k===0?"Hoje":k===1?"Amanhã":DIAS[d.getDay()].slice(0,3);
+  days.push({ v:`${lbl==="Hoje"||lbl==="Amanhã"?lbl.toLowerCase()+", ":""}${DIAS[d.getDay()].toLowerCase()} ${d.getDate()}/${d.getMonth()+1}`, l:lbl, s:`${String(d.getDate()).padStart(2,"0")}/${String(d.getMonth()+1).padStart(2,"0")}`, dow:d.getDay(), today:k===0 });
+}
+pills($("#fDay"), days, "day");
+const PERIODOS = [{v:"manhã",l:"Manhã",a:0,b:12},{v:"tarde",l:"Tarde",a:12,b:18},{v:"noite",l:"Noite",a:18,b:24}];
+function updPeriods(){
+  const d = days.find(x=>x.v===state.day) || days[0]; const hr = LOJA.horarios[d.dow]; const h = agoraBSB().getHours();
+  const items = PERIODOS.map(p => { const ini = Math.max(p.a,hr[0]), fim = Math.min(p.b,hr[1]);
+    const dis = ini>=fim || (d.today && h+1>=fim); return {v:p.v,l:p.l,s:dis?"indisponível":`${ini}h às ${fim}h`,dis}; });
+  const el = $("#fPeriod"); const fresh = el.cloneNode(false); el.replaceWith(fresh);
+  pills(fresh, items, "period");
+  const ok = items.find(i=>i.v===state.period && !i.dis) || items.find(i=>!i.dis);
+  if(ok) setPill(fresh,"period",ok.v); else state.period=null;
+}
+setPill($("#fDay"),"day",days[0].v);
+
+function msg(){
+  const nome = $("#fName").value.trim();
+  return `Olá, Ketlyn Boaventura! ${nome?`Sou ${nome} e `:""}vim pelo site. Quero agendar:\n\n✨ Serviço: ${$("#fSvc").value}\n📅 Dia: ${state.day}\n🕐 Período: ${state.period||"a combinar"}\n\nTem horário disponível?`;
+}
+function upd(){ $("#summary").textContent = `${$("#fSvc").value}\n${state.day||""} · ${state.period||"período a combinar"}`; }
+$("#fSvc").addEventListener("change", upd); upd();
+$("#bookForm").addEventListener("submit", e => { e.preventDefault(); window.open(zapURL(msg()), "_blank", "noopener"); });
+
+// botões que pré-selecionam serviço / barbeiro
+document.addEventListener("click", e => {
+  const p = e.target.closest("[data-pick]"), b = e.target.closest("[data-barber]");
+  if(p){ const s = SERVICOS.find(x=>x.nome===p.dataset.pick); if(s){ $("#fSvc").value = s.nome; upd(); }
+    if(p.tagName==="BUTTON"){ e.preventDefault(); $("#agendar").scrollIntoView({behavior:"smooth"}); } }
+  if(b){ setPill($("#fBarber"),"barber",b.dataset.barber); }
+});
+
+// header sólido + barra fixa
+const hdr = $("#top"), dock = $("#dock");
+function onScroll(){ const y = scrollY; hdr.classList.toggle("solid", y>40);
+  const ag = $("#agendar").getBoundingClientRect(); const inBook = ag.top < innerHeight*.6 && ag.bottom > innerHeight*.3;
+  dock.classList.toggle("on", y > Math.min(160, innerHeight*.25) && !inBook); }
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+// revelar ao rolar
+const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } }), {threshold:.12, rootMargin:"0px 0px -40px 0px"});
+$$(".rv").forEach(el => io.observe(el));
+
+// parallax leve na foto do salão
+const par = $("[data-parallax]");
+if(par && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+  addEventListener("scroll", () => { const r = par.parentElement.getBoundingClientRect();
+    if(r.bottom<0||r.top>innerHeight) return; const p = (r.top + r.height/2 - innerHeight/2)/innerHeight;
+    par.style.transform = `translate3d(0,${(-7 + p*-10).toFixed(2)}%,0)`; }, {passive:true});
+}
+
+// lightbox
+const lb = $("#lb");
+document.addEventListener("click", e => { const t = e.target.closest("[data-lb]"); if(t){ lb.querySelector("img").src = t.dataset.lb; lb.classList.add("on"); } });
+lb.addEventListener("click", e => { if(e.target !== lb.querySelector("img")) lb.classList.remove("on"); });
+addEventListener("keydown", e => { if(e.key==="Escape") lb.classList.remove("on"); });
+</script>
+</body>
+</html>
