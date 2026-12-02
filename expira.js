@@ -67,6 +67,8 @@
     "barbearia-espaco-rota-020": "2026-12-05T16:00:00-03:00",
     "talison-barbearia": "2026-12-05T16:00:00-03:00",
     "barbearia-mineiro": "2026-12-05T16:00:00-03:00",
+    // avulso 02/12: data provisória (72h a partir de agora); ajustar para envio+72h quando a mensagem sair
+    "barbearia-nogueira": "2026-12-05T19:00:00-03:00",
   };
 
   var partes = location.pathname.split("/").filter(Boolean);
