@@ -4,6 +4,13 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 03/12 tarde (Taguatinga/Ceilândia), enviadas 03/12 ~15h45
+    "barbearia-paiva": "2026-12-06T16:00:00-03:00",
+    "barbearia-studio-gouveia": "2026-12-06T16:00:00-03:00",
+    "barbearia-do-leo": "2026-12-06T16:00:00-03:00",
+    "senhor-navalha": "2026-12-06T16:00:00-03:00",
+    "barbearia-wolfmens": "2026-12-06T16:00:00-03:00",
+    "barbearia-mr-maximus": "2026-12-06T16:00:00-03:00",
     // Barbearia Aurum (correção do link enviado por outro chat), enviada 03/12 ~14h45
     "barbearia-aurum": "2026-12-06T15:00:00-03:00",
     // lote 03/12 (Recanto das Emas, Feira Mix SIA), enviadas 03/12 ~13h30
