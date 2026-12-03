@@ -51,7 +51,7 @@ section{padding:72px 0}
 .hero-card{position:relative;border-radius:30px;overflow:hidden;min-height:min(78svh,700px);display:flex;align-items:flex-end;isolation:isolate}
 .hero-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.06);animation:zoom 14s ease-out forwards}
 @keyframes zoom{to{transform:scale(1)}}
-.hero-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.72) 100%)}
+.hero-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.85) 100%)}
 .hero-in{padding:28px 22px;color:#fff;width:100%}
 .hero h1{font-size:clamp(2.6rem,11vw,6.2rem);font-weight:800;max-width:12ch;margin:12px 0 14px}
 .hero h1 em{color:var(--pop)}
@@ -384,11 +384,11 @@ function render() {
   const L = D.produtos.filter(p => cat === "Todos" || p.cats.includes(cat));
   $("#grid").innerHTML = L.slice(0, lim).map(p => `
     <article class="card rv in">
-      <button class="ph" data-open="${p.id}" aria-label="Ver ${p.nome}">
+      <div style="position:relative"><button class="ph" data-open="${p.id}" aria-label="Ver ${p.nome}">
         <img src="${p.img}" alt="${p.nome}" loading="lazy" referrerpolicy="no-referrer">
         ${p.esg ? '<span class="tag out">Esgotado</span>' : (p.tag ? `<span class="tag">${p.tag}</span>` : "")}
       </button>
-      ${p.esg ? "" : `<button class="add" data-open="${p.id}" aria-label="Adicionar ${p.nome}">+</button>`}
+      ${p.esg ? "" : `<button class="add" data-open="${p.id}" aria-label="Adicionar ${p.nome}">+</button>`}</div>
       <span class="cat" style="margin-top:10px">${p.cats[0]}</span>
       <h3 style="margin-top:2px">${p.nome}</h3>
       <div class="pr">${p.preco ? brl(p.preco) : "<small>Consulte o valor</small>"}</div>
