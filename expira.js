@@ -4,6 +4,13 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 03/12 (Recanto das Emas, Feira Mix SIA), enviadas 03/12 ~13h30
+    "barbearia-brenno": "2026-12-06T14:00:00-03:00",
+    "barber-beer-club": "2026-12-06T14:00:00-03:00",
+    "sr-imperio-da-beleza": "2026-12-06T14:00:00-03:00",
+    "amora-kids": "2026-12-06T14:00:00-03:00",
+    "fofoletes-baby-kids": "2026-12-06T14:00:00-03:00",
+    "fama-music": "2026-12-06T14:00:00-03:00",
     // enviadas antes de 01/12: 72h contadas a partir de 01/12
     "barbearia-aguas-claras": "2026-12-04T20:00:00-03:00",
     "barbearia-brasil": "2026-12-04T20:00:00-03:00",
