@@ -4,6 +4,8 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // Barbearia Aurum (correção do link enviado por outro chat), enviada 03/12 ~14h45
+    "barbearia-aurum": "2026-12-06T15:00:00-03:00",
     // lote 03/12 (Recanto das Emas, Feira Mix SIA), enviadas 03/12 ~13h30
     "barbearia-brenno": "2026-12-06T14:00:00-03:00",
     "barber-beer-club": "2026-12-06T14:00:00-03:00",
