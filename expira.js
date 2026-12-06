@@ -4,6 +4,8 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // BARBEARIA PH (Taguatinga Norte), enviada 05/12 ~21h10
+    "barbearia-ph": "2026-12-09T21:00:00-03:00",
     // lote 03/12 tarde (Taguatinga/Ceilândia), enviadas 03/12 ~15h45
     "barbearia-paiva": "2026-12-06T16:00:00-03:00",
     "barbearia-studio-gouveia": "2026-12-06T16:00:00-03:00",
