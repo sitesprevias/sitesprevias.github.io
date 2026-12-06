@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script src="../expira.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SV Clinic Face &amp; Body · Harmonização facial, glútea e limpeza de pele em Brasília</title>
+<meta name="description" content="SV Clinic Face & Body, clínica de estética em Brasília fundada pela Dra. Silmara Varela. Harmonização facial, preenchimento labial, harmonização glútea e limpeza de pele. Agende sua avaliação pelo WhatsApp.">
+<meta name="theme-color" content="#4f5040">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SV Clinic Face &amp; Body · A beleza de ser você">
+<meta property="og:description" content="Harmonização facial e glútea, lábios e pele em Brasília. Agende sua avaliação.">
+<meta property="og:image" content="img/logo.png">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HealthAndBeautyBusiness",
+  "name":"SV Clinic Face & Body",
+  "legalName":"Instituto Silmara Varela Estética Avançada",
+  "slogan":"A beleza de ser você",
+  "image":"img/logo.png",
+  "logo":"img/logo.png",
+  "founder":{"@type":"Person","name":"Dra. Silmara Varela"},
+  "address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"},
+  "areaServed":"Brasília - DF",
+  "sameAs":["https://www.instagram.com/svclinicoficial/"],
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Harmonização facial"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Preenchimento labial"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Harmonização glútea"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Limpeza de pele"}}
+  ]
+}
+</script>
+<style>
+/* ============ cores tiradas da logo (verde-oliva + dourado) ============ */
+:root{
+  --oliva-900:#2f3027;
+  --oliva-800:#3d3e32;
+  --oliva-700:#4f5040;
+  --oliva-600:#5f604e;   /* fundo exato da logo */
+  --ouro:#c9b98f;        /* letras da logo */
+  --ouro-2:#e4d8b8;
+  --ouro-esc:#9c8a5e;
+  --creme:#f7f3ea;
+  --creme-2:#efe8da;
+  --areia:#e6dccb;
+  --tinta:#2b2b23;
+  --tinta-2:#5c5b4f;
+  --linha:rgba(43,43,35,.12);
+  --serif:"Cormorant Garamond", Georgia, serif;
+  --sans:"Manrope", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --g:clamp(20px,5.5vw,56px);
+  --max:1180px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--creme);color:var(--tinta);font-family:var(--sans);font-size:16px;line-height:1.65;overflow-x:hidden;font-weight:400}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;font-weight:600;color:var(--ouro-esc)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(36px,7.4vw,64px)}
+h2 em,h1 em{font-style:italic;color:var(--ouro-esc)}
+.lead{font-size:clamp(16px,2.2vw,18px);color:var(--tinta-2);max-width:56ch}
+section{position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:600;font-size:15px;letter-spacing:.01em;transition:transform .35s var(--ease),background .35s,box-shadow .35s;cursor:pointer;border:0}
+.btn:active{transform:scale(.97)}
+.btn-ouro{background:var(--ouro);color:var(--oliva-900);box-shadow:0 10px 30px -12px rgba(156,138,94,.8)}
+.btn-ouro:hover{background:var(--ouro-2)}
+.btn-linha{border:1px solid rgba(247,243,234,.5);color:var(--creme)}
+.btn-escuro{background:var(--oliva-700);color:var(--creme)}
+.btn-escuro:hover{background:var(--oliva-800)}
+.wa-ico{width:18px;height:18px;flex:none}
+
+/* ---------- header ---------- */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,backdrop-filter .4s,box-shadow .4s}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.top.solid{background:rgba(61,62,50,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.marca{display:flex;align-items:center;gap:12px;color:var(--creme)}
+.marca img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 1px rgba(201,185,143,.5)}
+.marca b{font-family:var(--serif);font-weight:500;font-size:22px;letter-spacing:.06em;line-height:1}
+.marca small{display:block;font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--ouro);margin-top:4px}
+.menu{display:none;gap:30px;font-size:13px;letter-spacing:.08em;color:rgba(247,243,234,.85)}
+.menu a:hover{color:var(--ouro-2)}
+.top .btn{padding:11px 18px;font-size:13px}
+@media(min-width:900px){.menu{display:flex}}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:flex-end;color:var(--creme);overflow:hidden;background:var(--oliva-800)}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 30%;transform:scale(1.08);animation:zoom 14s var(--ease) forwards;filter:saturate(.8)}
+@keyframes zoom{to{transform:scale(1)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(47,48,39,.55) 0%,rgba(47,48,39,.15) 35%,rgba(47,48,39,.75) 70%,rgba(47,48,39,.96) 100%)}
+.hero .wrap{position:relative;padding-bottom:clamp(110px,14vh,140px);padding-top:120px;width:100%}
+.hero .eyebrow{color:var(--ouro)}
+.hero h1{font-size:clamp(50px,12.5vw,112px);margin:18px 0 18px;max-width:11ch}
+.hero h1 em{color:var(--ouro)}
+.hero p{max-width:44ch;color:rgba(247,243,234,.86);font-size:clamp(16px,2.3vw,19px);font-weight:300}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-sel{position:absolute;right:var(--g);top:110px;width:118px;height:118px;display:none}
+.hero-sel svg{width:100%;height:100%;animation:gira 22s linear infinite}
+.hero-sel img{position:absolute;inset:26px;width:66px;height:66px;border-radius:50%}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media(min-width:700px){.hero-sel{display:block}}
+.scroll-dica{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(var(--ouro),transparent);animation:desce 2.4s ease-in-out infinite}
+@keyframes desce{0%{opacity:0;transform:translate(-50%,-10px)}50%{opacity:1}100%{opacity:0;transform:translate(-50%,10px)}}
+
+/* ---------- faixa ---------- */
+.faixa{background:var(--oliva-700);color:var(--ouro-2);overflow:hidden;padding:18px 0;border-top:1px solid rgba(201,185,143,.25)}
+.faixa-trilho{display:flex;gap:42px;white-space:nowrap;width:max-content;animation:corre 34s linear infinite;font-family:var(--serif);font-size:22px;font-style:italic}
+.faixa-trilho span::after{content:"✦";font-style:normal;font-size:12px;margin-left:42px;color:var(--ouro);vertical-align:middle}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* ---------- manifesto ---------- */
+.manifesto{padding:clamp(80px,13vw,150px) 0}
+.manifesto .grid{display:grid;gap:44px;align-items:center}
+.manifesto h2{max-width:14ch;margin:16px 0 22px}
+.pilares{display:grid;gap:14px;margin-top:34px}
+.pilar{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--linha)}
+.pilar i{font-style:normal;font-family:var(--serif);font-size:28px;color:var(--ouro-esc);line-height:1;min-width:34px}
+.pilar b{display:block;font-weight:600;font-size:15px}
+.pilar span{color:var(--tinta-2);font-size:14.5px}
+.arco{position:relative;max-width:420px;margin:0 auto;width:100%}
+.arco .foto{border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -40px rgba(47,48,39,.6)}
+.arco .foto img{width:100%;height:100%;object-fit:cover}
+.arco .selo{position:absolute;left:-14px;bottom:28px;background:var(--creme);padding:14px 18px;border-radius:16px;box-shadow:0 20px 40px -20px rgba(47,48,39,.45);font-size:13px;max-width:210px}
+.arco .selo b{font-family:var(--serif);font-size:20px;display:block;font-weight:600;color:var(--oliva-700)}
+@media(min-width:900px){.manifesto .grid{grid-template-columns:1.1fr .9fr;gap:80px}}
+
+/* ---------- procedimentos ---------- */
+.procs{background:var(--oliva-800);color:var(--creme);padding:clamp(80px,12vw,140px) 0;overflow:hidden}
+.procs .eyebrow{color:var(--ouro)}
+.procs h2 em{color:var(--ouro)}
+.procs .lead{color:rgba(247,243,234,.72)}
+.abas{display:flex;gap:8px;margin:34px 0 26px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:none;padding:11px 22px;border-radius:999px;border:1px solid rgba(201,185,143,.35);background:transparent;cursor:pointer;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:rgba(247,243,234,.75);transition:.3s}
+.aba[aria-selected="true"]{background:var(--ouro);color:var(--oliva-900);border-color:var(--ouro)}
+.painel{display:none;gap:16px}
+.painel.on{display:grid;animation:surge .6s var(--ease)}
+@keyframes surge{from{opacity:0;transform:translateY(14px)}}
+.card{position:relative;border-radius:22px;overflow:hidden;background:var(--oliva-700);min-height:400px;display:flex;align-items:flex-end;isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(47,48,39,0) 30%,rgba(47,48,39,.92) 100%)}
+.card:hover img{transform:scale(1.05)}
+.card .txt{padding:26px}
+.card h3{font-size:32px;margin-bottom:8px}
+.card p{font-size:14.5px;color:rgba(247,243,234,.82);margin-bottom:16px;max-width:42ch}
+.card .tag{position:absolute;top:18px;left:18px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;background:rgba(247,243,234,.14);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 12px;border-radius:999px;color:var(--ouro-2)}
+.card a.mini{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--ouro-2);border-bottom:1px solid rgba(228,216,184,.4);padding-bottom:3px}
+@media(min-width:760px){.painel.on{grid-template-columns:repeat(2,1fr)}}
+.aviso-proc{margin-top:26px;font-size:13px;color:rgba(247,243,234,.55);max-width:70ch}
+
+/* ---------- jornada ---------- */
+.jornada{padding:clamp(80px,12vw,140px) 0;background:var(--creme-2)}
+.passos{display:grid;gap:14px;margin-top:44px;counter-reset:p}
+.passo{background:var(--creme);border-radius:22px;padding:28px 24px;position:relative;border:1px solid var(--linha);transition:transform .4s var(--ease),box-shadow .4s}
+.passo:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(47,48,39,.45)}
+.passo::before{counter-increment:p;content:"0" counter(p);font-family:var(--serif);font-size:54px;line-height:1;color:var(--ouro);display:block;margin-bottom:14px}
+.passo h3{font-size:26px;margin-bottom:8px}
+.passo p{font-size:14.5px;color:var(--tinta-2)}
+@media(min-width:760px){.passos{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1050px){.passos{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- dra ---------- */
+.dra{padding:clamp(80px,12vw,140px) 0}
+.dra .grid{display:grid;gap:40px;align-items:center}
+.dra .fotos{position:relative;min-height:420px}
+.dra .f1{width:78%;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(47,48,39,.6)}
+.dra .f2{position:absolute;right:0;bottom:-10px;width:46%;border-radius:20px;overflow:hidden;border:6px solid var(--creme);box-shadow:0 30px 60px -30px rgba(47,48,39,.6)}
+.dra .f1 img,.dra .f2 img{width:100%;height:100%;object-fit:cover}
+.dra blockquote{font-family:var(--serif);font-size:clamp(26px,4.4vw,36px);font-style:italic;line-height:1.2;color:var(--oliva-700);margin:24px 0;padding-left:22px;border-left:2px solid var(--ouro)}
+.dra .ig{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-weight:600;font-size:14px;color:var(--oliva-700);border-bottom:1px solid var(--ouro);padding-bottom:4px}
+@media(min-width:900px){.dra .grid{grid-template-columns:1fr 1fr;gap:80px}}
+
+/* ---------- universo ---------- */
+.universo{background:var(--oliva-900);color:var(--creme);padding:clamp(70px,10vw,120px) 0}
+.universo .eyebrow{color:var(--ouro)}
+.bolhas{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin-top:36px;padding:4px 2px 10px;scroll-snap-type:x mandatory}
+.bolhas::-webkit-scrollbar{display:none}
+.bolha{flex:none;text-align:center;scroll-snap-align:start}
+.bolha .anel{width:104px;height:104px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,var(--ouro),var(--ouro-esc),var(--ouro-2),var(--ouro))}
+.bolha .anel img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--oliva-900)}
+.bolha span{display:block;margin-top:10px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ouro-2)}
+
+/* ---------- faq ---------- */
+.faq{padding:clamp(80px,12vw,140px) 0}
+.faq .grid{display:grid;gap:40px}
+details{border-top:1px solid var(--linha);padding:22px 0}
+details:last-child{border-bottom:1px solid var(--linha)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-family:var(--serif);font-size:23px;line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:26px;color:var(--ouro-esc);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--tinta-2);font-size:15px;max-width:62ch}
+@media(min-width:900px){.faq .grid{grid-template-columns:.8fr 1.2fr;gap:80px}}
+
+/* ---------- agendar ---------- */
+.agendar{background:var(--oliva-700);color:var(--creme);padding:clamp(80px,12vw,140px) 0;overflow:hidden}
+.agendar::before{content:"";position:absolute;width:620px;height:620px;right:-260px;top:-200px;border-radius:50%;border:1px solid rgba(201,185,143,.22);box-shadow:0 0 0 60px rgba(201,185,143,.04),0 0 0 140px rgba(201,185,143,.03)}
+.agendar .eyebrow{color:var(--ouro)}
+.agendar h2 em{color:var(--ouro)}
+.agendar .grid{display:grid;gap:44px;position:relative}
+.form{background:var(--creme);color:var(--tinta);border-radius:26px;padding:clamp(22px,4vw,36px);box-shadow:0 40px 80px -40px rgba(0,0,0,.5)}
+.form label{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--tinta-2);margin:0 0 8px}
+.campo{margin-bottom:18px}
+.form input,.form select,.form textarea{width:100%;padding:15px 16px;border-radius:14px;border:1px solid var(--linha);background:#fff;font-size:16px;outline:none;transition:border .3s,box-shadow .3s}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--ouro-esc);box-shadow:0 0 0 4px rgba(201,185,143,.25)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:10px 15px;border-radius:999px;border:1px solid var(--linha);background:#fff;font-size:14px;cursor:pointer;transition:.25s;user-select:none}
+.chip.on{background:var(--oliva-700);color:var(--creme);border-color:var(--oliva-700)}
+.form .btn{width:100%;margin-top:6px;padding:18px}
+.form small{display:block;text-align:center;margin-top:12px;color:var(--tinta-2);font-size:12.5px}
+.info{display:grid;gap:18px;margin-top:30px}
+.info div{display:flex;gap:14px;align-items:flex-start}
+.info svg{width:22px;height:22px;flex:none;color:var(--ouro);margin-top:2px}
+.info b{display:block;font-weight:600}
+.info span{color:rgba(247,243,234,.75);font-size:14.5px}
+@media(min-width:900px){.agendar .grid{grid-template-columns:1fr 1fr;gap:80px;align-items:start}}
+
+/* ---------- rodapé ---------- */
+footer{background:var(--oliva-900);color:rgba(247,243,234,.7);padding:60px 0 120px;font-size:14px}
+footer .marca{margin-bottom:18px}
+footer .linhas{display:flex;flex-wrap:wrap;gap:10px 26px;margin:18px 0}
+footer a:hover{color:var(--ouro-2)}
+footer .demo{display:block;margin-top:26px;font-size:12px;color:rgba(247,243,234,.45)}
+@media(min-width:900px){footer{padding-bottom:60px}}
+
+/* ---------- barra fixa celular ---------- */
+.barra{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:10px;transform:translateY(140%);transition:transform .5s var(--ease)}
+.barra.on{transform:none}
+.barra a{flex:1;padding:15px;border-radius:999px;font-size:14px;font-weight:600;display:flex;justify-content:center;align-items:center;gap:8px;box-shadow:0 18px 40px -16px rgba(0,0,0,.55)}
+.barra .b1{background:var(--ouro);color:var(--oliva-900)}
+.barra .b2{background:var(--oliva-800);color:var(--creme);flex:.55;border:1px solid rgba(201,185,143,.3)}
+@media(min-width:900px){.barra{display:none}}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.vis{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#inicio" class="marca" aria-label="SV Clinic Face & Body">
+      <img src="img/logo.png" alt="Logo SV Clinic">
+      <span><b>SV CLINIC</b><small>Face &amp; Body</small></span>
+    </a>
+    <nav class="menu">
+      <a href="#procedimentos">Procedimentos</a>
+      <a href="#jornada">Como funciona</a>
+      <a href="#dra">A Dra. Silmara</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-ouro js-wa" href="#agendar" data-msg="Olá! Vim pelo site e quero agendar uma avaliação na SV Clinic.">Agendar</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1800&q=72&auto=format&fit=crop" alt="Cliente em tratamento facial" fetchpriority="high"></div>
+  <div class="hero-sel" aria-hidden="true">
+    <svg viewBox="0 0 120 120"><defs><path id="c" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text font-size="10.5" letter-spacing="4.2" fill="#c9b98f" font-family="Manrope"><textPath href="#c">FACE · BODY · SKIN · BRASÍLIA · </textPath></text></svg>
+    <img src="img/logo.png" alt="">
+  </div>
+  <div class="wrap">
+    <div class="eyebrow rv">SV Clinic · Face &amp; Body · Brasília</div>
+    <h1 class="rv d1">A beleza de <em>ser você.</em></h1>
+    <p class="rv d2">Harmonização facial e glútea, lábios e cuidados com a pele com planejamento individual, para realçar o que já é seu, com naturalidade.</p>
+    <div class="acoes rv d3">
+      <a class="btn btn-ouro js-wa" href="#agendar" data-msg="Olá! Vim pelo site e quero agendar uma avaliação na SV Clinic.">
+        <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Agendar avaliação
+      </a>
+      <a class="btn btn-linha" href="#procedimentos">Ver procedimentos</a>
+    </div>
+  </div>
+  <span class="scroll-dica" aria-hidden="true"></span>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div class="faixa-trilho">
+    <span>Harmonização facial</span><span>Preenchimento labial</span><span>Harmonização glútea</span><span>Limpeza de pele</span><span>Skin care</span><span>Você merece a melhor experiência</span>
+    <span>Harmonização facial</span><span>Preenchimento labial</span><span>Harmonização glútea</span><span>Limpeza de pele</span><span>Skin care</span><span>Você merece a melhor experiência</span>
+  </div>
+</div>
+
+<section class="manifesto">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow rv">A clínica</div>
+      <h2 class="rv d1">Realçar, <em>não transformar.</em></h2>
+      <p class="lead rv d2">Na SV Clinic, cada procedimento começa ouvindo você. A ideia não é mudar quem você é: é valorizar seus traços, cuidar da pele e do corpo com técnica e um olhar estético apurado.</p>
+      <div class="pilares">
+        <div class="pilar rv"><i>i.</i><div><b>Avaliação individual</b><span>Seu rosto e seu corpo analisados com calma, antes de qualquer indicação.</span></div></div>
+        <div class="pilar rv d1"><i>ii.</i><div><b>Resultado natural</b><span>Planejamento pensado para harmonia e proporção, sem exageros.</span></div></div>
+        <div class="pilar rv d2"><i>iii.</i><div><b>Experiência acolhedora</b><span>Um espaço pensado para você se sentir à vontade do começo ao fim.</span></div></div>
+      </div>
+    </div>
+    <div class="arco rv d2">
+      <div class="foto"><img src="img/clinica.jpg" alt="Entrada da SV Clinic Face & Body"></div>
+      <div class="selo"><b>Face &amp; Body</b>Harmonização facial &amp; glútea em Brasília</div>
+    </div>
+  </div>
+</section>
+
+<section class="procs" id="procedimentos">
+  <div class="wrap">
+    <div class="eyebrow rv">Procedimentos</div>
+    <h2 class="rv d1">Feito para <em>você.</em></h2>
+    <p class="lead rv d2">Escolha uma área e veja o que a SV Clinic oferece. A indicação final é sempre feita na avaliação.</p>
+
+    <div class="abas" role="tablist">
+      <button class="aba" role="tab" aria-selected="true" data-p="face">Face</button>
+      <button class="aba" role="tab" aria-selected="false" data-p="body">Body</button>
+      <button class="aba" role="tab" aria-selected="false" data-p="skin">Skin</button>
+    </div>
+
+    <div class="painel on" id="p-face">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1713085085470-fba013d67e65?w=1000&q=70&auto=format&fit=crop" alt="Procedimento de harmonização facial" loading="lazy">
+        <span class="tag">Face</span>
+        <div class="txt"><h3>Harmonização facial</h3><p>Equilíbrio e proporção entre os traços do rosto, com planejamento personalizado e foco em naturalidade.</p><a class="mini js-wa" href="#agendar" data-msg="Olá! Tenho interesse em harmonização facial. Pode me passar mais informações?">Quero saber mais →</a></div>
+      </article>
+      <article class="card">
+        <img src="img/labios.jpg" alt="Marcação para preenchimento labial na SV Clinic" loading="lazy">
+        <span class="tag">Face</span>
+        <div class="txt"><h3>Lábios</h3><p>Preenchimento labial para contorno, volume e hidratação na medida certa para o seu rosto.</p><a class="mini js-wa" href="#agendar" data-msg="Olá! Tenho interesse em preenchimento labial. Pode me passar mais informações?">Quero saber mais →</a></div>
+      </article>
+    </div>
+
+    <div class="painel" id="p-body">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1544717304-a2db4a7b16ee?w=1000&q=70&auto=format&fit=crop" alt="Cuidados corporais" loading="lazy">
+        <span class="tag">Body</span>
+        <div class="txt"><h3>Harmonização glútea</h3><p>Contorno e projeção do glúteo com técnica e planejamento individual, respeitando o seu biotipo.</p><a class="mini js-wa" href="#agendar" data-msg="Olá! Tenho interesse em harmonização glútea. Pode me passar mais informações?">Quero saber mais →</a></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1643684391140-c5056cfd3436?w=1000&q=70&auto=format&fit=crop" alt="Tratamento estético" loading="lazy">
+        <span class="tag">Body</span>
+        <div class="txt"><h3>Avaliação corporal</h3><p>Não sabe por onde começar? A avaliação mostra quais cuidados fazem sentido para o seu objetivo.</p><a class="mini js-wa" href="#agendar" data-msg="Olá! Quero fazer uma avaliação corporal na SV Clinic.">Quero minha avaliação →</a></div>
+      </article>
+    </div>
+
+    <div class="painel" id="p-skin">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=1000&q=70&auto=format&fit=crop" alt="Limpeza de pele" loading="lazy">
+        <span class="tag">Skin</span>
+        <div class="txt"><h3>Limpeza de pele</h3><p>Higienização profunda, extração cuidadosa e hidratação para uma pele mais leve, limpa e luminosa.</p><a class="mini js-wa" href="#agendar" data-msg="Olá! Quero agendar uma limpeza de pele na SV Clinic.">Quero agendar →</a></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?w=1000&q=70&auto=format&fit=crop" alt="Tratamento de skincare" loading="lazy">
+        <span class="tag">Skin</span>
+        <div class="txt"><h3>Protocolos de pele</h3><p>Cuidados pensados para o seu tipo de pele, com orientação para manter o resultado em casa.</p><a class="mini js-wa" href="#agendar" data-msg="Olá! Quero saber dos protocolos de pele da SV Clinic.">Quero saber mais →</a></div>
+      </article>
+    </div>
+
+    <p class="aviso-proc">Resultados variam de pessoa para pessoa. Todo procedimento é indicado após avaliação individual.</p>
+  </div>
+</section>
+
+<section class="jornada" id="jornada">
+  <div class="wrap">
+    <div class="eyebrow rv">Como funciona</div>
+    <h2 class="rv d1">Sua jornada <em>na SV.</em></h2>
+    <div class="passos">
+      <div class="passo rv"><h3>Conversa</h3><p>Você chama no WhatsApp, conta o que deseja e escolhe o melhor dia para vir.</p></div>
+      <div class="passo rv d1"><h3>Avaliação</h3><p>Análise do rosto, da pele ou do corpo e conversa sincera sobre o que faz sentido para você.</p></div>
+      <div class="passo rv d2"><h3>Procedimento</h3><p>Realizado com técnica, cuidado e em um ambiente pensado para o seu conforto.</p></div>
+      <div class="passo rv d3"><h3>Acompanhamento</h3><p>Orientações de cuidado depois do procedimento e retorno para acompanhar sua evolução.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dra" id="dra">
+  <div class="wrap grid">
+    <div class="fotos rv">
+      <div class="f1"><img src="img/atendimento.jpg" alt="Atendimento na SV Clinic" loading="lazy"></div>
+      <div class="f2"><img src="img/clinica.jpg" alt="Ambiente da SV Clinic" loading="lazy"></div>
+    </div>
+    <div>
+      <div class="eyebrow rv">Fundadora</div>
+      <h2 class="rv d1">Dra. Silmara <em>Varela</em></h2>
+      <blockquote class="rv d2">“Você merece a melhor experiência.”</blockquote>
+      <p class="lead rv d2">À frente da SV Clinic, a Dra. Silmara Varela conduz cada atendimento de perto, da avaliação ao acompanhamento, com um olhar que valoriza a beleza natural de cada paciente.</p>
+      <a class="ig rv d3" href="https://www.instagram.com/drasilmaravarela/" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        @drasilmaravarela
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="universo">
+  <div class="wrap">
+    <div class="eyebrow rv">No Instagram</div>
+    <h2 class="rv d1">Universo <em>SV.</em></h2>
+    <div class="bolhas rv d2">
+      <a class="bolha" href="https://www.instagram.com/svclinicoficial/" target="_blank" rel="noopener"><div class="anel"><img src="img/logo.png" alt="SV Clinic"></div><span>Clinic</span></a>
+      <a class="bolha" href="https://www.instagram.com/svclinicoficial/" target="_blank" rel="noopener"><div class="anel"><img src="img/face.jpg" alt="Face"></div><span>Face</span></a>
+      <a class="bolha" href="https://www.instagram.com/svclinicoficial/" target="_blank" rel="noopener"><div class="anel"><img src="img/skin.jpg" alt="Skin"></div><span>Skin</span></a>
+      <a class="bolha" href="https://www.instagram.com/svclinicoficial/" target="_blank" rel="noopener"><div class="anel"><img src="img/labios.jpg" alt="Lábios"></div><span>Lips</span></a>
+      <a class="bolha" href="https://www.instagram.com/svclinicoficial/" target="_blank" rel="noopener"><div class="anel"><img src="img/atendimento.jpg" alt="Atendimento"></div><span>Elas na SV</span></a>
+    </div>
+    <p style="margin-top:26px;color:rgba(247,243,234,.7)">Acompanhe os bastidores e resultados em <a href="https://www.instagram.com/svclinicoficial/" target="_blank" rel="noopener" style="color:var(--ouro-2);border-bottom:1px solid var(--ouro)">@svclinicoficial</a></p>
+  </div>
+</section>
+
+<section class="faq" id="duvidas">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow rv">Dúvidas</div>
+      <h2 class="rv d1">Antes de <em>agendar.</em></h2>
+      <p class="lead rv d2" style="margin-top:18px">Não achou sua pergunta? Chama no WhatsApp que a equipe responde.</p>
+    </div>
+    <div class="rv d1">
+      <details><summary>Preciso fazer avaliação antes?</summary><p>Sim. A avaliação é o momento de entender o seu objetivo e indicar o procedimento certo para você, com segurança.</p></details>
+      <details><summary>A harmonização fica artificial?</summary><p>O planejamento da SV Clinic busca proporção e naturalidade. A ideia é realçar seus traços, não mudar quem você é.</p></details>
+      <details><summary>Quanto tempo dura uma limpeza de pele?</summary><p>Em média de 60 a 90 minutos, variando de acordo com o tipo e a necessidade da pele.</p></details>
+      <details><summary>Com que frequência devo fazer limpeza de pele?</summary><p>Geralmente a cada 30 a 60 dias, mas a recomendação ideal é feita na avaliação.</p></details>
+      <details><summary>Como faço para agendar?</summary><p>Pelo formulário abaixo ou direto no WhatsApp. É só escolher o procedimento e o melhor período.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="agendar" id="agendar">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow rv">Agendamento</div>
+      <h2 class="rv d1">Seu momento <em>começa aqui.</em></h2>
+      <p class="lead rv d2" style="color:rgba(247,243,234,.75);margin-top:18px">Preencha em 20 segundos. A mensagem já chega pronta no WhatsApp da clínica.</p>
+      <div class="info rv d3">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Onde estamos</b><span id="endereco">Brasília - DF</span></div></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Atendimento</b><span>Com hora marcada</span></div></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><div><b>Instagram</b><span><a href="https://www.instagram.com/svclinicoficial/" target="_blank" rel="noopener">@svclinicoficial</a></span></div></div>
+      </div>
+    </div>
+    <form class="form rv d1" id="form">
+      <div class="campo"><label for="nome">Seu nome</label><input id="nome" required placeholder="Como podemos te chamar?" autocomplete="given-name"></div>
+      <div class="campo"><label>Procedimento de interesse</label>
+        <div class="chips" id="chips">
+          <span class="chip on">Avaliação</span><span class="chip">Harmonização facial</span><span class="chip">Lábios</span><span class="chip">Harmonização glútea</span><span class="chip">Limpeza de pele</span><span class="chip">Protocolos de pele</span>
+        </div>
+      </div>
+      <div class="campo"><label for="periodo">Melhor período</label>
+        <select id="periodo"><option>Manhã</option><option>Tarde</option><option>Noite</option><option>Tanto faz</option></select>
+      </div>
+      <div class="campo"><label for="obs">Quer contar algo? (opcional)</label><textarea id="obs" rows="2" placeholder="Ex.: é minha primeira vez"></textarea></div>
+      <button class="btn btn-escuro" type="submit">
+        <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Enviar pelo WhatsApp
+      </button>
+      <small>Você revisa a mensagem antes de enviar.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#inicio" class="marca"><img src="img/logo.png" alt=""><span><b>SV CLINIC</b><small>Face &amp; Body</small></span></a>
+    <p>Harmonização facial &amp; glútea, lábios e limpeza de pele em Brasília - DF.</p>
+    <div class="linhas">
+      <a href="https://www.instagram.com/svclinicoficial/" target="_blank" rel="noopener">@svclinicoficial</a>
+      <a href="https://www.instagram.com/drasilmaravarela/" target="_blank" rel="noopener">@drasilmaravarela</a>
+      <a href="#agendar">Agendar avaliação</a>
+    </div>
+    <p>© 2026 SV Clinic Face &amp; Body</p>
+    <small class="demo">Prévia de demonstração feita com dados públicos do Instagram. Ainda não é o site oficial da SV Clinic.</small>
+  </div>
+</footer>
+
+<div class="barra" id="barra">
+  <a class="b1 js-wa" href="#agendar" data-msg="Olá! Vim pelo site e quero agendar uma avaliação na SV Clinic.">Agendar avaliação</a>
+  <a class="b2" href="#procedimentos">Procedimentos</a>
+</div>
+
+<script>
+/* WhatsApp da clínica (link da bio). Preencher com DDI+DDD+número, só dígitos. */
+var WHATS = "";
+function waLink(msg){ return (WHATS ? "https://wa.me/" + WHATS : "https://www.instagram.com/svclinicoficial/") + (WHATS ? "?text=" + encodeURIComponent(msg) : ""); }
+document.querySelectorAll(".js-wa").forEach(function(a){
+  if(!WHATS) return;
+  a.href = waLink(a.dataset.msg); a.target = "_blank"; a.rel = "noopener";
+});
+
+/* header e barra */
+var top_ = document.getElementById("top"), barra = document.getElementById("barra");
+function onScroll(){ var y = scrollY; top_.classList.toggle("solid", y > 40); barra.classList.toggle("on", y > innerHeight * .7); }
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+/* abas */
+document.querySelectorAll(".aba").forEach(function(b){
+  b.addEventListener("click", function(){
+    document.querySelectorAll(".aba").forEach(function(x){ x.setAttribute("aria-selected", x === b); });
+    document.querySelectorAll(".painel").forEach(function(p){ p.classList.toggle("on", p.id === "p-" + b.dataset.p); });
+  });
+});
+
+/* chips */
+document.querySelectorAll("#chips .chip").forEach(function(c){
+  c.addEventListener("click", function(){ c.classList.toggle("on"); });
+});
+
+/* formulário -> WhatsApp */
+document.getElementById("form").addEventListener("submit", function(e){
+  e.preventDefault();
+  var nome = document.getElementById("nome").value.trim();
+  var procs = [].map.call(document.querySelectorAll("#chips .chip.on"), function(c){ return c.textContent; });
+  var msg = "Olá, SV Clinic! Me chamo " + nome + ".\n" +
+            "Tenho interesse em: " + (procs.length ? procs.join(", ") : "Avaliação") + ".\n" +
+            "Melhor período: " + document.getElementById("periodo").value + ".";
+  var obs = document.getElementById("obs").value.trim();
+  if (obs) msg += "\nObs.: " + obs;
+  window.open(waLink(msg), "_blank");
+});
+
+/* reveal */
+var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("vis"); io.unobserve(en.target); } }); }, {threshold:.12, rootMargin:"0px 0px -40px 0px"});
+document.querySelectorAll(".rv").forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
