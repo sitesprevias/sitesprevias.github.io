@@ -99,7 +99,7 @@
     "talison-barbearia": "2026-12-05T16:00:00-03:00",
     "barbearia-mineiro": "2026-12-05T16:00:00-03:00",
     // avulso 02/12: data provisória (72h a partir de agora); ajustar para envio+72h quando a mensagem sair
-    "barbearia-nogueira": "2026-12-05T19:00:00-03:00",
+    "barbearia-nogueira": "2026-12-11T17:00:00-03:00", // reativada 08/12: Samuel respondeu (ordem de chegada)
     // lote 02/12 noite (Jarvis): data provisória, ajustar para envio+72h
     "studio-wandersom-matos": "2026-12-11T16:00:00-03:00", // reativada 08/12: respondeu "sim" ao follow-up
     "felipe-santana-barber": "2026-12-05T20:00:00-03:00",
