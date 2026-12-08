@@ -21,7 +21,7 @@
     "sr-imperio-da-beleza": "2026-12-06T14:00:00-03:00",
     "amora-kids": "2026-12-09T15:35:00-03:00",
     "fofoletes-baby-kids": "2026-12-06T14:00:00-03:00",
-    "fama-music": "2026-12-06T14:00:00-03:00",
+    "fama-music": "2026-12-11T17:00:00-03:00", // reativada 08/12 (respondeu, em negociação)
     // enviadas antes de 01/12: 72h contadas a partir de 01/12
     "barbearia-aguas-claras": "2026-12-04T20:00:00-03:00",
     "barbearia-brasil": "2026-12-04T20:00:00-03:00",
