@@ -21,7 +21,7 @@
     "sr-imperio-da-beleza": "2026-12-06T14:00:00-03:00",
     "amora-kids": "2026-12-09T15:35:00-03:00",
     "fofoletes-baby-kids": "2026-12-06T14:00:00-03:00",
-    "fama-music": "2026-12-06T14:00:00-03:00",
+    "fama-music": "2026-12-11T16:00:00-03:00", // reativada 08/12: respondeu ao follow-up
     // enviadas antes de 01/12: 72h contadas a partir de 01/12
     "barbearia-aguas-claras": "2026-12-04T20:00:00-03:00",
     "barbearia-brasil": "2026-12-04T20:00:00-03:00",
@@ -88,7 +88,7 @@
     // avulso 02/12: data provisória (72h a partir de agora); ajustar para envio+72h quando a mensagem sair
     "barbearia-nogueira": "2026-12-05T19:00:00-03:00",
     // lote 02/12 noite (Jarvis): data provisória, ajustar para envio+72h
-    "studio-wandersom-matos": "2026-12-05T20:00:00-03:00",
+    "studio-wandersom-matos": "2026-12-11T16:00:00-03:00", // reativada 08/12: respondeu "sim" ao follow-up
     "felipe-santana-barber": "2026-12-05T20:00:00-03:00",
     "vania-castro-hair": "2026-12-05T20:00:00-03:00",
     "estudio-vik-bitar": "2026-12-05T20:00:00-03:00",
