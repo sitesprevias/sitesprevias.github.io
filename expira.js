@@ -4,19 +4,19 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
-    // lote 08/12 (Santa Maria): data provisória, ajustar para envio+72h quando a mensagem sair
-    "sophistique-estetica-e-beleza": "2026-12-11T21:00:00-03:00",
-    "barbearia-sete-passos": "2026-12-11T21:00:00-03:00",
-    "stillus-barber-shop": "2026-12-11T21:00:00-03:00",
-    "perceus-barbearia": "2026-12-11T21:00:00-03:00",
-    "barbearia-the-wallkers": "2026-12-11T21:00:00-03:00",
-    "el-matcho-barbearia": "2026-12-11T21:00:00-03:00",
-    "ellos-cabeleireiros": "2026-12-11T21:00:00-03:00",
-    "studio-larissa-ferreira-hair": "2026-12-11T21:00:00-03:00",
-    "anne-estetica-e-saude": "2026-12-11T21:00:00-03:00",
-    "sanglard-beauty-clinic": "2026-12-11T21:00:00-03:00",
-    "lu-boutique": "2026-12-11T21:00:00-03:00",
-    "larissa-ferreira-moda-modesta": "2026-12-11T21:00:00-03:00",
+    // lote 08/12 (Santa Maria), enviadas 08/12 ~17h
+    "sophistique-estetica-e-beleza": "2026-12-11T17:00:00-03:00",
+    "barbearia-sete-passos": "2026-12-11T17:00:00-03:00",
+    "stillus-barber-shop": "2026-12-11T17:00:00-03:00",
+    "perceus-barbearia": "2026-12-11T17:00:00-03:00",
+    "barbearia-the-wallkers": "2026-12-11T17:00:00-03:00",
+    "el-matcho-barbearia": "2026-12-11T17:00:00-03:00",
+    "ellos-cabeleireiros": "2026-12-11T17:00:00-03:00",
+    "studio-larissa-ferreira-hair": "2026-12-11T17:00:00-03:00",
+    "anne-estetica-e-saude": "2026-12-11T17:00:00-03:00",
+    "sanglard-beauty-clinic": "2026-12-11T17:00:00-03:00",
+    "lu-boutique": "2026-12-11T17:00:00-03:00",
+    "larissa-ferreira-moda-modesta": "2026-12-11T17:00:00-03:00",
     // BARBEARIA PH (Taguatinga Norte), enviada 05/12 ~21h10
     "barbearia-ph": "2026-12-08T21:00:00-03:00",
     // lote 03/12 tarde (Taguatinga/Ceilândia), enviadas 03/12 ~15h45
