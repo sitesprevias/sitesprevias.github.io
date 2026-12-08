@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" style="color-scheme:dark">
 <head>
 <meta charset="UTF-8">
 <script src="../expira.js"></script>
@@ -150,7 +150,7 @@ section{position:relative;padding:clamp(72px,12vw,128px) 0}
 /* ---------- serviços ---------- */
 .tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:28px calc(var(--gutter) * -1) 22px;padding:0 var(--gutter);scroll-snap-type:x mandatory}
 .tabs::-webkit-scrollbar{display:none}
-.tab{scroll-snap-align:start;flex:none;padding:11px 18px;border-radius:999px;border:1px solid var(--linha);font-weight:700;font-size:.9rem;color:var(--texto-suave);transition:all .25s}
+.tab{scroll-snap-align:start;flex:none;padding:11px 18px;border-radius:999px;border:1px solid var(--linha);font-weight:700;font-size:.9rem;color:var(--texto-suave);transition:color .2s,background-color .2s,border-color .2s,transform .2s,opacity .2s .25s}
 .tab[aria-selected="true"]{background:var(--creme);color:var(--verde-900);border-color:var(--creme)}
 .svc-list{display:grid;gap:10px}
 @media(min-width:800px){.svc-list{grid-template-columns:1fr 1fr;gap:12px 16px}}
@@ -237,7 +237,7 @@ select:focus,input:focus{outline:2px solid var(--cobre-2);outline-offset:2px}
 select option{background:var(--verde-800)}
 .pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
 .pills::-webkit-scrollbar{display:none}
-.pill{flex:none;padding:10px 14px;border-radius:12px;border:1px solid var(--linha);background:rgba(16,11,8,.45);font-weight:700;font-size:.86rem;text-align:center;line-height:1.25;transition:all .2s}
+.pill{flex:none;padding:10px 14px;border-radius:12px;border:1px solid var(--linha);background:rgba(16,11,8,.45);font-weight:700;font-size:.86rem;text-align:center;line-height:1.25;transition:color .2s,background-color .2s,border-color .2s,transform .2s,opacity .2s .2s}
 .pill small{display:block;font-size:.7rem;color:var(--texto-suave);font-weight:600}
 .pill[aria-pressed="true"]{background:var(--creme);color:var(--verde-900);border-color:var(--creme)}
 .pill[aria-pressed="true"] small{color:var(--verde-600)}
@@ -291,6 +291,12 @@ footer .demo{display:block;margin-top:14px;font-size:.74rem;opacity:.75}
 footer .wordmark{font-size:1.7rem;text-align:center}
 .svc-price .cons{font-size:.78rem;font-weight:700;color:var(--texto-suave);font-family:var(--sans)}
 .h1-kicker{display:block;font-family:var(--sans,inherit);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;opacity:.8;margin-bottom:14px;font-style:normal}
+
+:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;z-index:999;padding:10px 16px;border-radius:10px;background:#fff;color:#111;font-weight:700}
+.skip:focus{top:12px}
+html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+h1,h2{text-wrap:balance}
 </style>
 <script type="application/ld+json">
 {
@@ -382,6 +388,7 @@ footer .wordmark{font-size:1.7rem;text-align:center}
 <link rel="canonical" href="https://sitesprevias.github.io/barbearia-sete-passos/">
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="top" id="top">
   <div class="wrap">
@@ -393,7 +400,7 @@ footer .wordmark{font-size:1.7rem;text-align:center}
   </div>
 </header>
 
-<main>
+<main id="conteudo">
 <section class="hero" id="inicio">
   <div class="hero-bg" role="img" aria-label="Barbearia Sete Passos - Total Ville"></div>
   <div class="wrap">

@@ -142,6 +142,12 @@ footer .wrap{display:grid;gap:10px;text-align:center;justify-items:center}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;transition-delay:calc(var(--i,0)*60ms)}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 .h1-kicker{display:block;font-family:var(--sans,inherit);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;opacity:.8;margin-bottom:14px;font-style:normal}
+
+:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;z-index:999;padding:10px 16px;border-radius:10px;background:#fff;color:#111;font-weight:700}
+.skip:focus{top:12px}
+html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+h1,h2{text-wrap:balance}
 </style>
 <script type="application/ld+json">
 {
@@ -227,6 +233,7 @@ footer .wrap{display:grid;gap:10px;text-align:center;justify-items:center}
 <link rel="canonical" href="https://sitesprevias.github.io/lu-boutique/">
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="ann" aria-hidden="true"><div class="mq"><span>Roupas, marcas e bolsas</span><span>Preço justo</span><span>Nota 5,0 no Google</span><span>QR 217 · Santa Maria</span><span>Pedido pelo WhatsApp</span><span>Roupas, marcas e bolsas</span><span>Preço justo</span><span>Nota 5,0 no Google</span><span>QR 217 · Santa Maria</span><span>Pedido pelo WhatsApp</span></div></div>
 <header class="top">
   <div class="wrap">
@@ -236,7 +243,7 @@ footer .wrap{display:grid;gap:10px;text-align:center;justify-items:center}
   </div>
 </header>
 
-<main>
+<main id="conteudo">
 <section class="hero" id="inicio">
   <div class="wrap">
     <div class="hero-card">
