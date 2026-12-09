@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<script src="../expira.js"></script>
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Óticas Ohana — Óculos de sol no Recanto das Emas</title>
+<meta name="claude:search" content="Vitrine 3D de óculos de sol de uma ótica: os modelos formam uma esfera vista por uma lente, que se abre numa grade livre para arrastar e num destaque do produto com botão de WhatsApp. Fundo claro com linhas topográficas, filtros em pílula e logo vermelha. Catálogo interativo, prévia de site de ótica.">
+<meta name="description" content="Óticas Ohana, Recanto das Emas (Brasília/DF): óculos de sol e de grau, lentes de contato e óculos prontos em 30 minutos. Veja a vitrine e chame no WhatsApp.">
+<meta name="theme-color" content="#EEEAE7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Optician","name":"Óticas Ohana","address":{"@type":"PostalAddress","streetAddress":"Avenida Recanto, Quadra 203, Lote 11, Loja 01","addressLocality":"Recanto das Emas, Brasília","addressRegion":"DF","postalCode":"72610-321","addressCountry":"BR"},"telephone":"+55 61 99607-6062","openingHours":"Mo-Fr 09:00-18:00","sameAs":["https://www.instagram.com/otica.ohana.recanto_das_emas/"]}</script>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html.lenis,html.lenis body{height:auto}
+html.lenis-stopped{overflow:hidden}
+body{background:#EEEAE7;color:#1E1A1A;font-family:Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+#bg,#gl{position:fixed;inset:0;width:100vw;height:100vh;display:block}
+#bg{z-index:0}
+#gl{z-index:1;touch-action:pan-y}
+#gl.hot{cursor:pointer}
+#gl.free{touch-action:none;cursor:grab}
+#gl.free.hot{cursor:pointer}
+#gl.free.drag{cursor:grabbing}
+#shadow{position:fixed;z-index:1;left:50%;transform:translateX(-50%);height:60px;pointer-events:none;opacity:0;background:radial-gradient(closest-side,rgba(30,26,26,.16),transparent)}
+button{font:inherit;color:inherit;border:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:2px solid #D11F1F;outline-offset:2px}
+#brand{position:fixed;top:22px;left:28px;z-index:5;display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;opacity:0;transform:translateY(var(--ty,0px))}
+#brand img{width:38px;height:38px;border-radius:50%;display:block;box-shadow:0 1px 3px rgba(18,23,28,.14)}
+#brand b{display:block;font-weight:600;font-size:13px;letter-spacing:.01em}
+#brand small{display:block;font-size:11px;color:rgba(30,26,26,.6)}
+#pill{position:fixed;top:26px;right:28px;z-index:5;display:flex;align-items:center;gap:4px;padding:5px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);border-radius:999px;box-shadow:0 1px 2px rgba(18,23,28,.06),0 6px 22px rgba(18,23,28,.06);font-size:12px;opacity:0;transform:translate(var(--tx,0px),var(--ty,0px))}
+#pill button{border-radius:999px;transition:background .25s,color .25s;white-space:nowrap}
+#plus{width:30px;height:30px;flex:none;display:grid;place-items:center;background:#fff;box-shadow:0 1px 3px rgba(18,23,28,.12);margin-right:4px}
+#plus svg{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+#plus.on svg{transform:rotate(45deg)}
+#pill .tg{padding:7px 12px}
+#pill .tg.active{background:rgba(209,31,31,.10);color:#B3191A;font-weight:500}
+.seg{display:flex;gap:2px;margin-left:6px;padding-left:6px}
+.seg button{padding:7px 11px}
+.seg button.sel{background:#D11F1F;color:#fff;font-weight:500}
+#minus{position:fixed;bottom:7vh;left:50%;transform:translateX(-50%);z-index:5;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 1px 3px rgba(18,23,28,.12),0 6px 18px rgba(18,23,28,.08);opacity:0;pointer-events:none}
+#focus{position:fixed;left:0;right:0;top:0;z-index:3;pointer-events:none;opacity:0}
+#focus .name{position:absolute;left:0;right:0;text-align:center;font-size:15px;letter-spacing:.005em}
+#focus .row{position:absolute;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:44px}
+#focus .price{font-size:15px}
+#focus .buy{font:500 12.5px Inter,system-ui,sans-serif;color:#fff;background:#D11F1F;border-radius:999px;padding:9px 22px;text-decoration:none;pointer-events:none}
+#focus.live .buy{pointer-events:auto}
+#credit{position:fixed;left:50%;bottom:18px;z-index:5;transform:translateX(-50%);font-size:11px;color:rgba(30,26,26,.6);background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(30,26,26,.1);border-radius:999px;padding:6px 14px;text-decoration:none;white-space:nowrap;opacity:0;pointer-events:none;transition:color .25s}
+#credit:hover{color:#1E1A1A}
+#hoverTag{position:fixed;z-index:4;left:0;top:0;transform:translateX(-50%);text-align:center;font-size:10.5px;line-height:1.45;color:rgba(30,26,26,.55);pointer-events:none;opacity:0;white-space:nowrap}
+#hoverTag span{display:block}
+#close{position:fixed;z-index:5;left:0;top:0;width:26px;height:26px;border:1px solid #1E1A1A;border-radius:4px;background:transparent;display:grid;place-items:center;opacity:0;pointer-events:none}
+main{position:relative;z-index:2;pointer-events:none}
+.sec{height:100vh;pointer-events:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:760px){
+  #brand{top:12px;left:50%;--tx:-50%;transform:translate(-50%,var(--ty,0px));gap:8px}
+  #brand img{width:30px;height:30px}
+  #brand b{font-size:12px}#brand small{font-size:10px}
+  #pill{top:54px;right:50%;--tx:50%;font-size:11px;gap:0;padding:4px}
+  #pill .tg,.seg button{padding:6px 8px}
+  #plus{width:26px;height:26px}
+  .seg{margin-left:2px;padding-left:2px}
+  #focus .row{gap:28px}
+  #focus .name,#focus .price{font-size:14px}
+}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<canvas id="gl" role="img" aria-label="Vitrine de óculos de sol da Óticas Ohana"></canvas>
+<div id="shadow"></div>
+<a id="brand" href="https://www.instagram.com/otica.ohana.recanto_das_emas/" target="_blank" rel="noopener" aria-label="Óticas Ohana no Instagram"><img src="data:image/jpeg;base64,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" alt="Logo Óticas Ohana" width="38" height="38"><span><b>Óticas Ohana</b><small>Recanto das Emas · DF</small></span></a>
+<nav id="pill" aria-label="Filtros">
+  <button id="plus" aria-label="Mostrar todos lado a lado" aria-pressed="false"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" stroke="#1E1A1A" stroke-width="1.5" stroke-linecap="round" fill="none"/></svg></button>
+  <button class="tg" data-f="round" aria-pressed="false">Redondo</button>
+  <button class="tg" data-f="aviator" aria-pressed="false">Aviador</button>
+  <button class="tg" data-f="under" aria-pressed="false">Até R$150</button>
+  <div class="seg" role="group" aria-label="Material">
+    <button data-m="all" class="sel" aria-pressed="true">Todos</button>
+    <button data-m="acetate" aria-pressed="false">Acetato</button>
+    <button data-m="metal" aria-pressed="false">Metal</button>
+  </div>
+</nav>
+<button id="minus" aria-label="Voltar para a esfera" tabindex="-1"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10" stroke="#1E1A1A" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+<div id="focus" aria-live="polite"><div class="name"></div><div class="row"><span class="price"></span><a class="buy" target="_blank" rel="noopener" href="#">Quero este</a></div></div>
+<div id="hoverTag" aria-hidden="true"><span></span><span></span></div>
+<button id="close" aria-label="Fechar" tabindex="-1"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1l8 8M9 1l-8 8" stroke="#1E1A1A" stroke-width="1.3" stroke-linecap="round"/></svg></button>
+<a id="credit" href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor!%20Vi%20o%20site%20da%20%C3%93ticas%20Ohana%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener">Site criado por Victor · quero um site assim</a>
+<main>
+  <section class="sec"><h1 class="sr">Óculos de sol Óticas Ohana</h1></section>
+  <section class="sec"><h2 class="sr">Navegue pela vitrine</h2></section>
+  <section class="sec"><h2 class="sr">Modelo em destaque</h2></section>
+</main>
+<script type="module">
+import * as THREE from 'three';
+
+const WA = '556196587904';
+const SHEETS = ['img/sheet0.webp','img/sheet1.webp','img/sheet2.webp','img/sheet3.webp'];
+const SW = 3840, SH = 2160;
+const MODELS = ['Vela','Orla','Nimo','Seren','Arlo','Juno','Kite','Lumen','Rhea','Tova','Ines','Calder','Mara'];
+const STYLES = ['Round','Pilot','Frame','Edit'];
+// x,y,w,h,tags,colour  (sheet = floor(id/20))
+const RAW = `63,69,843,341,RC,Havana Green|1021,71,843,340,RC,Dark Havana|1986,72,836,336,RC,Honey Green|2942,67,831,344,RC,Black Smoke|63,501,839,350,RC,Crystal Green|1023,502,837,345,RC,Smoke Crystal|1983,506,836,348,RC,Steel Blue|2942,504,833,352,RC,Champagne Fade|64,925,842,352,RC,Cream Brown|1028,933,835,335,RC,Tortoise Green|1984,953,841,298,RC,Espresso Oval|2943,962,832,285,RC,Black Oval|63,1369,843,309,RC,Slate Oval|1022,1369,843,312,RC,Honey Oval|1982,1358,841,338,RC,Crystal Blue Fade|2942,1366,834,331,RC,Olive Green|64,1758,843,339,RC,Havana Fade|1021,1767,846,327,RC,Grey Crystal|1982,1770,840,332,RC,Cream Green|2945,1770,831,333,RC,Dark Tortoise|53,80,854,313,AM,Silver Smoke|1011,77,867,311,AM,Gunmetal Green|1987,92,838,289,M,Gold Octagon|2958,99,838,291,RM,Rose Gold Fade|56,521,853,294,M,Black Browline|1014,530,874,301,M,Steel Shield|1987,533,866,304,AM,Silver Octagon Fade|2950,545,850,290,M,Mirror Shield|44,936,882,328,AM,Gold Green|990,947,893,313,AM,Gunmetal Fade|1992,954,849,305,RM,Gold Round Green|2950,984,850,266,AM,Steel Rectangle|52,1396,852,285,M,Black Hexagon|1006,1377,865,309,AM,Silver Mirror|1967,1386,859,295,M,Havana Browline|2960,1390,838,295,RAM,Gunmetal Blue|54,1781,853,303,M,Gold Shield Fade|1008,1787,874,306,M,Gold Hexagon Fade|1987,1793,842,296,AM,Gunmetal Pilot Blue|2949,1809,851,257,RAM,Silver Oval Smoke|66,77,831,331,C,Black Square|1013,135,850,249,C,Havana Slim|1988,87,840,319,C,Steel Blue Square|2971,64,816,356,C,Tortoise Oversize|64,476,840,344,C,Black Cat-Eye|1023,501,839,322,C,Ivory Cat-Eye|1991,501,837,336,C,Olive Cat-Eye|2963,488,821,356,C,Wine Butterfly|62,902,838,323,C,Black Two-Tone|1023,903,841,338,C,Crystal Square|1984,908,847,327,C,Havana Square|2950,934,839,282,C,Slate Rectangle|68,1305,834,338,C,Ivory Square|1027,1330,833,321,C,Crystal Cat-Eye|1986,1303,847,348,C,Black Bold|2955,1311,839,345,C,Tortoise Cat-Eye|55,1723,848,336,C,Olive Square|1018,1745,852,316,C,Wine Rectangle|1986,1718,846,352,C,Ivory Two-Tone|2961,1723,832,362,C,Champagne Crystal|85,66,797,359,-,Ice Mirror Shield|1037,94,806,288,-,Black Sport Wrap|2000,87,799,330,C,Navy Square|2950,113,822,286,RM,Silver Oval|68,502,821,326,C,Black Clubline|1039,484,810,356,-,White Ice Shield|1987,494,817,344,C,Tortoise Block|2949,511,824,313,M,Amber Rimless|77,914,811,342,-,Graphite Shield|1035,951,815,287,-,Grey Ice Sport|1996,915,804,354,C,Black Butterfly|2953,912,820,362,-,Black Green Shield|57,1339,840,331,RC,Blue Oval|1034,1351,816,304,M,Gunmetal Half-Rim|2002,1339,801,352,-,White Fire Shield|2951,1367,825,320,C,Matte Grey Square|67,1744,829,324,C,Tortoise Kitten|1031,1748,821,335,-,Graphite Mirror|2000,1769,794,319,AM,Silver Ice Pilot|2957,1765,817,331,C,Sand Square`;
+
+const hash = (x, y) => { const s = Math.sin(127.1 * x + 311.7 * y) * 43758.5453; return s - Math.floor(s); };
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const sstep = t => { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); };
+const eio = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const md = (a, b) => ((a % b) + b) % b;
+
+const PRODUCTS = RAW.split('|').map((r, id) => {
+  const [x, y, w, h, tags, colour] = r.split(',');
+  const price = 78 + ((37 * id) % 19) * 10;
+  return { id, sheet: Math.floor(id / 20), x: +x, y: +y, w: +w, h: +h,
+    name: `${MODELS[id % 13]} ${STYLES[Math.floor(id / 20)]} ${48 + (7 * id) % 9} ${colour}`,
+    price, round: tags.includes('R'), aviator: tags.includes('A'), metal: tags.includes('M'),
+    acetate: tags.includes('C'), under150: price < 150 };
+});
+const fmtPrice = p => 'R$ ' + p;
+
+// ---------- damping (maath easing.damp) ----------
+class D { constructor(v) { this.v = v; this.vel = 0; }
+  to(t, st, dt) { const o = 2 / st, x = o * dt, e = 1 / (1 + x + .48 * x * x + .235 * x * x * x);
+    const c = this.v - t, tmp = (this.vel + o * c) * dt; this.vel = (this.vel - o * tmp) * e; this.v = t + (c + tmp) * e;
+    if (Math.abs(this.v - t) < 1e-6 && Math.abs(this.vel) < 1e-6) { this.v = t; this.vel = 0; } return this.v; } }
+
+// ---------- DOM ----------
+const $ = s => document.querySelector(s);
+const bg = $('#bg'), gl = $('#gl'), shadow = $('#shadow'), pill = $('#pill'), brand = $('#brand'), plusBtn = $('#plus'),
+  minus = $('#minus'), focusEl = $('#focus'), fName = focusEl.querySelector('.name'), fRow = focusEl.querySelector('.row'),
+  fPrice = focusEl.querySelector('.price'), fBuy = focusEl.querySelector('.buy'), hoverTag = $('#hoverTag'), closeBtn = $('#close');
+const credit = $('#credit');
+const hvName = hoverTag.children[0], hvPrice = hoverTag.children[1];
+
+// ---------- renderer ----------
+const renderer = new THREE.WebGLRenderer({ canvas: gl, antialias: true, alpha: true, powerPreference: 'high-performance' });
+renderer.setClearColor(0x000000, 0);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, 1, 1, 10000);
+const geo = new THREE.PlaneGeometry(1, 1);
+const pool = [];
+function mesh(k) {
+  if (!pool[k]) { const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, depthTest: false }));
+    m.frustumCulled = false; scene.add(m); pool[k] = m; }
+  return pool[k];
+}
+
+// ---------- layout ----------
+let VW, VH, Rs, cy, s0, sp, rowSp, slotW, fwBase, fs;
+function layout() {
+  VW = innerWidth; VH = innerHeight;
+  const ph = VW < 700, tab = VW >= 700 && VW < 1100;
+  Rs = ph ? Math.min(VW * .44, VH * .30) : Math.min(VW * .36, VH * .37);
+  cy = -.02 * VH; s0 = .30 * Rs;
+  sp = VW / (ph ? 2.35 : tab ? 3.5 : 4.6); rowSp = Math.max(.29 * VH, .62 * sp); slotW = .78 * sp;
+  fwBase = ph ? Math.min(.78 * VW, 360) : tab ? .45 * VW : Math.min(.27 * VW, 420);
+  fs = Math.min(.2 * Rs, .84 * VW / 11);
+  camera.aspect = VW / VH; camera.position.z = (VH / 2) / Math.tan(THREE.MathUtils.degToRad(17.5));
+  camera.far = camera.position.z * 4; camera.updateProjectionMatrix();
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(VW, VH, false);
+  shadow.style.width = 1.5 * Rs + 'px'; shadow.style.top = (VH / 2 - cy + 1.02 * Rs) + 'px';
+  drawContours();
+}
+
+// ---------- contour background ----------
+function vnoise(x, y) { const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const a = hash(xi, yi), b = hash(xi + 1, yi), c = hash(xi, yi + 1), d = hash(xi + 1, yi + 1);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v; }
+const field = (x, y) => vnoise(x, y) * .62 + vnoise(2.1 * x + 7, 2.1 * y + 3) * .28 + vnoise(4.3 * x + 1, 4.3 * y + 9) * .10;
+function drawContours() {
+  const dpr = Math.min(devicePixelRatio, 2), ctx = bg.getContext('2d');
+  bg.width = Math.round(VW * dpr); bg.height = Math.round(VH * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = '#EEEAE7'; ctx.fillRect(0, 0, VW, VH);
+  const st = 6, nx = Math.ceil(VW / st) + 1, ny = Math.ceil(VH / st) + 1, F = new Float32Array(nx * ny);
+  for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) F[j * nx + i] = field(i * st / 380 + 3.2, j * st / 380 + 1.7);
+  ctx.beginPath();
+  const P = [[0, 0], [0, 0], [0, 0], [0, 0]];
+  for (let L = .18; L <= .9001; L += .045) {
+    for (let j = 0; j < ny - 1; j++) for (let i = 0; i < nx - 1; i++) {
+      const a = F[j * nx + i], b = F[j * nx + i + 1], c = F[(j + 1) * nx + i + 1], d = F[(j + 1) * nx + i];
+      const x0 = i * st, y0 = j * st; let n = 0; const E = [];
+      if ((a < L) !== (b < L)) { P[n][0] = x0 + st * (L - a) / (b - a); P[n][1] = y0; E.push(n++); }
+      if ((b < L) !== (c < L)) { P[n][0] = x0 + st; P[n][1] = y0 + st * (L - b) / (c - b); E.push(n++); }
+      if ((d < L) !== (c < L)) { P[n][0] = x0 + st * (L - d) / (c - d); P[n][1] = y0 + st; E.push(n++); }
+      if ((a < L) !== (d < L)) { P[n][0] = x0; P[n][1] = y0 + st * (L - a) / (d - a); E.push(n++); }
+      if (n === 2) { ctx.moveTo(P[0][0], P[0][1]); ctx.lineTo(P[1][0], P[1][1]); }
+      else if (n === 4) { const ctr = (a + b + c + d) / 4; const k = (ctr < L) === (a < L) ? [0, 1, 2, 3] : [0, 3, 1, 2];
+        ctx.moveTo(P[k[0]][0], P[k[0]][1]); ctx.lineTo(P[k[1]][0], P[k[1]][1]); ctx.moveTo(P[k[2]][0], P[k[2]][1]); ctx.lineTo(P[k[3]][0], P[k[3]][1]); }
+    }
+  }
+  ctx.strokeStyle = 'rgba(200,190,186,.42)'; ctx.lineWidth = .7; ctx.stroke();
+}
+
+// ---------- set / lattice ----------
+let SET, N, C, R;
+const filters = { round: false, aviator: false, under: false, mat: 'all' };
+const buildSet = f => PRODUCTS.filter(p => (!f.round || p.round) && (!f.aviator || p.aviator) && (!f.under || p.under150) && (f.mat === 'all' || p[f.mat]))
+  .sort((a, b) => hash(a.id, 17) - hash(b.id, 17));
+function install(set) { SET = set; N = set.length; C = Math.max(1, Math.round(Math.sqrt(1.25 * N))); R = Math.ceil(N / C); }
+const itemAt = (i, j) => SET[md(md(j, R) * C + md(i, C), N)];
+install(buildSet(filters));
+
+// ---------- state ----------
+const intro = new D(0), zoom = new D(0), focusD = new D(0), flat = new D(0), pres = new D(0), swap = new D(1);
+const panX = new D(0), panY = new D(0), hovX = new D(0), hovY = new D(0), curX = new D(0), curY = new D(0);
+let tX = 0, tY = 0, ptrX = -1e4, ptrY = -1e4, pointerIn = false, isTouch = false, dragging = false, down = null;
+let focused = null, prevFocused = null, parked = false, moving = false, flatOn = false, phase = null, pending = null;
+let ready = false, last = performance.now(), drawn = [], hovered = null, tagA = 0, tagKey = '', focusKey = '';
+
+// ---------- Lenis ----------
+const lenis = new Lenis({ lerp: .085, smoothWheel: true, syncTouch: false });
+let idleT = 0;
+lenis.on('scroll', () => { clearTimeout(idleT); idleT = setTimeout(settle, 220); });
+function settle() {
+  if (moving || parked) return;
+  const s = lenis.scroll / VH, r = Math.round(s);
+  if (Math.abs(s - r) * VH < 1) { if (r === 1) park(); return; }
+  goto(r, .55);
+}
+function park() { if (Math.abs(lenis.scroll - VH) > 1.5) return; parked = true; lenis.stop(); gl.classList.add('free'); }
+function unpark() { parked = false; gl.classList.remove('free', 'drag'); lenis.start(); }
+function goto(sec, dur) {
+  unpark(); moving = true; clearTimeout(idleT);
+  const target = sec * VH;
+  if (Math.abs(lenis.scroll - target) < 1) { moving = false; if (sec === 1) park(); return; }
+  lenis.scrollTo(target, { duration: dur, easing: eio, force: true, onComplete: () => { moving = false; if (sec === 1) park(); } });
+}
+
+// ---------- textures ----------
+const loader = new THREE.TextureLoader(); loader.setCrossOrigin('anonymous');
+Promise.all(SHEETS.map(u => new Promise((res, rej) => loader.load(u, t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; res(t); }, undefined, rej))))
+  .then(texs => {
+    PRODUCTS.forEach(p => { const t = texs[p.sheet].clone(); t.repeat.set(p.w / SW, p.h / SH); t.offset.set(p.x / SW, 1 - (p.y + p.h) / SH); t.needsUpdate = true; p.tex = t; });
+    ready = true;
+  }).catch(e => console.warn('sprite sheet failed to load', e));
+
+// ---------- per-frame ----------
+function frame(now) {
+  lenis.raf(now);
+  requestAnimationFrame(frame);
+  const dt = Math.min(.05, Math.max(0, (now - last) / 1000)); last = now;
+  if (!ready) return;
+  intro.to(1, .45, dt);
+  const s = lenis.scroll / VH;
+  zoom.to(clamp(s, 0, 1), .16, dt); focusD.to(clamp(s - 1, 0, 1), .16, dt);
+  flat.to(flatOn ? 1 : 0, .3, dt); swap.to(1, .28, dt);
+  const Z = zoom.v, F = focusD.v, FL = flat.v, ez = eio(clamp(Z, 0, 1)), ef = eio(clamp(F, 0, 1));
+  const homeVis = clamp(1 - Z * 2.5, 0, 1);
+
+  pres.to(pointerIn && !dragging && !isTouch && F < .05 ? 1 : 0, .25, dt);
+  curX.to(ptrX, .10, dt); curY.to(ptrY, .10, dt);
+
+  // auto-focus when scrolled into section 3 without a click
+  if (s > 1.001 && !focused) { const i = Math.round(-tX), j = Math.round(-tY); focused = { i, j }; tX = -i; tY = -j; }
+  if (focused && s <= 1.0005 && F < .005) { focused = null; prevFocused = null; }
+
+  // idle turn
+  if (!flatOn && !dragging && homeVis > 0) { const k = dt * .06 * (1 - pres.v) * homeVis; panX.v += k; tX += k; panY.v += k; tY += k; }
+  // rim turning
+  let mx = 0, my = 0, w = 0;
+  if (pointerIn && !dragging && !isTouch && Z < .5 && FL < .5 && !phase) {
+    mx = (curX.v - VW / 2) / Rs; my = (curY.v - (VH / 2 - cy)) / Rs; const r = Math.hypot(mx, my);
+    w = sstep((r - .85) / .3) * clamp((1.45 - r) / .25, 0, 1);
+  }
+  hovX.to(-mx * 2.4 * w, .55, dt); hovY.to(-my * 2.4 * w, .55, dt);
+  panX.to(tX, .28, dt); panY.to(tY, .28, dt);
+  const PX = panX.v + hovX.v, PY = panY.v + hovY.v;
+
+  // filter phase
+  let fade = 1, scat = 0;
+  if (phase) {
+    phase.t += dt / (phase.kind === 'out' ? .45 : .4);
+    if (phase.kind === 'out') { const t = Math.min(1, phase.t); fade = 1 - sstep(1.1 * t); scat = eio(t);
+      if (phase.t >= 1) { install(pending); pending = null; phase = { kind: 'in', t: 0 }; fade = 0; scat = 0; } }
+    else { fade = sstep(phase.t); if (phase.t >= 1) { phase = null; fade = 1; } }
+  }
+
+  // ranges
+  const uR = Math.max(Z < .999 ? 1.62 * Rs / s0 + 1 : 0, Z > .001 ? VW / (2 * sp) + 1.5 : 0, FL > .001 ? C + 1 : 0, 1);
+  const vR = Math.max(Z < .999 ? 1.62 * Rs / (.72 * s0) + 1 : 0, Z > .001 ? VH / (2 * rowSp) + 1.5 : 0, FL > .001 ? R + 1 : 0, 1);
+  const ti = Math.round((-PX - (C - 1) / 2) / C), tj = Math.round((-PY - (R - 1) / 2) / R);
+  const cxw = curX.v - VW / 2, cyw = VH / 2 - curY.v, R0 = lerp(1.25 * s0, .55 * sp, Z), amp = lerp(.55, .16, Z);
+  const fP = focused ? itemAt(focused.i, focused.j) : null, FW = fP ? fwBase * fP.w / 850 : 0, FA = fP ? fP.h / fP.w : 0, fY = .05 * VH;
+  const iA = Math.ceil(-PX - uR), iB = Math.floor(-PX + uR), jA = Math.ceil(-PY - vR), jB = Math.floor(-PY + vR);
+  let k = 0; drawn = [];
+  for (let j = jA; j <= jB; j++) for (let i = iA; i <= iB; i++) {
+    const u = i + PX, v = j + PY, p = itemAt(i, j), ar = p.h / p.w, wr = p.w / 850;
+    // lens
+    const ax = u * s0, ay = v * s0 * .72, d = Math.hypot(ax, ay), th = d / Rs, thc = Math.min(th, 1.62);
+    const sc = thc < 1e-6 ? 1 : Math.sin(thc) / thc, kk = Math.max(0, Math.cos(thc)) / sc;
+    const ux = d > 0 ? ax / d : 0, uy = d > 0 ? ay / d : 0, pf = th < 1e-6 ? 1 : (Math.sin(thc) * Rs / d);
+    let x = ax * pf, y = cy - ay * pf, wd = .86 * s0 * sc * (1 - (1 - kk) * ux * ux) * wr, hf = sc * (1 - (1 - kk) * uy * uy);
+    let op = th > 1.62 ? 0 : clamp((1.5 - th) / .32, 0, 1), z = Math.cos(Math.min(th, 1.57)) * Rs;
+    // flat block
+    if (FL > .001) {
+      const ii = i - ti * C, jj = j - tj * R, inT = ii >= 0 && ii < C && jj >= 0 && jj < R && jj * C + ii < N;
+      if (inT) { const rc = jj < R - 1 ? C : N - (R - 1) * C;
+        x = lerp(x, (ii - (rc - 1) / 2) * 1.22 * fs, FL); y = lerp(y, cy - (jj - (R - 1) / 2) * .7 * fs, FL);
+        wd = lerp(wd, fs * wr, FL); hf = lerp(hf, 1, FL); op = lerp(op, 1, FL); }
+      else op *= 1 - FL;
+    }
+    // scatter (filter change)
+    if (scat > 0) { const dx = x, dy = y - cy, dl = Math.hypot(dx, dy) || 1, o = Rs * (.35 + .45 * hash(i, j)) * scat; x += dx / dl * o; y += dy / dl * o; }
+    // grid
+    const gx = u * sp, gy = -v * rowSp + .02 * VH;
+    const go = Math.abs(gx) < VW / 2 + sp && Math.abs(gy) < VH / 2 + rowSp ? 1 : 0;
+    x = lerp(x, gx, ez); y = lerp(y, gy, ez); wd = lerp(wd, slotW * wr, ez); hf = lerp(hf, 1, ez); op = lerp(op, go, ez); z = lerp(z, 0, ez);
+    // focus
+    const isF = focused && i === focused.i && j === focused.j, isP = prevFocused && i === prevFocused.i && j === prevFocused.j && !isF;
+    let g = 0;
+    if (isF || isP) {
+      const e = isF ? ef * swap.v : ef * (1 - swap.v), fw = fwBase * wr;
+      x = lerp(x, 0, e); y = lerp(y, fY, e); wd = lerp(wd, fw, e); hf = lerp(hf, 1, e); op = lerp(op, 1, e);
+      if (isP) op *= lerp(1, .25, F * swap.v);
+    } else {
+      if (F > 0) { op *= lerp(1, .25, F); if (fP && Math.abs(gx) < .75 * FW && Math.abs(gy - fY) < .9 * FW * FA) op *= 1 - ef; }
+      const dx = x - cxw, dy = y - cyw; g = Math.exp(-(dx * dx + dy * dy) / (R0 * R0)) * pres.v;
+      wd *= 1 + amp * g; x += dx * amp * g * .55; y += dy * amp * g * .55;
+    }
+    const alpha = op * intro.v * fade;
+    if (alpha <= .003) continue;
+    const ht = wd * ar * hf, m = mesh(k++);
+    m.visible = true; m.material.map = p.tex; m.material.opacity = alpha;
+    m.position.set(x, y, 0); m.scale.set(wd, ht, 1);
+    m.renderOrder = isF ? 100000 : Math.round(10 * z) + Math.round(5000 * g);
+    drawn.push({ i, j, p, x, y, w: wd, h: ht, a: alpha, o: m.renderOrder, f: isF });
+  }
+  for (let q = k; q < pool.length; q++) pool[q].visible = false;
+  renderer.render(scene, camera);
+
+  // hover
+  hovered = (!isTouch && pointerIn && !dragging) ? hit(ptrX, ptrY) : null;
+  gl.classList.toggle('hot', !!hovered);
+
+  // DOM overlays
+  pill.style.opacity = homeVis * intro.v; pill.style.setProperty('--ty', -(1 - homeVis) * 8 + 'px'); pill.style.pointerEvents = homeVis > .5 ? 'auto' : 'none';
+  brand.style.opacity = homeVis * intro.v; brand.style.setProperty('--ty', -(1 - homeVis) * 8 + 'px'); brand.style.pointerEvents = homeVis > .5 ? 'auto' : 'none';
+  shadow.style.opacity = homeVis * (1 - FL) * .9 * intro.v;
+  const mo = clamp((Z - .7) / .3, 0, 1) * clamp(1 - 3 * F, 0, 1);
+  minus.style.opacity = mo; minus.style.pointerEvents = mo > .5 ? 'auto' : 'none'; minus.tabIndex = mo > .5 ? 0 : -1;
+
+  const showTag = Z > .9 && F < .05 && hovered;
+  tagA += ((showTag ? 1 : 0) - tagA) * (1 - Math.exp(-dt / .09));
+  if (showTag) { const key = hovered.p.id; if (key !== tagKey) { tagKey = key; hvName.textContent = hovered.p.name; hvPrice.textContent = fmtPrice(hovered.p.price); }
+    hoverTag.style.left = (VW / 2 + hovered.x) + 'px'; hoverTag.style.top = (VH / 2 - hovered.y + hovered.h / 2 + 10) + 'px'; }
+  hoverTag.style.opacity = tagA;
+
+  const co = Math.max(homeVis, clamp((F - .55) / .45, 0, 1)) * intro.v;
+  credit.style.opacity = co; credit.style.pointerEvents = co > .5 ? 'auto' : 'none';
+  const fo = clamp((F - .55) / .45, 0, 1), fd = drawn.find(r => r.f);
+  focusEl.style.opacity = fo; focusEl.classList.toggle('live', fo > .5);
+  closeBtn.style.opacity = fo; closeBtn.style.pointerEvents = fo > .5 ? 'auto' : 'none'; closeBtn.tabIndex = fo > .5 ? 0 : -1;
+  if (fd) {
+    if (fd.p.id !== focusKey) { focusKey = fd.p.id; fName.textContent = fd.p.name; fPrice.textContent = fmtPrice(fd.p.price);
+      fBuy.href = `https://wa.me/${WA}?text=${encodeURIComponent(`Olá! Vi o modelo ${fd.p.name} no site da Óticas Ohana e queria saber se tem disponível.`)}`; }
+    const bottom = VH / 2 - fd.y + fd.h / 2;
+    fName.style.top = bottom + 26 + 'px'; fRow.style.top = bottom + 62 + 'px';
+    focusEl.style.transform = `translateY(${(1 - fo) * 8}px)`;
+    closeBtn.style.left = (VW / 2 + fd.x + fd.w / 2 - 6) + 'px'; closeBtn.style.top = (VH / 2 - fd.y - fd.h / 2 - 34) + 'px';
+  }
+}
+requestAnimationFrame(frame);
+
+function hit(sx, sy) {
+  const wx = sx - VW / 2, wy = VH / 2 - sy; let best = null;
+  for (const r of drawn) if (r.a > .08 && Math.abs(wx - r.x) < r.w / 2 && Math.abs(wy - r.y) < r.h / 2 && (!best || r.o > best.o)) best = r;
+  return best;
+}
+
+// ---------- input ----------
+function onClick(sx, sy) {
+  const h = hit(sx, sy), s = lenis.scroll / VH;
+  if (focused && s > 1.5) {
+    if (h && !(h.i === focused.i && h.j === focused.j)) { prevFocused = focused; focused = { i: h.i, j: h.j }; swap.v = 0; swap.vel = 0; tX = -h.i; tY = -h.j; }
+    else if (!h) goto(1, .7);
+    return;
+  }
+  if (!h) return;
+  panX.v += hovX.v; tX += hovX.v; hovX.v = 0; hovX.vel = 0; panY.v += hovY.v; tY += hovY.v; hovY.v = 0; hovY.vel = 0;
+  focused = { i: h.i, j: h.j }; prevFocused = null; swap.v = 1; tX = -h.i; tY = -h.j;
+  goto(2, zoom.v < .5 ? 1.05 : .7);
+}
+let vx = 0, vy = 0, lt = 0;
+gl.addEventListener('pointerdown', e => {
+  isTouch = e.pointerType === 'touch'; ptrX = e.clientX; ptrY = e.clientY; pointerIn = true;
+  down = { x: e.clientX, y: e.clientY, lx: e.clientX, ly: e.clientY, id: e.pointerId }; vx = vy = 0; lt = performance.now();
+  try { gl.setPointerCapture(e.pointerId); } catch (_) {}
+});
+addEventListener('pointermove', e => {
+  if (e.pointerType !== 'touch') isTouch = false;
+  ptrX = e.clientX; ptrY = e.clientY; pointerIn = true;
+  if (!down || e.pointerId !== down.id) return;
+  const dx = e.clientX - down.lx, dy = e.clientY - down.ly; down.lx = e.clientX; down.ly = e.clientY;
+  if (!dragging && Math.hypot(e.clientX - down.x, e.clientY - down.y) > 5) { dragging = true; if (parked) gl.classList.add('drag'); }
+  if (!dragging) return;
+  const now = performance.now(), ddt = Math.max(1, now - lt) / 1000; lt = now;
+  vx = lerp(vx, dx / ddt, .35); vy = lerp(vy, dy / ddt, .35);
+  if (parked) { tX += dx / sp; panX.v += dx / sp; tY += dy / rowSp; panY.v += dy / rowSp; }
+  else if (zoom.v < .5 && flat.v < .5 && focusD.v < .05) { tX += dx / s0; panX.v += dx / s0; tY += dy / (.72 * s0); panY.v += dy / (.72 * s0); }
+});
+function endPtr(e, cancel) {
+  if (!down || e.pointerId !== down.id) return;
+  if (!dragging && !cancel) onClick(e.clientX, e.clientY);
+  else if (dragging && parked && !cancel) { tX += clamp(vx, -2400, 2400) * .22 / sp; tY += clamp(vy, -2400, 2400) * .22 / rowSp; }
+  down = null; dragging = false; gl.classList.remove('drag');
+  if (isTouch) pointerIn = false;
+}
+addEventListener('pointerup', e => endPtr(e, false));
+addEventListener('pointercancel', e => endPtr(e, true));
+document.documentElement.addEventListener('pointerleave', () => { pointerIn = false; });
+addEventListener('blur', () => { pointerIn = false; });
+
+addEventListener('wheel', e => {
+  if (e.ctrlKey) { e.preventDefault(); if (parked && e.deltaY > 4) goto(0, .9); return; }
+  if (!parked) return;
+  e.preventDefault();
+  const m = e.deltaMode === 1 ? 32 : e.deltaMode === 2 ? VH : 1;
+  let dx = e.deltaX * m, dy = e.deltaY * m; if (e.shiftKey && !dx) { dx = dy; dy = 0; }
+  tX -= dx / sp; tY -= dy / rowSp;
+}, { passive: false });
+
+addEventListener('keydown', e => {
+  const s = lenis.scroll / VH;
+  if (e.key === 'Escape') { if (focused && s > 1.5) goto(1, .7); else if (parked) goto(0, .9); return; }
+  if (!parked) return;
+  const map = { ArrowLeft: [1, 0], ArrowRight: [-1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key];
+  if (map) { e.preventDefault(); tX = Math.round(tX) + map[0]; tY = Math.round(tY) + map[1]; }
+});
+minus.addEventListener('click', () => goto(0, .9));
+closeBtn.addEventListener('click', () => goto(1, .7));
+
+// ---------- filters ----------
+function syncButtons() {
+  pill.querySelectorAll('.tg').forEach(b => { const on = filters[b.dataset.f]; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on); });
+  pill.querySelectorAll('.seg button').forEach(b => { const on = b.dataset.m === filters.mat; b.classList.toggle('sel', on); b.setAttribute('aria-pressed', on); });
+}
+function apply(nf) {
+  let set = buildSet(nf);
+  if (!set.length && nf.mat !== 'all') { nf.mat = 'all'; set = buildSet(nf); }
+  if (!set.length) return;
+  Object.assign(filters, nf); syncButtons(); pending = set;
+  if (!phase || phase.kind === 'in') phase = { kind: 'out', t: 0 };
+}
+pill.querySelectorAll('.tg').forEach(b => b.addEventListener('click', () => apply({ ...filters, [b.dataset.f]: !filters[b.dataset.f] })));
+pill.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => { if (b.dataset.m !== filters.mat) apply({ ...filters, mat: b.dataset.m }); }));
+plusBtn.addEventListener('click', () => { flatOn = !flatOn; plusBtn.classList.toggle('on', flatOn); plusBtn.setAttribute('aria-pressed', flatOn);
+  plusBtn.setAttribute('aria-label', flatOn ? 'Voltar para a esfera' : 'Mostrar todos lado a lado'); });
+
+// ---------- resize ----------
+let rzT = 0;
+addEventListener('resize', () => { layout(); clearTimeout(rzT); rzT = setTimeout(() => {
+  if (parked) { lenis.start(); lenis.resize(); lenis.scrollTo(VH, { immediate: true, force: true }); lenis.stop(); } }, 120); });
+layout();
+</script>
+</body>
+</html>
