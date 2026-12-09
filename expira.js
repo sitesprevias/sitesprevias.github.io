@@ -6,6 +6,7 @@
   var VALIDADE = {
     // Óticas Ohana (Recanto das Emas), envio previsto 09/12 de manhã
     "otica-ohana": "2026-12-12T09:00:00-03:00",
+    "otica-ohana-v2": "2026-12-12T09:00:00-03:00",
     // JGCM Cirurgiões-Dentistas, envio programado pelo Victor 09/12 de manhã
     "jgcm-cirurgioes-dentistas": "2026-12-12T12:00:00-03:00",
     // lote 08/12 (Santa Maria), enviadas 08/12 ~17h
