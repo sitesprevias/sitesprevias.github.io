@@ -4,6 +4,8 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // JGCM Cirurgiões-Dentistas, envio programado pelo Victor 09/12 de manhã
+    "jgcm-cirurgioes-dentistas": "2026-12-12T12:00:00-03:00",
     // lote 08/12 (Santa Maria), enviadas 08/12 ~17h
     "sophistique-estetica-e-beleza": "2026-12-11T17:00:00-03:00",
     "barbearia-sete-passos": "2026-12-11T17:00:00-03:00",
