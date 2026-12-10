@@ -37,7 +37,7 @@
     "barbearia-brenno": "2026-12-06T14:00:00-03:00",
     "barber-beer-club": "2026-12-06T14:00:00-03:00",
     "sr-imperio-da-beleza": "2026-12-06T14:00:00-03:00",
-    "amora-kids": "2026-12-09T15:35:00-03:00",
+    "amora-kids": "2026-12-12T17:00:00-03:00",
     "fofoletes-baby-kids": "2026-12-06T14:00:00-03:00",
     "fama-music": "2026-12-11T16:00:00-03:00", // reativada 08/12: respondeu ao follow-up
     // enviadas antes de 01/12: 72h contadas a partir de 01/12
