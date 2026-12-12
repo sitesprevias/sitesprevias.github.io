@@ -4,6 +4,27 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 12/12 (Riacho Fundo e Núcleo Bandeirante), envio 12/12 à tarde
+    "mr-moura-barbearia": "2026-12-15T17:00:00-03:00",
+    "barbearia-felipe-martins": "2026-12-15T17:00:00-03:00",
+    "barbearia-entre-amigos": "2026-12-15T17:00:00-03:00",
+    "barbearia-reobote": "2026-12-15T17:00:00-03:00",
+    "kingsmen-barbearia": "2026-12-15T17:00:00-03:00",
+    "barbearia-santo-corte": "2026-12-15T17:00:00-03:00",
+    "lucas-alves-salao-e-barbearia": "2026-12-15T17:00:00-03:00",
+    "studio-espaco-da-beleza": "2026-12-15T17:00:00-03:00",
+    "linda-flor-studio": "2026-12-15T17:00:00-03:00",
+    "studio-maria-bonita": "2026-12-15T17:00:00-03:00",
+    "espaco-da-beleza-benvina-anjos": "2026-12-15T17:00:00-03:00",
+    "studio-leonardo-alves": "2026-12-15T17:00:00-03:00",
+    "eucilene-kamimura": "2026-12-15T17:00:00-03:00",
+    "studio-jessica-cunha": "2026-12-15T17:00:00-03:00",
+    "dra-nayara-moema-beauty-clinic": "2026-12-15T17:00:00-03:00",
+    "estetica-carla-medeiros": "2026-12-15T17:00:00-03:00",
+    "boiserie-depilacao-e-estetica": "2026-12-15T17:00:00-03:00",
+    "milu-moda-fitness": "2026-12-15T17:00:00-03:00",
+    "wr-moda-masculina": "2026-12-15T17:00:00-03:00",
+    "wsb-store": "2026-12-15T17:00:00-03:00",
     // Óticas Ohana (Recanto das Emas), envio previsto 09/12 de manhã
     "otica-ohana": "2026-12-12T09:00:00-03:00",
     "otica-ohana-v2": "2026-12-12T09:00:00-03:00",
