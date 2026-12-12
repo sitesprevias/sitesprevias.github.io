@@ -136,6 +136,7 @@
 
   var partes = location.pathname.split("/").filter(Boolean);
   var slug = partes[partes.length - 1] === "index.html" ? partes[partes.length - 2] : partes[partes.length - 1];
+  if (/[?&]portfolio\b/.test(location.search)) return; // aberta pelo portfólio do Victor: não expira
   if (!slug || !VALIDADE[slug]) return;
   var fim = new Date(VALIDADE[slug]).getTime();
   if (isNaN(fim)) return;
