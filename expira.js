@@ -25,6 +25,8 @@
     "milu-moda-fitness": "2026-12-15T17:00:00-03:00",
     "wr-moda-masculina": "2026-12-15T17:00:00-03:00",
     "wsb-store": "2026-12-15T17:00:00-03:00",
+    "rariane-lima-nutricionista": "2026-12-15T17:30:00-03:00",
+    "renato-alves-tattoo-studio": "2026-12-15T17:30:00-03:00",
     // Óticas Ohana (Recanto das Emas), envio previsto 09/12 de manhã
     "otica-ohana": "2026-12-12T09:00:00-03:00",
     "otica-ohana-v2": "2026-12-12T09:00:00-03:00",
