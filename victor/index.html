@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR" style="color-scheme:dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Victor · Sites para negócios locais em Brasília</title>
+<meta name="description" content="Sites para barbearias, salões, clínicas e lojas de Brasília: aparecer no Google, passar confiança e receber clientes pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0c0e;--bg2:#141418;--line:#26262d;--ink:#f3f1ec;--muted:#a3a1a8;--acc:#d9b26a;--zap:#25d366;--disp:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:12px;top:-60px;z-index:99;padding:10px 16px;border-radius:10px;background:#fff;color:#111;font-weight:700}.skip:focus{top:12px}
+header{position:sticky;top:0;z-index:20;background:rgba(12,12,14,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:700 1.25rem/1 var(--disp);letter-spacing:-.01em;text-decoration:none}.brand span{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .2s,background-color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-zap{background:var(--zap);color:#062b14}.btn-ghost{border:1px solid var(--line)}
+.btn svg{width:18px;height:18px}
+h1,h2{font-family:var(--disp);font-weight:700;letter-spacing:-.02em;text-wrap:balance;line-height:1.05}
+h1 em,h2 em{font-style:italic;color:var(--acc);font-weight:500}
+.hero{padding:72px 0 56px}
+.kicker{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:18px}
+.hero h1{font-size:clamp(2.6rem,7.5vw,5.2rem);max-width:13ch}
+.hero p{max-width:52ch;color:var(--muted);font-size:1.12rem;margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+.proof b{display:block;font:700 1.9rem/1 var(--disp);color:var(--acc)}.proof span{font-size:.88rem;color:var(--muted)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(2rem,5vw,3.2rem);max-width:18ch;margin-bottom:14px}
+.lead{color:var(--muted);max-width:56ch;margin-bottom:36px}
+.why{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.why div{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:24px}
+.why b{display:block;font-size:1.05rem;margin:10px 0 6px}.why p{color:var(--muted);font-size:.95rem}
+.why i{font-style:normal;font-size:1.5rem}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{position:relative;display:block;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--bg2);text-decoration:none;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);border-color:#3a3a44}
+.card figure{aspect-ratio:4/3;overflow:hidden;background:#1b1b20}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card .info{padding:18px 20px 20px}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--acc);margin-bottom:6px}
+.card h3{font:700 1.3rem/1.2 var(--disp)}.card p{color:var(--muted);font-size:.92rem;margin-top:6px}
+.card .go{display:inline-flex;margin-top:12px;font-size:.88rem;font-weight:600}
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s;list-style:none}
+.steps li{counter-increment:s;padding:24px;border-radius:18px;border:1px solid var(--line)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#1a1405;font-weight:700;margin-bottom:12px}
+.steps b{display:block;margin-bottom:4px}.steps p{color:var(--muted);font-size:.95rem}
+.final{text-align:center;padding:88px 0}
+.final h2{margin-inline:auto}.final .lead{margin-inline:auto}.final .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:28px 0 96px;color:var(--muted);font-size:.85rem;text-align:center}
+.float{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+@media (min-width:860px){.float{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap nav">
+  <a class="brand" href="#inicio">Victor<span>.</span></a>
+  <a class="btn btn-zap" href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20site%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Falar comigo</a>
+</div></header>
+
+<main id="conteudo">
+<div class="wrap hero" id="inicio">
+  <p class="kicker">Sites para negócios locais · Brasília-DF</p>
+  <h1>Quem procura no Google <em>tem que achar você.</em></h1>
+  <p>Eu faço sites para barbearias, salões, clínicas e lojas de Brasília. Página rápida no celular, com a cara do seu negócio, que ajuda a aparecer no Google e no Maps e leva o cliente direto pro seu WhatsApp.</p>
+  <div class="cta">
+    <a class="btn btn-zap" href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20site%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>Quero um site assim</a>
+    <a class="btn btn-ghost" href="#trabalhos">Ver trabalhos</a>
+  </div>
+  <div class="proof">
+    <div><b>Celular</b><span>feito primeiro pra tela do cliente</span></div>
+    <div><b>Google</b><span>SEO local com endereço, horário e mapa</span></div>
+    <div><b>WhatsApp</b><span>agendamento e pedido em um toque</span></div>
+  </div>
+</div>
+
+<section id="porque"><div class="wrap">
+  <h2>Por que ter um site <em>se já tenho Instagram?</em></h2>
+  <p class="lead">O Instagram mostra o seu trabalho pra quem já te segue. O site é o que aparece pra quem ainda não te conhece e está procurando agora.</p>
+  <div class="why">
+    <div><i>📍</i><b>Aparecer no Google e no Maps</b><p>Quem pesquisa "barbearia perto de mim" escolhe entre os primeiros. Perfil completo com site ajuda a estar nessa lista.</p></div>
+    <div><i>🤝</i><b>Passar confiança</b><p>Serviços, fotos reais, avaliações e endereço num lugar só. O cliente novo decide mais rápido.</p></div>
+    <div><i>💬</i><b>Cliente direto no WhatsApp</b><p>O cliente escolhe o serviço e o horário, e a mensagem chega pronta no seu WhatsApp. Sem app, sem complicação.</p></div>
+  </div>
+</div></section>
+
+<section id="trabalhos"><div class="wrap">
+  <h2>Alguns <em>trabalhos.</em></h2>
+  <p class="lead">Cada site é montado com o nome, as fotos, os serviços e as avaliações reais do negócio. Toque pra abrir.</p>
+  <div class="grid">
+    <a class="card" href="../euro-barber/?portfolio" target="_blank" rel="noopener"><figure><img src="../euro-barber/img/salao.jpg" alt="Site da Euro Barber" loading="lazy"></figure><div class="info"><span class="tag">Barbearia</span><h3>Euro Barber</h3><p>Samambaia Norte · tabela de preços e agendamento por barbeiro no WhatsApp.</p><span class="go">Ver site →</span></div></a>
+    <a class="card" href="../sophistique-estetica-e-beleza/?portfolio" target="_blank" rel="noopener"><figure><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SJ26M8z-NP_kNwQ8hQAQclQDUJlGXuNiwWheFCmgUP08Dwu3ONDSAQflf1n5piaSx8ljXFtmzp-4LDjcvDWiKX7zVIoL9z72xLppCDfaPXZgzKwbUDRYBooDLcNa3TBdFLtokn=w900-h675-k-no" alt="Site da Sophistiqué Estética e Beleza" loading="lazy" referrerpolicy="no-referrer"></figure><div class="info"><span class="tag">Salão e estética</span><h3>Sophistiqué</h3><p>Santa Maria · serviços por categoria e horário marcado em poucos toques.</p><span class="go">Ver site →</span></div></a>
+    <a class="card" href="../otica-ohana-v2/?portfolio" target="_blank" rel="noopener"><figure><img src="../otica-ohana-v2/img/o3.webp" alt="Site das Óticas Ohana" loading="lazy"></figure><div class="info"><span class="tag">Ótica</span><h3>Óticas Ohana</h3><p>Recanto das Emas · catálogo de armações com pedido pelo WhatsApp.</p><span class="go">Ver site →</span></div></a>
+    <a class="card" href="../jgcm-cirurgioes-dentistas/?portfolio" target="_blank" rel="noopener"><figure><img src="../jgcm-cirurgioes-dentistas/img/sorriso.jpg" alt="Site da JGCM Cirurgiões-Dentistas" loading="lazy"></figure><div class="info"><span class="tag">Odontologia</span><h3>JGCM Cirurgiões-Dentistas</h3><p>Brasília · tratamentos explicados e agendamento de avaliação.</p><span class="go">Ver site →</span></div></a>
+    <a class="card" href="../lu-boutique/?portfolio" target="_blank" rel="noopener"><figure><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLe7ArE9xl4gEonqbhhveI8gm7kVevpo77zTHhmWbifJ6Nc5-3M2RyK4RIacvbl3ri9-Jvhc8rLCAcwXc2FW1DL_cQBk-1BNcoXJB-lOgAbzu21soK0aE2_w0dDvoVLnmKJ76rXlow=w900-h675-k-no" alt="Site da Lu Boutique" loading="lazy" referrerpolicy="no-referrer"></figure><div class="info"><span class="tag">Loja de roupas</span><h3>Lu Boutique</h3><p>Santa Maria · vitrine com sacola que manda o pedido pro WhatsApp.</p><span class="go">Ver site →</span></div></a>
+    <a class="card" href="../barbearia-santo-corte/?portfolio" target="_blank" rel="noopener"><figure><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcEOhNIO1cd8EPcHzz_VQPrSqwN699ZpdGumiQR0pSgsd199u_x3FC3AhjGq6L466g3ozyn9CpVDi8rCdKEb1HOWbwqysx55fPEpX2RG45kJ147xPGujGap5iPXzuUiiS1OiT76UU6S6eQ=w900-h675-k-no" alt="Site da Barbearia Santo Corte" loading="lazy" referrerpolicy="no-referrer"></figure><div class="info"><span class="tag">Barbearia</span><h3>Barbearia Santo Corte</h3><p>Riacho Fundo I · equipe, avaliações do Google e agendamento.</p><span class="go">Ver site →</span></div></a>
+  </div>
+</div></section>
+
+<section id="como"><div class="wrap">
+  <h2>Como <em>funciona.</em></h2>
+  <ol class="steps">
+    <li><b>Eu monto uma prévia</b><p>Com o seu nome, suas fotos e seus serviços, pra você ver antes de decidir qualquer coisa.</p></li>
+    <li><b>Você pede ajustes</b><p>Cores, fotos, textos e serviços do jeito que você quiser.</p></li>
+    <li><b>Seu site no ar</b><p>Com domínio próprio, ligado ao seu perfil no Google e ao seu WhatsApp.</p></li>
+  </ol>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <h2>Quer ver como ficaria <em>o seu?</em></h2>
+  <p class="lead">Me manda o nome do seu negócio que eu monto uma prévia sem compromisso.</p>
+  <div class="cta"><a class="btn btn-zap" href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor!%20Quero%20ver%20uma%20pr%C3%A9via%20do%20site%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir minha prévia</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Victor · Sites para negócios locais · Brasília-DF · WhatsApp (61) 98180-6139</div></footer>
+<a class="btn btn-zap float" href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20site%20pro%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" aria-label="Falar com o Victor no WhatsApp">WhatsApp</a>
+</body>
+</html>
