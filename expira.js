@@ -4,6 +4,17 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 13/12-B (Planaltina e São Sebastião), envio 13/12 à tarde
+    "barbearia-hollywood-planaltina": "2026-12-16T19:00:00-03:00",
+    "fox-barber-planaltina": "2026-12-16T19:00:00-03:00",
+    "barbearia-mabruck": "2026-12-16T19:00:00-03:00",
+    "barbearia-mr-marinho": "2026-12-16T19:00:00-03:00",
+    "don-lukas-barbearia": "2026-12-16T19:00:00-03:00",
+    "studio-mirlene-marsil": "2026-12-16T19:00:00-03:00",
+    "espaco-de-beleza-andreia-assuncao": "2026-12-16T19:00:00-03:00",
+    "studio-maria-nilde": "2026-12-16T19:00:00-03:00",
+    "studio-jaque-procopio": "2026-12-16T19:00:00-03:00",
+    "vana-flor-salao-de-beleza": "2026-12-16T19:00:00-03:00",
     // lote 12/12 (Riacho Fundo e Núcleo Bandeirante), envio 12/12 à tarde
     "mr-moura-barbearia": "2026-12-15T17:00:00-03:00",
     "barbearia-felipe-martins": "2026-12-15T17:00:00-03:00",
