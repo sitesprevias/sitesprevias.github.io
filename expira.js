@@ -5,6 +5,7 @@
 (function () {
   var VALIDADE = {
     // lote 13/12-B (Planaltina e São Sebastião), envio 13/12 à tarde
+    "rei-barbearia-arapoanga": "2026-12-16T21:00:00-03:00",
     "barbearia-hollywood-planaltina": "2026-12-16T19:00:00-03:00",
     "fox-barber-planaltina": "2026-12-16T19:00:00-03:00",
     "barbearia-mabruck": "2026-12-16T19:00:00-03:00",
