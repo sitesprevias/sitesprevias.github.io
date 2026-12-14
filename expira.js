@@ -5,6 +5,8 @@
 (function () {
   var VALIDADE = {
     // lote 14/12 (Paranoá e Itapoã), envio 14/12 à tarde
+    "espaco-da-beleza-paranoa": "2026-12-17T15:00:00-03:00",
+    "darling-terapia-de-beleza": "2026-12-17T15:00:00-03:00",
     "barbearia-feijas": "2026-12-17T15:00:00-03:00",
     "barbearia-trato-fino": "2026-12-17T15:00:00-03:00",
     "imperador-barbershop": "2026-12-17T15:00:00-03:00",
