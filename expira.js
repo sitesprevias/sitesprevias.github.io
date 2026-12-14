@@ -4,6 +4,27 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 14/12 (Paranoá e Itapoã), envio 14/12 à tarde
+    "barbearia-feijas": "2026-12-17T15:00:00-03:00",
+    "barbearia-trato-fino": "2026-12-17T15:00:00-03:00",
+    "imperador-barbershop": "2026-12-17T15:00:00-03:00",
+    "barbearia-amorim": "2026-12-17T15:00:00-03:00",
+    "barbearia-retro-92": "2026-12-17T15:00:00-03:00",
+    "barbearia-henrique-du-corte": "2026-12-17T15:00:00-03:00",
+    "barbearia-la-classe": "2026-12-17T15:00:00-03:00",
+    "barbearia-executiva-itapoa": "2026-12-17T15:00:00-03:00",
+    "barbearia-distrito-061": "2026-12-17T15:00:00-03:00",
+    "barbearia-brooklyn-xxi": "2026-12-17T15:00:00-03:00",
+    "barbearia-alfa-itapoa": "2026-12-17T15:00:00-03:00",
+    "tingo-barber-shop": "2026-12-17T15:00:00-03:00",
+    "studio-ja-paranoa": "2026-12-17T15:00:00-03:00",
+    "lindo-espaco-de-beleza": "2026-12-17T15:00:00-03:00",
+    "ef-beauty-saloon": "2026-12-17T15:00:00-03:00",
+    "daiane-souza-hair": "2026-12-17T15:00:00-03:00",
+    "jc-joelma-cristina-studio-beauty": "2026-12-17T15:00:00-03:00",
+    "belas-unhas-e-depilacao": "2026-12-17T15:00:00-03:00",
+    "ingrid-cristina-hair": "2026-12-17T15:00:00-03:00",
+    "studio-emilly-itapoa": "2026-12-17T15:00:00-03:00",
     // lote 13/12-B (Planaltina e São Sebastião), envio 13/12 à tarde
     "rei-barbearia-arapoanga": "2026-12-16T21:00:00-03:00",
     "barbearia-hollywood-planaltina": "2026-12-16T19:00:00-03:00",
