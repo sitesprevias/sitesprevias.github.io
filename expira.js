@@ -4,6 +4,28 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 15/12 (Brazlândia), envio programado 15/12 8h
+    "barbearia-brazlandia": "2026-12-18T08:00:00-03:00",
+    "rochas-barbershop": "2026-12-18T08:00:00-03:00",
+    "barbearia-edward": "2026-12-18T08:00:00-03:00",
+    "bernabeu-barbearia": "2026-12-18T08:00:00-03:00",
+    "jp-barbearia-brazlandia": "2026-12-18T08:00:00-03:00",
+    "barber-ponto-chick": "2026-12-18T08:00:00-03:00",
+    "barbearia-kings-brazlandia": "2026-12-18T08:00:00-03:00",
+    "barbearia-markosbraz": "2026-12-18T08:00:00-03:00",
+    "barbearia-do-diego": "2026-12-18T08:00:00-03:00",
+    "tenynho-barber": "2026-12-18T08:00:00-03:00",
+    "premium-beauty-concept": "2026-12-18T08:00:00-03:00",
+    "hair-thay": "2026-12-18T08:00:00-03:00",
+    "kamilla-lopes-studio": "2026-12-18T08:00:00-03:00",
+    "studio-erica-oliveira": "2026-12-18T08:00:00-03:00",
+    "studio-karina-lopes": "2026-12-18T08:00:00-03:00",
+    "depileve-depilacao": "2026-12-18T08:00:00-03:00",
+    "estudio-daniela-rodrigues": "2026-12-18T08:00:00-03:00",
+    "salao-espaco-vip": "2026-12-18T08:00:00-03:00",
+    "salao-do-denir": "2026-12-18T08:00:00-03:00",
+    "leticia-castro-estudio": "2026-12-18T08:00:00-03:00",
+    "studio-glenda-cristina": "2026-12-18T08:00:00-03:00",
     // lote 14/12 (Paranoá e Itapoã), envio 14/12 à tarde
     "espaco-da-beleza-paranoa": "2026-12-17T15:00:00-03:00",
     "darling-terapia-de-beleza": "2026-12-17T15:00:00-03:00",
