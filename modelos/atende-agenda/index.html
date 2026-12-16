@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modelo · Bloco "Agenda pelo Atendê"</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0a08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fragment+Mono&display=swap" rel="stylesheet">
+<style>
+/* ===== BLOCO "AGENDA PELO ATENDÊ" =====
+   Pra usar numa prévia de barbearia média/grande: copie o <section class="atd"> + este CSS + o JS do fim.
+   Troque as cores em .atd (--atd-bg, --atd-acc) pelas da barbearia e o nome em data-loja. */
+.atd{--atd-bg:#c9a43a;--atd-ink:#14120c;--atd-card:#f2dc94;--atd-card2:#ead07a;--atd-line:rgba(20,18,12,.14);--atd-acc:#14120c;--atd-muted:rgba(20,18,12,.6);
+  background:var(--atd-bg);color:var(--atd-ink);padding:clamp(72px,11vw,150px) 0;font-family:'Figtree',system-ui,sans-serif;overflow:hidden}
+.atd *{box-sizing:border-box}
+.atd .wrap{max-width:1240px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left))}
+.atd-grid{display:grid;gap:44px;align-items:center}
+@media(min-width:1000px){.atd-grid{grid-template-columns:.85fr 1.5fr;gap:64px}}
+.atd-grid>*{min-width:0}
+.atd-k{font-family:'Fragment Mono',monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--atd-muted)}
+.atd h2{font-size:clamp(2.4rem,6.5vw,4.4rem);line-height:.98;letter-spacing:-.03em;font-weight:800;margin:14px 0 0}
+.atd h2 em{font-style:normal;font-weight:400}
+.atd p{font-size:1.02rem;line-height:1.6;margin:18px 0 0;max-width:440px}
+.atd-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;font-size:.95rem}
+.atd-list li{display:flex;gap:10px;align-items:flex-start}
+.atd-list li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--atd-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f2dc94' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.atd-by{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-family:'Fragment Mono',monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--atd-muted)}
+.atd-by img{height:22px;width:auto}
+.atd-cta{display:inline-flex;align-items:center;gap:10px;margin-top:22px;min-height:52px;padding:0 22px;border-radius:999px;background:var(--atd-ink);color:var(--atd-card);font-weight:700;text-decoration:none;font-size:.95rem}
+/* janela */
+.atd-app{background:var(--atd-card);border-radius:18px;box-shadow:0 40px 90px rgba(20,18,12,.28);overflow:hidden;border:1px solid rgba(255,255,255,.35)}
+.atd-bar{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--atd-line)}
+.atd-bar b{font-weight:700;display:flex;align-items:center;gap:8px}
+.atd-bar b i{width:22px;height:22px;border-radius:6px;background:var(--atd-ink);display:grid;place-items:center;color:var(--atd-card);font-style:normal;font-size:.7rem}
+.atd-search{flex:1;display:none;align-items:center;gap:8px;background:rgba(20,18,12,.06);border-radius:10px;padding:8px 12px;font-size:.84rem;color:var(--atd-muted)}
+.atd-search kbd{margin-left:auto;font-family:'Fragment Mono',monospace;font-size:.66rem;background:rgba(20,18,12,.08);padding:2px 7px;border-radius:6px}
+@media(min-width:640px){.atd-search{display:flex}}
+.atd-body{display:grid;grid-template-columns:1fr}
+@media(min-width:860px){.atd-body{grid-template-columns:140px 1.25fr 1fr}}
+.atd-col{padding:14px;border-bottom:1px solid var(--atd-line);min-width:0}
+@media(min-width:860px){.atd-col{border-bottom:0;border-right:1px solid var(--atd-line)}.atd-col:last-child{border-right:0}}
+.atd-side{display:none}
+@media(min-width:860px){.atd-side{display:block}}
+.atd-nav{display:grid;gap:4px;font-size:.86rem}
+.atd-nav span{display:flex;justify-content:space-between;padding:8px 10px;border-radius:9px}
+.atd-nav span.on{background:rgba(20,18,12,.08);font-weight:600}
+.atd-nav small{font-family:'Fragment Mono',monospace;font-size:.66rem;color:var(--atd-muted)}
+.atd .atd-h{font-family:'Fragment Mono',monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--atd-muted);margin:14px 0 8px;display:flex;justify-content:space-between}
+.atd .atd-h:first-child{margin-top:0}
+.atd-rows{display:grid;gap:6px}
+.atd-row{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;padding:10px;border-radius:11px;border:1px solid transparent;background:none;font:inherit;color:inherit;cursor:pointer;transition:background .2s}
+.atd-row:hover{background:rgba(20,18,12,.05)}
+.atd-row[aria-pressed="true"]{background:var(--atd-card2);border-color:var(--atd-line)}
+.atd-row .atd-av{width:32px;height:32px;border-radius:50%;background:var(--atd-ink);color:var(--atd-card);display:grid;place-items:center;font-weight:700;font-size:.8rem}
+.atd-row b{display:block;font-size:.9rem;font-weight:600}
+.atd-row .atd-sub{display:block;font-size:.76rem;color:var(--atd-muted)}
+.atd-time{font-family:'Fragment Mono',monospace;font-size:.78rem}
+.atd-row .atd-pill{white-space:nowrap;display:inline-block;font-family:'Fragment Mono',monospace;font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:var(--atd-ink);color:var(--atd-card);margin-left:6px;vertical-align:1px}
+.atd-row .atd-pill.pend{background:transparent;color:var(--atd-ink);border:1px solid var(--atd-ink)}
+.atd-det h3{font-size:1.3rem;margin:0;font-weight:700;letter-spacing:-.01em}
+.atd-det dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:14px 0 0;font-size:.86rem}
+.atd-det dt{color:var(--atd-muted)}
+.atd-det dd{margin:0;font-weight:500}
+.atd-tl{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
+.atd-tl li{position:relative;padding-left:22px;font-size:.84rem}
+.atd-tl li::before{content:"";position:absolute;left:0;top:5px;width:10px;height:10px;border-radius:50%;border:1px solid var(--atd-ink)}
+.atd-tl li.ok::before{background:var(--atd-ink)}
+.atd-tl b{display:block;font-weight:600}
+.atd-tl span{color:var(--atd-muted);font-size:.78rem}
+.atd-new{display:flex;align-items:center;gap:10px;margin-top:16px;padding:10px 12px;border-radius:11px;background:var(--atd-ink);color:var(--atd-card);font-size:.82rem;opacity:0;transform:translateY(8px);transition:all .5s cubic-bezier(.16,1,.3,1)}
+.atd-new.on{opacity:1;transform:none}
+.atd-new i{width:8px;height:8px;border-radius:50%;background:#7bd88f;flex:none}
+.atd .atd-note{margin-top:14px;font-family:'Fragment Mono',monospace;font-size:.68rem;color:var(--atd-muted)}
+@media (prefers-reduced-motion:reduce){.atd-new{transition:none}}
+/* página de modelo */
+body{margin:0;background:#0b0a08;color:#f6f2e8;font-family:'Figtree',system-ui,sans-serif}
+.demo-top{padding:28px 20px;text-align:center;font-family:'Fragment Mono',monospace;font-size:.75rem;letter-spacing:.1em;color:#9d9686}
+</style>
+</head>
+<body>
+<p class="demo-top">MODELO · bloco pronto pra prévias de barbearia média/grande · nomes e horários de exemplo</p>
+
+<section class="atd" id="agenda" data-loja="Barbearia Exemplo" aria-labelledby="atd-h">
+  <div class="wrap atd-grid">
+    <div>
+      <span class="atd-k">Para o dono · agenda online</span>
+      <h2 id="atd-h">Sua agenda cheia, <em>24h por dia.</em></h2>
+      <p>O cliente escolhe o serviço, o barbeiro e o horário pelo link, a qualquer hora. Você vê tudo numa tela só e para de perder cliente no WhatsApp.</p>
+      <ul class="atd-list">
+        <li>Agenda separada por barbeiro, com almoço e intervalos bloqueados</li>
+        <li>Link de agendamento pro Instagram e pro Google</li>
+        <li>Venda de produtos no balcão no mesmo sistema</li>
+      </ul>
+      <a class="atd-cta" href="https://useatende.com/" target="_blank" rel="noopener">Conhecer o Atendê ↗</a>
+      <div class="atd-by">Agenda pelo <img src="https://useatende.com/brand/logo-atende.png" alt="Atendê" referrerpolicy="no-referrer"></div>
+    </div>
+
+    <div class="atd-app" role="img" aria-label="Exemplo da tela de agenda do Atendê com os horários do dia">
+      <div class="atd-bar">
+        <b><i>A</i>Agenda</b>
+        <span class="atd-search" aria-hidden="true">Buscar cliente…<kbd>⌘K</kbd></span>
+      </div>
+      <div class="atd-body">
+        <div class="atd-col atd-side" aria-hidden="true">
+          <div class="atd-nav"><span class="on">Agenda <small>hoje</small></span><span>Clientes</span><span>Serviços</span><span>Produtos</span><span>Equipe</span></div>
+        </div>
+        <div class="atd-col">
+          <p class="atd-h"><span>Hoje</span><span id="atdCount"></span></p>
+          <div class="atd-rows" id="atdRows"></div>
+        </div>
+        <div class="atd-col atd-det" id="atdDet" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><p class="atd-note">Tela de exemplo. Nomes e horários são fictícios.</p></div>
+</section>
+
+<script>
+(function(){
+  const AG = [
+    { h:"08:00", c:"Cliente A", s:"Corte", b:"Barbeiro 1", v:"R$ 45", ok:true },
+    { h:"08:40", c:"Cliente B", s:"Corte + barba", b:"Barbeiro 2", v:"R$ 80", ok:true },
+    { h:"09:30", c:"Cliente C", s:"Barba", b:"Barbeiro 1", v:"R$ 35", ok:false },
+    { h:"10:15", c:"Cliente D", s:"Corte infantil", b:"Barbeiro 3", v:"R$ 40", ok:true }
+  ];
+  const NOVO = { h:"11:00", c:"Cliente E", s:"Corte + sobrancelha", b:"Barbeiro 2", v:"R$ 60", ok:false, novo:true };
+  const rows = document.getElementById("atdRows"), det = document.getElementById("atdDet"), cnt = document.getElementById("atdCount");
+  let sel = 0;
+  function render(){
+    cnt.textContent = AG.length + " horários";
+    rows.innerHTML = AG.map((a,i) => `<button type="button" class="atd-row" aria-pressed="${i===sel}" data-i="${i}">
+      <span class="atd-av">${a.c.slice(-1)}</span><span style="min-width:0"><b>${a.c}<span class="atd-pill ${a.ok?"":"pend"}">${a.ok?"confirmado":"a confirmar"}</span></b><span class="atd-sub">${a.s} · ${a.b}</span></span><span class="atd-time">${a.h}</span></button>`).join("");
+    const a = AG[sel];
+    det.innerHTML = `<p class="atd-h">Detalhe</p><h3>${a.c}</h3>
+      <dl><dt>Serviço</dt><dd>${a.s}</dd><dt>Barbeiro</dt><dd>${a.b}</dd><dt>Horário</dt><dd>Hoje, ${a.h}</dd><dt>Valor</dt><dd>${a.v}</dd></dl>
+      <ol class="atd-tl"><li class="ok"><b>Agendou pelo link</b><span>${a.novo ? "agora mesmo" : "ontem, 21h40"}</span></li>
+      <li class="${a.ok?"ok":""}"><b>${a.ok?"Confirmado":"Aguardando confirmação"}</b><span>lembrete automático no WhatsApp</span></li>
+      <li><b>Atendimento</b><span>Hoje, ${a.h}</span></li></ol>
+      <div class="atd-new" id="atdNew"><i></i>Novo agendamento: ${NOVO.c}, ${NOVO.h}</div>`;
+  }
+  rows.addEventListener("click", e => { const b = e.target.closest(".atd-row"); if(!b) return; sel = +b.dataset.i; render(); });
+  render();
+  // um agendamento novo "chega" quando o bloco aparece na tela (uma vez só)
+  const io = new IntersectionObserver(([en]) => { if(!en.isIntersecting) return; io.disconnect();
+    setTimeout(() => { AG.push(NOVO); sel = AG.length - 1; render(); requestAnimationFrame(() => { const n = document.getElementById("atdNew"); if(n) n.classList.add("on"); }); }, 1600);
+  }, { threshold: .4 });
+  io.observe(document.getElementById("agenda"));
+})();
+</script>
+</body>
+</html>
