@@ -5,6 +5,9 @@
 (function () {
   var VALIDADE = {
     // lote 16/12 (Candangolândia, Arniqueira, Sol Nascente, Varjão, Jardim Botânico, Estrutural, Vila Planalto), envio 16/12 à tarde
+    "premium-barber-shop-taguatinga": "2026-12-19T15:00:00-03:00",
+    "paula-lopes-studio-hair": "2026-12-19T15:00:00-03:00",
+    "adelma-veras-hair": "2026-12-19T15:00:00-03:00",
     "eg-barbearia": "2026-12-19T15:00:00-03:00",
     "mv-barbershop": "2026-12-19T15:00:00-03:00",
     "barbatum-barbearia": "2026-12-19T15:00:00-03:00",
