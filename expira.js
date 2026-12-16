@@ -4,6 +4,29 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 16/12 (Candangolândia, Arniqueira, Sol Nascente, Varjão, Jardim Botânico, Estrutural, Vila Planalto), envio 16/12 à tarde
+    "eg-barbearia": "2026-12-19T15:00:00-03:00",
+    "mv-barbershop": "2026-12-19T15:00:00-03:00",
+    "barbatum-barbearia": "2026-12-19T15:00:00-03:00",
+    "premium-barbearia-arniqueira": "2026-12-19T15:00:00-03:00",
+    "barbearia-borges": "2026-12-19T15:00:00-03:00",
+    "barao-barbearia": "2026-12-19T15:00:00-03:00",
+    "barbearia-old-cutz": "2026-12-19T15:00:00-03:00",
+    "barbearia-jk-jardim-botanico": "2026-12-19T15:00:00-03:00",
+    "jb-barbearia": "2026-12-19T15:00:00-03:00",
+    "dora-brandao-beauty": "2026-12-19T15:00:00-03:00",
+    "fran-beleza": "2026-12-19T15:00:00-03:00",
+    "studio-maribella": "2026-12-19T15:00:00-03:00",
+    "oficina-do-aplique": "2026-12-19T15:00:00-03:00",
+    "studio-lari-cavalcante": "2026-12-19T15:00:00-03:00",
+    "salao-vania-souza": "2026-12-19T15:00:00-03:00",
+    "irmao-cabeleireiro": "2026-12-19T15:00:00-03:00",
+    "estacoes-vm": "2026-12-19T15:00:00-03:00",
+    "flavia-mendes-lash": "2026-12-19T15:00:00-03:00",
+    "magna-santos": "2026-12-19T15:00:00-03:00",
+    "salao-susyhair": "2026-12-19T15:00:00-03:00",
+    "power-black-barbearia": "2026-12-19T15:00:00-03:00",
+    "studio-vip-candangolandia": "2026-12-19T15:00:00-03:00",
     // lote 15/12 (Brazlândia), envio programado 15/12 8h
     "barbearia-brazlandia": "2026-12-18T08:00:00-03:00",
     "rochas-barbershop": "2026-12-18T08:00:00-03:00",
