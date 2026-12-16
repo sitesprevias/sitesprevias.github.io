@@ -296,6 +296,25 @@ footer .brand img{height:72px!important;width:72px}
 #fBarber[hidden]{display:none!important}
 .rv-link{display:inline-block;margin-top:22px;color:var(--cobre-2);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .h1-kicker{display:block;font-family:var(--sans,inherit);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;opacity:.8;margin-bottom:14px;font-style:normal}
+
+/* melhorias Rodrigues Barber */
+.gal-filtros{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.gallery.filtrada .g{grid-column:auto!important;grid-row:auto!important}
+.g[hidden]{display:none!important}
+.gal-filtros .tab[aria-pressed="true"]{background:var(--creme);color:var(--verde-900);border-color:var(--creme)}
+.g{animation:gIn .45s ease both}
+@keyframes gIn{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.vitrine{display:grid;grid-template-columns:1fr;gap:12px;margin-top:28px}
+@media(min-width:700px){.vitrine{grid-template-columns:repeat(3,1fr)}}
+.prod{border:1px solid var(--linha);border-radius:var(--radius);padding:22px;background:linear-gradient(160deg,rgba(255,255,255,.04),transparent)}
+.prod .ic{font-size:1.6rem;line-height:1}
+.prod h3{margin:12px 0 6px;font-size:1.05rem}
+.prod p{color:var(--texto-suave);font-size:.9rem;margin:0}
+.prod-cta{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.prod-note{font-size:.8rem;color:var(--texto-suave)}
+.to-top{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:.85rem;font-weight:700;color:var(--texto-suave);text-decoration:none}
+.to-top:hover{color:var(--cobre-2)}
+@media (prefers-reduced-motion: reduce){.g{animation:none}.marquee-track{animation:none!important}}
 </style>
 <script type="application/ld+json">
 {
@@ -337,7 +356,7 @@ footer .brand img{height:72px!important;width:72px}
   <div class="wrap">
     <a href="#inicio" class="brand" aria-label="Barbearia Skala, início"><img src="https://barbearia-skala-ednilson.remarkablegoose256.chatgpt.site/logo.webp" alt="Logo Barbearia Skala" referrerpolicy="no-referrer"></a>
     <nav class="nav" aria-label="Seções">
-      <a href="#experiencia">A experiência</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#local">Localização</a>
+      <a href="#servicos">Serviços</a><a href="#galeria">Cortes</a><a href="#produtos">Produtos</a><a href="#local">Local</a>
     </nav>
     <a href="#agendar" class="btn btn-zap">Agendar</a>
   </div>
@@ -403,20 +422,36 @@ footer .brand img{height:72px!important;width:72px}
   </div>
 </section>
 
+<section id="produtos" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow left rv">Leve pra casa</span>
+    <h2 class="rv d1">O acabamento <em>dura mais.</em></h2>
+    <p class="lead rv d2">Pomada, óleo e balm pra manter o corte e a barba em casa até a próxima visita.</p>
+    <div class="vitrine">
+      <div class="prod rv d0"><div class="ic">💈</div><h3>Pomadas e ceras</h3><p>Efeito seco ou com brilho, pra fixar o penteado o dia todo.</p></div>
+      <div class="prod rv d1"><div class="ic">🧔</div><h3>Óleo e balm pra barba</h3><p>Hidrata, tira o ressecado e deixa a barba alinhada.</p></div>
+      <div class="prod rv d2"><div class="ic">🧴</div><h3>Shampoo e finalizadores</h3><p>Cuidado pro cabelo depois da química e no dia a dia.</p></div>
+    </div>
+    <div class="prod-cta rv d2"><a href="#" class="btn btn-ghost" data-zap-prod>Perguntar o que tem hoje</a>
+      <span class="prod-note">Na versão final, entram os produtos que a Skala vende, com foto.</span></div>
+  </div>
+</section>
+
 <section id="galeria" style="padding-top:0">
   <div class="wrap">
     <div class="center">
       <span class="eyebrow rv">Galeria</span>
       <h2 class="rv d1">Um espaço feito pra <em>você voltar.</em></h2>
+      <div class="gal-filtros" id="galFiltros" role="group" aria-label="Filtrar fotos"><button type="button" class="tab" aria-pressed="true" data-f="Todos">Todos</button><button type="button" class="tab" aria-pressed="false" data-f="Cortes">Cortes</button><button type="button" class="tab" aria-pressed="false" data-f="Barba">Barba</button><button type="button" class="tab" aria-pressed="false" data-f="Espaço">Espaço</button></div>
     </div>
     <div class="gallery" id="gallery">
-      <figure class="g g-1 rv d0"><img src="https://barbearia-skala-ednilson.remarkablegoose256.chatgpt.site/cadeira.webp" alt="A cadeira do Ednilson · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>A cadeira do Ednilson</figcaption><button aria-label="Ampliar foto: A cadeira do Ednilson" data-lb="https://barbearia-skala-ednilson.remarkablegoose256.chatgpt.site/cadeira.webp"></button></figure>
-      <figure class="g g-2 rv d1"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=900&amp;q=72&amp;auto=format&amp;fit=crop" alt="Na régua · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>Na régua</figcaption><button aria-label="Ampliar foto: Na régua" data-lb="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=900&amp;q=72&amp;auto=format&amp;fit=crop"></button></figure>
-      <figure class="g rv d2"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=900&amp;q=72&amp;auto=format&amp;fit=crop" alt="Degradê · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>Degradê</figcaption><button aria-label="Ampliar foto: Degradê" data-lb="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=900&amp;q=72&amp;auto=format&amp;fit=crop"></button></figure>
-      <figure class="g rv d3"><img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=900&amp;q=72&amp;auto=format&amp;fit=crop" alt="Barba feita · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>Barba feita</figcaption><button aria-label="Ampliar foto: Barba feita" data-lb="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=900&amp;q=72&amp;auto=format&amp;fit=crop"></button></figure>
-      <figure class="g g-6 rv d0"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=900&amp;q=72&amp;auto=format&amp;fit=crop" alt="Acabamento · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>Acabamento</figcaption><button aria-label="Ampliar foto: Acabamento" data-lb="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=900&amp;q=72&amp;auto=format&amp;fit=crop"></button></figure>
+      <figure class="g g-1 rv d0" data-cat="Espaço"><img src="https://barbearia-skala-ednilson.remarkablegoose256.chatgpt.site/cadeira.webp" alt="A cadeira do Ednilson · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>A cadeira do Ednilson</figcaption><button aria-label="Ampliar foto: A cadeira do Ednilson" data-lb="https://barbearia-skala-ednilson.remarkablegoose256.chatgpt.site/cadeira.webp"></button></figure>
+      <figure class="g g-2 rv d1" data-cat="Cortes"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=900&amp;q=72&amp;auto=format&amp;fit=crop" alt="Na régua · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>Na régua</figcaption><button aria-label="Ampliar foto: Na régua" data-lb="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=900&amp;q=72&amp;auto=format&amp;fit=crop"></button></figure>
+      <figure class="g rv d2" data-cat="Cortes"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=900&amp;q=72&amp;auto=format&amp;fit=crop" alt="Degradê · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>Degradê</figcaption><button aria-label="Ampliar foto: Degradê" data-lb="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=900&amp;q=72&amp;auto=format&amp;fit=crop"></button></figure>
+      <figure class="g rv d3" data-cat="Barba"><img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=900&amp;q=72&amp;auto=format&amp;fit=crop" alt="Barba feita · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>Barba feita</figcaption><button aria-label="Ampliar foto: Barba feita" data-lb="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=900&amp;q=72&amp;auto=format&amp;fit=crop"></button></figure>
+      <figure class="g g-6 rv d0" data-cat="Cortes"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=900&amp;q=72&amp;auto=format&amp;fit=crop" alt="Acabamento · Barbearia Skala" loading="lazy" referrerpolicy="no-referrer"><figcaption>Acabamento</figcaption><button aria-label="Ampliar foto: Acabamento" data-lb="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=900&amp;q=72&amp;auto=format&amp;fit=crop"></button></figure>
     </div>
-    <p class="gal-hint">Arraste para o lado →</p>
+    <p class="gal-hint">Arraste para o lado · toque para ampliar</p>
   </div>
 </section>
 
@@ -442,7 +477,7 @@ footer .brand img{height:72px!important;width:72px}
       <p class="lead rv d2">Monte o pedido aqui e ele chega pronto no WhatsApp da Skala. É só enviar e a equipe confirma o horário.</p>
       <div class="feats" style="grid-template-columns:1fr;max-width:420px">
         <div class="feat rv d2"><h3>① Escolha o serviço</h3><p>Do corte ao combo completo.</p></div>
-        <div class="feat rv d3"><h3>② Dia e período</h3><p>Manhã, tarde ou noite, conforme o horário da casa.</p></div>
+        <div class="feat rv d3"><h3>② Dia e horário</h3><p>Escolha o período e a hora que fica melhor pra você. O Ednilson confirma no WhatsApp.</p></div>
       </div>
     </div>
     <form class="panel rv" id="bookForm" autocomplete="on">
@@ -460,7 +495,11 @@ footer .brand img{height:72px!important;width:72px}
         <div class="pills" id="fPeriod"></div>
       </div>
       <div class="step">
-        <label for="fName"><span class="n">4</span> Seu nome</label>
+        <span class="lbl"><span class="n">4</span> Horário de preferência</span>
+        <div class="pills" id="fHora"></div>
+      </div>
+      <div class="step">
+        <label for="fName"><span class="n">5</span> Seu nome</label>
         <input type="text" id="fName" placeholder="Como podemos te chamar?" autocomplete="given-name">
       </div>
       <div class="summary" id="summary"></div>
@@ -513,7 +552,9 @@ footer .brand img{height:72px!important;width:72px}
     </div>
     <div id="footAddr"></div>
     <small class="demo">Prévia de demonstração feita com dados públicos do Google. Ainda não é o site oficial da Barbearia Skala.</small>
+    <div><a href="#inicio" class="to-top">↑ Voltar ao topo</a></div>
   </div>
+<div style="text-align:center;padding:18px 16px 26px"><a href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor%21%20Vi%20o%20site%20da%20Barbearia%20Skala%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border:1px solid currentColor;border-radius:999px;font-size:13px;opacity:.75;color:inherit;text-decoration:none">Criado por Victor · quero um site assim</a></div>
 </footer>
 
 <div class="dock" id="dock">
@@ -577,7 +618,7 @@ function renderSvc(cat){
 }
 $("#tabs").innerHTML = allCats.map((c,i) => `<button class="tab" role="tab" aria-selected="${i===0}" data-cat="${c}">${c}</button>`).join("");
 $("#tabs").addEventListener("click", e => { const t = e.target.closest(".tab"); if(!t) return;
-  $$(".tab").forEach(x => x.setAttribute("aria-selected", x===t)); renderSvc(t.dataset.cat); });
+  $$("#tabs .tab").forEach(x => x.setAttribute("aria-selected", x===t)); renderSvc(t.dataset.cat); });
 renderSvc(allCats[0]);
 
 // equipe
@@ -589,7 +630,7 @@ if($("#team")) $("#team").innerHTML = EQUIPE.map((b,i) => `
   </article>`).join("");
 
 // formulário de agendamento
-const state = { barber:"Sem preferência", day:null, period:null };
+const state = { barber:"Sem preferência", day:null, period:null, hora:null };
 $("#fSvc").innerHTML = cats.map(c => `<optgroup label="${c}">${SERVICOS.filter(s=>s.cat===c).map(s=>`<option value="${s.nome}">${s.nome}${s.preco==null?"":" · "+(s.aPartir?"a partir de ":"")+brl(s.preco)}</option>`).join("")}</optgroup>`).join("");
 $("#fSvc").value = "Cabelo e barba";
 
@@ -597,7 +638,7 @@ function pills(el, items, key){
   el.innerHTML = items.map(it => `<button type="button" class="pill" aria-pressed="false" data-v="${it.v}" ${it.dis?"disabled":""}>${it.l}${it.s?`<small>${it.s}</small>`:""}</button>`).join("");
   el.addEventListener("click", e => { const b = e.target.closest(".pill"); if(!b||b.disabled) return; setPill(el,key,b.dataset.v); });
 }
-function setPill(el,key,v){ state[key]=v; [...el.children].forEach(c=>c.setAttribute("aria-pressed", c.dataset.v===v)); if(key==="day") updPeriods(); upd(); }
+function setPill(el,key,v){ state[key]=v; [...el.children].forEach(c=>c.setAttribute("aria-pressed", c.dataset.v===v)); if(key==="day") updPeriods(); if(key==="period") updHoras(); upd(); }
 
 pills($("#fBarber"), [{v:"Sem preferência",l:"Sem preferência"}, ...EQUIPE.map(b=>({v:b.nome,l:b.nome}))], "barber");
 setPill($("#fBarber"),"barber","Sem preferência");
@@ -620,13 +661,21 @@ function updPeriods(){
   const ok = items.find(i=>i.v===state.period && !i.dis) || items.find(i=>!i.dis);
   if(ok) setPill(fresh,"period",ok.v); else state.period=null;
 }
-setPill($("#fDay"),"day",days[0].v);
+setPill($("#fDay"),"day",days[0].v); updHoras();
 
+function updHoras(){
+  const d = days.find(x=>x.v===state.day) || days[0]; const hr = LOJA.horarios[d.dow];
+  const p = PERIODOS.find(x=>x.v===state.period); const el0 = $("#fHora"); const el = el0.cloneNode(false); el0.replaceWith(el);
+  state.hora = null; if(!p){ el.innerHTML = ""; return; }
+  const h = agoraBSB().getHours(), ini = Math.max(p.a,hr[0]), fim = Math.min(p.b,hr[1]), items = [];
+  for(let x=ini; x<fim; x++){ if(d.today && x<=h) continue; items.push({v:x+"h",l:x+"h"}); }
+  pills(el, items, "hora");
+}
 function msg(){
   const nome = $("#fName").value.trim();
-  return `Olá, Skala! ${nome?`Sou ${nome} e `:""}vim pelo site. Quero agendar:\n\n✂️ Serviço: ${$("#fSvc").value}\n📅 Dia: ${state.day}\n🕐 Período: ${state.period||"a combinar"}\n\nTem horário disponível?`;
+  return `Olá, Skala! ${nome?`Sou ${nome} e `:""}vim pelo site. Quero agendar:\n\n✂️ Serviço: ${$("#fSvc").value}\n📅 Dia: ${state.day}\n🕐 Horário: ${state.period||"a combinar"}${state.hora?", por volta das "+state.hora:""}\n\nTem horário disponível?`;
 }
-function upd(){ $("#summary").textContent = `${$("#fSvc").value}\n${state.day||""} · ${state.period||"período a combinar"}`; }
+function upd(){ $("#summary").textContent = `${$("#fSvc").value}\n${state.day||""} · ${state.period||"período a combinar"}${state.hora?" · "+state.hora:""}`; }
 $("#fSvc").addEventListener("change", upd); upd();
 $("#bookForm").addEventListener("submit", e => { e.preventDefault(); window.open(zapURL(msg()), "_blank", "noopener"); });
 
@@ -656,6 +705,13 @@ if(par && !matchMedia("(prefers-reduced-motion: reduce)").matches){
     if(r.bottom<0||r.top>innerHeight) return; const p = (r.top + r.height/2 - innerHeight/2)/innerHeight;
     par.style.transform = `translate3d(0,${(-7 + p*-10).toFixed(2)}%,0)`; }, {passive:true});
 }
+
+// filtro da galeria
+$("#galFiltros").addEventListener("click", e => { const b = e.target.closest("[data-f]"); if(!b) return;
+  $$("#galFiltros [data-f]").forEach(x => x.setAttribute("aria-pressed", x===b));
+  const f = b.dataset.f; $("#gallery").classList.toggle("filtrada", f!=="Todos");
+  $$("#gallery .g").forEach(g => { g.hidden = f!=="Todos" && g.dataset.cat!==f; if(!g.hidden){ g.style.animation="none"; g.offsetHeight; g.style.animation=""; g.classList.add("in"); } }); });
+$$("[data-zap-prod]").forEach(a => { a.href = zapURL("Olá, Skala! Vim pelo site. Quais produtos (pomada, óleo de barba...) vocês têm hoje?"); a.target="_blank"; a.rel="noopener"; });
 
 // lightbox
 const lb = $("#lb");
