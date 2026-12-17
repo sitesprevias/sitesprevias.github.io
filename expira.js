@@ -4,6 +4,8 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // Barbearia Prates (Padre Bernardo-GO), envio 16/12 22h57
+    "barbearia-prates": "2026-12-19T23:00:00-03:00",
     // lote 16/12 (Candangolândia, Arniqueira, Sol Nascente, Varjão, Jardim Botânico, Estrutural, Vila Planalto), envio 16/12 à tarde
     "premium-barber-shop-taguatinga": "2026-12-19T15:00:00-03:00",
     "paula-lopes-studio-hair": "2026-12-19T15:00:00-03:00",
