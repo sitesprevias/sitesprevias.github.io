@@ -1,261 +1,756 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-type="place">
+<html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<script src="../expira.js"></script>
+<meta charset="UTF-8">
 <script src="../protege.js"></script>
-<meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Óticas Ohana · Ótica no Recanto das Emas, óculos prontos em 30 min</title>
+<script src="../expira.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Óticas Ohana | Ótica no Recanto das Emas, óculos prontos em 30 min</title>
 <meta name="description" content="Óticas Ohana, Avenida Recanto, Quadra 203, Recanto das Emas (DF). Óculos de grau e de sol, lentes de contato e óculos prontos em 30 minutos. Seg a sex, 9h às 18h. Chame no WhatsApp.">
-<meta name="page-type" content="place"><meta name="site-kind" content="other"><meta name="page-kind" content="place">
-<meta name="theme-color" content="#E8211F">
+<meta name="theme-color" content="#0b0909">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
 <meta property="og:title" content="Óticas Ohana · Recanto das Emas">
 <meta property="og:description" content="Óculos de grau e de sol, lentes de contato e óculos prontos em 30 minutos.">
 <meta property="og:image" content="img/o3.webp">
 <link rel="icon" href="img/logo.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Optician","name":"Óticas Ohana","image":"img/logo.jpg","address":{"@type":"PostalAddress","streetAddress":"Avenida Recanto, Quadra 203, Lote 11, Loja 01","addressLocality":"Recanto das Emas","addressRegion":"DF","postalCode":"72610-321","addressCountry":"BR"},"telephone":"+55 61 99607-6062","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}],"areaServed":["Recanto das Emas","Riacho Fundo II","Samambaia","Gama"],"sameAs":["https://www.instagram.com/otica.ohana.recanto_das_emas/"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Product","name":"Óculos de grau"}},{"@type":"Offer","itemOffered":{"@type":"Product","name":"Óculos de sol"}},{"@type":"Offer","itemOffered":{"@type":"Product","name":"Lentes de contato"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;600;700&family=Fragment+Mono&display=swap" rel="stylesheet">
 <style>
-/* VOICE: vizinho que resolve rápido, direto e caloroso
-   IDEA: a vitrine da loja vista da calçada, vermelha como a fachada
-   PICTURE: um óculos enorme recortado atravessando o vermelho
-   COLOUR and TYPE: vermelho Ohana, branco, preto quente; Archivo 800 + Inter
-   LAYOUT: uma ideia por tela, celular primeiro, barra fixa de WhatsApp */
-:root{--red:#E8211F;--red-d:#B5141A;--ink:#161212;--paper:#FBF8F6;--sand:#F1ECE8;--mut:#5E5654;--r:14px}
-*{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font:16px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(32px,5vw,56px)}
-.wrap{width:min(1200px,100% - 2*max(5vw,20px));margin-inline:auto}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;z-index:99}
-.skip:focus{top:12px}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s,color .2s;white-space:nowrap}
-.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(0) scale(.98)}
-.btn-w{background:#fff;color:var(--ink)}.btn-w:hover{background:var(--ink);color:#fff}
-.btn-o{border-color:rgba(255,255,255,.7);color:#fff}.btn-o:hover{background:rgba(255,255,255,.12)}
-.btn-r{background:var(--red);color:#fff}.btn-r:hover{background:var(--red-d)}
-.btn-k{border-color:var(--ink)}.btn-k:hover{background:var(--ink);color:#fff}
-.wa{width:18px;height:18px;flex:none}
-/* nav */
-.nav{position:absolute;top:0;left:0;right:0;z-index:5;padding-top:20px}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.mark{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
-.mark img{width:48px;height:48px;border-radius:50%;border:2px solid #fff}
-.mark b{font:800 17px Archivo,sans-serif;display:block}.mark small{font-size:12.5px;opacity:.85}
-.nav ul{display:flex;gap:6px;list-style:none}
-.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:#fff;text-decoration:none;font-weight:500;font-size:14.5px;background-image:linear-gradient(#fff,#fff);background-size:0 1.5px;background-repeat:no-repeat;background-position:50% 78%;transition:background-size .25s}
-.nav ul a:hover{background-size:calc(100% - 28px) 1.5px}
+:root{
+  --ink:#0b0909; --lacquer:#151111; --raised:#1e1818; --line:#2e2626;
+  --fg:#f7f2f0; --soft:#d9cfcc; --muted:#a0918e; --faint:#6e6260;
+  --gold:#ff3b33; --gold-pale:#ff9a90; --gold-deep:#8f1414; --led:#ffe3df;
+  --f-display:'Anton','Impact','Arial Narrow',sans-serif;
+  --f-body:'Figtree',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --f-mono:'Fragment Mono',ui-monospace,Menlo,Consolas,monospace;
+  --gutter:max(20px,env(safe-area-inset-left,0px));
+  --ease:cubic-bezier(.16,1,.3,1);
+  --sec:clamp(88px,12vw,170px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 var(--gutter)}
+.mono{font-family:var(--f-mono);letter-spacing:.06em}
+.label{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
+.label .dot{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.display{font-family:var(--f-display);font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em;margin:0}
+.h-sec{font-size:clamp(3rem,11vw,7.6rem);margin-top:14px}
+.gold{color:var(--gold)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* granulado */
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:no-preference){.grain{animation:grain 1.2s steps(4) infinite}}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(0,0)}}
+
+/* abertura */
+.intro{position:fixed;inset:0;z-index:100;background:var(--ink);display:grid;place-items:center;transition:opacity .7s var(--ease),visibility .7s,filter .7s var(--ease)}
+.intro-box{position:relative;width:150px;height:150px;display:grid;place-items:center;transition:transform .8s var(--ease)}
+.intro svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.intro circle{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:440;stroke-dashoffset:440;animation:ring 1s var(--ease) forwards}
+.intro circle+circle{stroke:rgba(255,59,51,.25);animation-delay:.15s}
+.intro .lgc{width:118px;height:118px;clip-path:inset(100% 0 0 0);animation:fill .8s .85s var(--ease) forwards}
+.intro.off{opacity:0;visibility:hidden;filter:blur(14px)}
+.intro.off .intro-box{transform:scale(1.25)}
+@keyframes ring{to{stroke-dashoffset:0}}
+@keyframes fill{to{clip-path:inset(0 0 0 0)}}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font-family:var(--f-body);font-weight:700;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid transparent;transition:background .25s,border-color .25s,color .25s,transform .25s var(--ease)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn--gold{background:var(--gold);color:var(--ink)}
+.btn--gold:hover{background:var(--gold-pale)}
+.btn--ghost{border-color:var(--line);color:var(--fg)}
+.btn--ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn:active{transform:scale(.98)}
+
+/* topo */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(11,9,9,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .lgc{width:42px;height:42px;border:1px solid rgba(255,59,51,.5)}
+.lgc{display:block;position:relative;overflow:hidden;border-radius:50%;background:#1d1f24;flex:none}
+.lgc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.brand b{display:block;font-family:var(--f-display);font-weight:400;font-size:1.25rem;line-height:1;letter-spacing:.02em}
+.brand small{display:block;font-family:var(--f-mono);font-size:.62rem;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-top:3px}
+.nav-status{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;display:none;align-items:center;gap:8px}
+.nav-status i{width:6px;height:6px;border-radius:50%;background:var(--gold);display:inline-block}
+.nav-links{display:none;margin-left:auto;gap:26px;font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.nav-links a:hover{color:var(--gold)}
+.nav .btn{margin-left:auto;min-height:42px;padding:0 16px;font-size:.74rem}
+@media(min-width:900px){.nav-status{display:flex}.nav-links{display:flex}.nav .btn{margin-left:8px}}
+
 /* hero */
-.hero{position:relative;min-height:100svh;background:var(--red);color:#fff;display:flex;align-items:center;overflow:hidden;padding:120px 0 64px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:32px}
-.hero h1{font-size:clamp(40px,6.2vw,84px)}
-.hero p.lead{font-size:clamp(17px,1.6vw,20px);max-width:32ch;margin:22px 0 30px;opacity:.95}
-.fact{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:22px;font-weight:600;font-size:15px}
-.fact b{white-space:nowrap;font:800 44px/1 Archivo,sans-serif}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.shot{position:relative}
-.shot img{width:118%;max-width:none;margin-left:-4%;filter:drop-shadow(0 40px 34px rgba(70,0,0,.38));animation:in 1.1s cubic-bezier(.2,.8,.2,1) both .15s}
-.shot::after{content:"";position:absolute;left:8%;right:0;bottom:-8%;height:16%;background:radial-gradient(closest-side,rgba(60,0,0,.35),transparent)}
-.hero .copy{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
-@keyframes in{from{opacity:0;transform:translateX(12%) rotate(-4deg) scale(.94)}to{opacity:1;transform:none}}
-@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-/* sections */
-section.s{min-height:100svh;padding:clamp(72px,10vh,120px) 0;display:flex;align-items:center}
-section.s>.wrap{width:min(1200px,100% - 2*max(5vw,20px))}
-.kick{font-weight:600;color:var(--red-d);margin-bottom:14px;font-size:15px}
-.sub{color:var(--mut);font-size:17px;max-width:56ch;margin-top:16px}
-/* visit */
-.visit{background:var(--paper)}
-.visit .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
-.big{font:800 clamp(64px,11vw,160px)/.86 Archivo,sans-serif;letter-spacing:-.04em;color:var(--red)}
-.big span{display:block;color:var(--ink);font-size:.34em;letter-spacing:-.01em;margin-top:14px;line-height:1.05}
-dl.info{display:grid;gap:0;border-top:1px solid #E4DCD7}
-dl.info div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid #E4DCD7}
-dl.info dt{color:var(--mut);font-size:14.5px}dl.info dd{font-weight:500;overflow-wrap:anywhere}
-.visit .cta{margin-top:26px}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:110px 0 48px;overflow:hidden;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2;mix-blend-mode:screen}
+.hero-bg{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;opacity:.32;filter:saturate(.7) contrast(1.05)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,9,9,.55),rgba(11,9,9,.1) 40%,rgba(11,9,9,.92))}
+.led{position:absolute;left:0;right:0;top:64px;width:100%;height:150px;z-index:-1;pointer-events:none}
+.led path{fill:none;stroke:var(--led);stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(255,190,180,.9)) drop-shadow(0 0 18px rgba(255,59,51,.6))}
+@media (prefers-reduced-motion:no-preference){.led path{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 2.2s .5s var(--ease) forwards}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero-kicker{display:flex;align-items:center;gap:12px;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.hero-kicker .stars{color:var(--gold);letter-spacing:.1em}
+.hero-kicker hr{flex:0 0 40px;border:0;border-top:1px solid var(--faint);margin:0}
+.hero-name{font-family:var(--f-display);font-weight:400;color:var(--gold);font-size:clamp(5.2rem,29vw,19rem);line-height:.82;letter-spacing:-.005em;margin:18px 0 14px;text-transform:uppercase}
+.hero-name span{display:inline-block}
+@media (prefers-reduced-motion:no-preference){.hero-name span{opacity:0}.ready .hero-name span{animation:rise 1s var(--ease) both}.hero-name span:nth-child(2){animation-delay:.06s}.hero-name span:nth-child(3){animation-delay:.12s}.hero-name span:nth-child(4){animation-delay:.18s}.hero-name span:nth-child(5){animation-delay:.24s}}
+@keyframes rise{from{opacity:0;transform:translateY(30%);filter:blur(12px)}to{opacity:1;transform:none;filter:none}}
+.hero-sub{font-size:clamp(2rem,7vw,4rem)}
+.hero-sub em{font-style:normal;color:var(--gold)}
+.hero-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-row .btn{flex:1 1 220px}
+@media(min-width:700px){.hero-row .btn{flex:0 0 auto}}
+
+/* faixa */
+.ticker{background:var(--gold);color:var(--ink);overflow:hidden;border-block:1px solid var(--gold-deep)}
+.ticker-track{display:flex;width:max-content;gap:0}
+@media (prefers-reduced-motion:no-preference){.ticker-track{animation:marquee 32s linear infinite}}
+.ticker span{font-family:var(--f-display);font-size:clamp(1.5rem,4vw,2.4rem);text-transform:uppercase;padding:16px 0;white-space:nowrap;display:flex;align-items:center}
+.ticker span::after{content:"★";font-size:.6em;margin:0 26px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* blocos */
+section{padding-top:var(--sec)}
+.strip{display:grid;grid-template-columns:1fr;gap:22px;border-top:1px solid var(--line);margin-top:56px;padding-top:26px}
+@media(min-width:760px){.strip{grid-template-columns:repeat(3,1fr)}}
+.strip h3{font-family:var(--f-mono);font-weight:400;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin:0 0 8px}
+.strip p{font-family:var(--f-mono);font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;margin:0;color:var(--soft)}
+.casa-text{font-size:clamp(2.1rem,6.4vw,5rem);line-height:1.2;margin-top:18px}
+.casa-text .w{color:var(--faint);transition:color .25s}
+.casa-text .w.on{color:var(--fg)}
+.casa-text .gold .w.on{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){.casa-text .w{color:inherit}}
+@media (prefers-reduced-motion:no-preference){.cut .ph img,.salao>img{clip-path:inset(100% 0 0 0);transition:clip-path 1.2s var(--ease),transform .9s var(--ease)}.cut.in .ph img,.salao.in>img{clip-path:inset(0 0 0 0)}}
+.chip-img{display:inline-block;width:1.9em;height:.82em;vertical-align:-.02em;border-radius:999px;overflow:hidden;margin:0 .12em;border:1px solid rgba(255,59,51,.5)}
+.chip-img img{width:100%;height:100%;object-fit:cover}
+
+/* cortes */
+.sec-head{display:grid;gap:22px;align-items:end}
+@media(min-width:900px){.sec-head{grid-template-columns:1.3fr 1fr}}
+.sec-head p{color:var(--soft);margin:0;max-width:430px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.filters button{min-height:42px;padding:0 16px;border:1px solid var(--line);font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);transition:all .2s}
+.filters button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.cuts{display:grid;grid-template-columns:1fr;gap:44px;margin-top:48px}
+@media(min-width:700px){.cuts{grid-template-columns:repeat(2,1fr);column-gap:48px}.cut:nth-child(even){margin-top:120px}}
+@media(min-width:1000px){.cuts{grid-template-columns:repeat(3,1fr)}.cut:nth-child(even){margin-top:0}.cut:nth-child(3n+2){margin-top:200px}.cut:nth-child(3n){margin-top:60px}}
+.cut[hidden]{display:none}
+.cut button.ph{display:block;width:100%;aspect-ratio:4/5;overflow:hidden;background:var(--lacquer);position:relative}
+.cut img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.cut button.ph:hover img{transform:scale(1.04)}
+.cut-meta{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin-top:14px;align-items:start}
+.cut-meta .n{font-family:var(--f-mono);font-size:.74rem;color:var(--gold);padding-top:6px}
+.cut-meta h3{font-family:var(--f-display);font-weight:400;font-size:1.7rem;line-height:1;text-transform:uppercase;margin:0;text-align:right}
+.cut-meta .tag{grid-column:2;justify-self:end;font-family:var(--f-mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:3px 8px}
+.cut-meta .desc{grid-column:1/-1;font-family:var(--f-mono);font-size:.76rem;color:var(--muted)}
+.ph-note{margin-top:34px;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;color:var(--faint)}
+
+/* salão */
+.salao{position:relative;min-height:88svh;display:flex;align-items:flex-end;padding:0;margin-top:var(--sec);overflow:hidden;isolation:isolate}
+.salao img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;z-index:-2;filter:saturate(.8) contrast(1.05)}
+.salao::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,9,9,.15),rgba(11,9,9,.25) 45%,rgba(11,9,9,.94))}
+.salao .led{top:24px}
+.salao .wrap{padding-bottom:56px}
+.salao p{color:var(--soft);max-width:460px;margin:18px 0 0}
+
 /* serviços */
-.serv{background:var(--ink);color:#fff}
-.serv .kick{color:#FF6B66}
-.serv .sub{color:#C9BFBC}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
-.card{background:#211B1B;border-radius:var(--r);padding:28px 26px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,background .25s}
-.card:hover{transform:translateY(-2px);background:#2A2222}
-.card h3{font-size:24px;font-weight:700;letter-spacing:-.01em}
-.card p{color:#C9BFBC;font-size:15.5px}
-.card .ic{width:44px;height:44px;border-radius:50%;background:var(--red);display:grid;place-items:center;margin-bottom:6px}
-.card .ic svg{width:22px;height:22px}
-/* vitrine */
-.vit{background:var(--sand)}
-.vit .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
-.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
-.item{background:#fff;border-radius:var(--r);padding:26px 18px 18px;text-decoration:none;display:flex;flex-direction:column;gap:16px;transition:transform .25s,box-shadow .25s}
-.item:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(40,10,10,.08)}
-.item .ph{aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
-.item img{width:100%;transition:transform .35s}
-.item:hover img{transform:scale(1.03)}
-.item b{font-weight:600;font-size:15px}
-.item span{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13.5px;color:var(--red-d);font-weight:600}
-/* presente */
-.gift{background:var(--red);color:#fff}
-.gift .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
-.gcard{aspect-ratio:1.6;border-radius:22px;background:#fff;color:var(--ink);padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 40px 60px rgba(80,0,0,.3);transform:rotate(-3deg);transition:transform .4s}
+.svc-list{margin-top:48px;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:40px 1fr;gap:6px 18px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+.svc .n{font-family:var(--f-mono);font-size:.74rem;color:var(--gold);padding-top:10px}
+.svc h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:clamp(3rem,12vw,7.4rem);line-height:.9;margin:0;transition:color .3s,transform .5s var(--ease)}
+.svc:hover h3{color:var(--gold);transform:translateX(8px)}
+.svc-side{grid-column:2;display:flex;gap:14px;align-items:flex-start;max-width:360px}
+.svc-side svg{width:30px;height:30px;flex:none;color:var(--gold);stroke:currentColor;fill:none;stroke-width:1.6}
+.svc-side p{margin:0;color:var(--soft);font-size:.95rem}
+.price{display:block;font-family:var(--f-mono);font-size:.9rem;letter-spacing:.08em;color:var(--fg);margin-top:8px}
+.price small{color:var(--muted);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;margin-right:6px}
+.svc-go{display:inline-block;margin-top:8px;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+@media(min-width:900px){.svc{grid-template-columns:90px 1fr 360px;align-items:center}.svc-side{grid-column:3}}
+
+/* produtos */
+.prods{display:grid;grid-template-columns:1fr;gap:14px;margin-top:48px}
+@media(min-width:640px){.prods{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.prods{grid-template-columns:repeat(4,1fr)}}
+.prod{border:1px solid var(--line);background:var(--lacquer);padding:22px;display:flex;flex-direction:column;min-height:240px}
+.prod .slot{flex:1;display:grid;place-items:center;border:1px dashed var(--line);margin-bottom:18px;min-height:120px;color:var(--faint);font-family:var(--f-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}
+.prod .cat{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.prod h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:1.6rem;line-height:1;margin:6px 0}
+.prod p{font-family:var(--f-mono);font-size:.74rem;color:var(--muted);margin:0}
+.prod-cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:24px}
+.prod-cta small{font-family:var(--f-mono);font-size:.72rem;color:var(--faint)}
+
+/* avaliações */
+.score{display:inline-flex;align-items:center;gap:16px;border:1px solid var(--line);background:var(--lacquer);padding:16px 20px;margin-top:22px}
+.score b{font-family:var(--f-display);font-weight:400;font-size:3.4rem;line-height:1}
+.score .st{color:var(--gold);letter-spacing:.12em}
+.score small{display:block;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.rev-grid{display:grid;gap:28px;margin-top:40px}
+@media(min-width:900px){.rev-grid{grid-template-columns:1fr 1.3fr;gap:64px}}
+.also{margin-top:26px;font-family:var(--f-mono);font-size:.78rem;letter-spacing:.04em;color:var(--muted);max-width:760px}
+.also b{color:var(--soft);font-weight:400}
+.also a{color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);padding:7px 10px;color:var(--soft)}
+.plano .gold{color:var(--gold)}
+.plano{margin-top:40px;border:1px solid var(--line);padding:26px 22px;display:grid;gap:14px}
+@media(min-width:760px){.plano{grid-template-columns:1.3fr 1fr;align-items:center;padding:34px}}
+.plano h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:clamp(1.9rem,5vw,2.8rem);line-height:.95;margin:0}
+.plano p{margin:0;color:var(--soft)}
+.plano .row{display:flex;flex-wrap:wrap;gap:10px}
+.logo-block{background:var(--gold);aspect-ratio:1;display:grid;place-items:center;padding:12%}
+.logo-block img{width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.quotes blockquote{margin:0;padding:28px 0;border-top:1px solid var(--line)}
+.quotes blockquote:last-child{border-bottom:1px solid var(--line)}
+.quotes p{font-size:clamp(1.4rem,3.4vw,2.1rem);line-height:1.25;margin:0;font-weight:500}
+.quotes cite{display:block;margin-top:14px;font-style:normal;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.rev-more{display:inline-block;margin-top:24px;font-family:var(--f-mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold-deep);padding-bottom:4px}
+
+/* agendamento estilo app */
+.book{display:grid;gap:40px;align-items:center}
+.book>*,.app-body>.col,.sec-head>*,.loc>*,.rev-grid>*{min-width:0}
+@media(min-width:1000px){.book{grid-template-columns:.8fr 1.6fr;gap:56px}}
+.book-copy p{color:var(--soft);margin:18px 0 0;max-width:420px}
+.book-copy .btn{margin-top:26px}
+.app{background:linear-gradient(180deg,#1b1515,#120e0e);border:1px solid var(--line);border-radius:18px;box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 1px rgba(255,59,51,.06) inset;overflow:hidden}
+.app-bar{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.app-bar .who{display:flex;align-items:center;gap:8px;font-family:var(--f-display);font-size:1rem;letter-spacing:.04em;text-transform:uppercase}
+.app-bar .who img{width:22px;height:22px;border-radius:50%;object-fit:cover}
+.app-bar .search{flex:1;display:none;align-items:center;gap:8px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.84rem;color:var(--muted)}
+.app-bar .search kbd{margin-left:auto;font-family:var(--f-mono);font-size:.66rem;background:rgba(255,255,255,.06);padding:2px 8px;border-radius:6px;color:var(--soft)}
+@media(min-width:640px){.app-bar .search{display:flex}}
+.app-body{display:grid;grid-template-columns:1fr}
+@media(min-width:900px){.app-body{grid-template-columns:170px 1fr 1fr}}
+.col{padding:16px;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.col{border-bottom:0;border-right:1px solid var(--line)}.col:last-child{border-right:0}}
+.col-h{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 10px;display:flex;justify-content:space-between;gap:8px}
+.col-h b{color:var(--gold);font-weight:400}
+.days{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+@media(min-width:900px){.days{flex-direction:column;overflow:visible}}
+.day{flex:none;display:flex;justify-content:space-between;gap:14px;min-height:44px;align-items:center;padding:0 12px;border:1px solid transparent;border-radius:10px;font-size:.88rem;color:var(--soft)}
+.day small{font-family:var(--f-mono);font-size:.68rem;color:var(--faint)}
+.day[aria-pressed="true"]{background:rgba(255,59,51,.12);border-color:rgba(255,59,51,.5);color:var(--gold-pale)}
+.day[aria-pressed="true"] small{color:var(--gold)}
+.day:disabled{opacity:.4;cursor:not-allowed}
+.svcs{display:grid;gap:4px}
+.opt{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;min-height:56px;padding:8px 10px;border-radius:10px;text-align:left;transition:background .2s}
+.opt:hover{background:rgba(255,255,255,.03)}
+.opt svg{width:18px;height:18px;stroke:var(--muted);fill:none;stroke-width:1.6}
+.opt b{display:block;font-weight:600;font-size:.92rem}
+.opt span{display:block;font-size:.76rem;color:var(--muted)}
+.opt .box{width:22px;height:22px;border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;transition:all .2s}
+.opt[aria-pressed="true"]{background:rgba(255,59,51,.08)}
+.opt[aria-pressed="true"] .box{background:var(--gold);border-color:var(--gold)}
+.opt[aria-pressed="true"] .box::after{content:"";width:10px;height:6px;border:2px solid var(--ink);border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px}
+.time{min-height:42px;border:1px solid var(--line);border-radius:9px;font-family:var(--f-mono);font-size:.8rem;background:rgba(255,255,255,.02)}
+.time[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.time:disabled{opacity:.3;cursor:not-allowed}
+.divider{height:1px;background:var(--line);margin:16px 0}
+.msg-h{font-size:1.15rem;font-weight:600;margin:0 0 12px}
+.bubble{background:rgba(255,59,51,.1);border:1px solid rgba(255,59,51,.35);border-radius:12px;padding:12px 14px;font-size:.9rem;line-height:1.5;white-space:pre-line;min-height:96px;color:var(--fg)}
+.bubble::after{content:"";display:inline-block;width:2px;height:1em;background:var(--gold);vertical-align:-.15em;margin-left:2px}
+@media (prefers-reduced-motion:no-preference){.bubble::after{animation:blink 1s steps(1) infinite}}
+@keyframes blink{50%{opacity:0}}
+.field{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:0 12px;margin-top:10px;min-height:48px}
+.field svg{width:16px;height:16px;stroke:var(--muted);fill:none;stroke-width:1.6;flex:none}
+.field input{flex:1;background:none;border:0;color:var(--fg);font:inherit;font-size:16px;min-height:46px}
+.field input:focus{outline:none}
+.field:focus-within{border-color:var(--gold)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin-top:14px;font-size:.84rem}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;color:var(--soft)}
+.send{width:100%;margin-top:14px}
+.send[aria-disabled="true"]{background:var(--gold-deep);color:rgba(11,9,9,.85)}
+.hint{display:block;text-align:center;font-size:.76rem;color:var(--muted);margin-top:8px;min-height:1.2em}
+.app.shake .hint{color:var(--gold-pale)}
+@media (prefers-reduced-motion:no-preference){.app.shake .send{animation:shake .4s}}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.how{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
+.how li{position:relative;padding-left:22px;font-size:.84rem}
+.how li::before{content:"";position:absolute;left:0;top:5px;width:10px;height:10px;border-radius:50%;border:1px solid var(--faint)}
+.how li.on::before{background:var(--gold);border-color:var(--gold)}
+.how b{display:block;font-weight:600}
+.how span{color:var(--muted);font-size:.78rem}
+.how em{font-style:normal;font-family:var(--f-mono);font-size:.62rem;background:var(--gold);color:var(--ink);padding:1px 6px;border-radius:4px;margin-left:6px}
+
+/* local */
+.loc{display:grid;gap:28px;margin-top:40px}
+@media(min-width:900px){.loc{grid-template-columns:1fr 1fr;gap:56px;align-items:start}}
+.map{aspect-ratio:4/3;border:1px solid var(--line);background:var(--lacquer);overflow:hidden}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.85) invert(.9) contrast(.9)}
+.loc p{color:var(--soft);margin:0}
+.loc .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.contacts h3{font-family:var(--f-mono);font-weight:400;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin:0 0 4px}
+.contacts a,.contacts span{font-family:var(--f-mono);font-size:.84rem}
+
+/* fim */
+.final{margin-top:var(--sec);border-top:1px solid var(--line);padding:var(--sec) 0 0}
+.final .display{font-size:clamp(2.8rem,9vw,6.6rem)}
+.final .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+footer{padding:56px 0 120px;margin-top:var(--sec);border-top:1px solid var(--line);text-align:center}
+footer small{display:block;font-family:var(--f-mono);font-size:.7rem;color:var(--faint);max-width:520px;margin:0 auto;line-height:1.6}
+.to-top{display:inline-block;margin-top:18px;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* flutuante */
+.wa-float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:60;width:60px;height:60px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .35s var(--ease),opacity .35s}
+.wa-float svg{width:28px;height:28px}
+.wa-float.hide{transform:scale(.6);opacity:0;pointer-events:none}
+
+/* revelar */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* lightbox */
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,900px);max-height:90vh}
+dialog.lb::backdrop{background:rgba(11,9,9,.92)}
+dialog.lb img{max-height:84vh;width:auto;margin:0 auto}
+dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;background:rgba(11,9,9,.7);font-size:1.1rem}
+
+/* avaliações rolando */
+.rmarq{margin-top:44px;display:grid;gap:14px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.rrow{overflow:hidden}
+.rtrack{display:flex;gap:14px;width:max-content}
+@media (prefers-reduced-motion:no-preference){.rtrack{animation:marquee 46s linear infinite}.rrow--rev .rtrack{animation-direction:reverse;animation-duration:52s}.rmarq:hover .rtrack,.rmarq:focus-within .rtrack{animation-play-state:paused}}
+@media (prefers-reduced-motion:reduce){.rrow{overflow-x:auto}}
+.rcard{margin:0;flex:none;width:min(82vw,340px);background:var(--lacquer);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:14px}
+.rtop{display:flex;align-items:center;gap:12px}
+.rtop .av{width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-family:var(--f-display);font-size:1.2rem;flex:none}
+.rtop b{display:block;font-size:.92rem;font-weight:600}
+.rtop small{display:block;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.08em;color:var(--muted)}
+.rst{margin-left:auto;color:var(--gold);font-size:.8rem;letter-spacing:.08em}
+.rcard blockquote{margin:0;font-size:1.02rem;line-height:1.45;color:var(--fg)}
+
+/* ---- Ótica Ohana (modelo 1 adaptado) ---- */
+:root{--brand:#E8211F;--brand-d:#B5141A;--paper:#f3eeea}
+.btn--gold{background:var(--brand);color:#fff}.btn--gold:hover{background:var(--brand-d);color:#fff}
+.btn--ghost:hover{border-color:var(--gold);color:var(--gold)}
+.ticker{background:var(--brand);color:#fff;border-color:var(--brand-d)}
+.filters button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.cut-meta .tag{background:var(--brand);color:#fff}
+.opt[aria-pressed="true"] .box{background:var(--brand);border-color:var(--brand)}
+.opt[aria-pressed="true"] .box::after{border-color:#fff}
+.time[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.send[aria-disabled="true"]{background:#5a1616;color:rgba(255,255,255,.8)}
+.how em{background:var(--brand);color:#fff}
+.wa-float{background:var(--brand);color:#fff}
+.rtop .av{background:var(--brand);color:#fff}
+.lgc{background:var(--brand)}
+.intro .lgc{border-radius:50%}
+/* hero com a "lente" vermelha da logo e o óculos atravessando */
+.hero{justify-content:flex-end}
+.hero-lens{position:absolute;z-index:-2;top:clamp(90px,14vh,150px);right:max(-18vw,-160px);width:min(96vw,720px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#ff4a3f,var(--brand) 45%,#9e1013 100%);box-shadow:0 0 0 1px rgba(255,255,255,.06) inset,0 60px 160px rgba(232,33,31,.35)}
+.hero-glass{position:absolute;z-index:-1;top:calc(clamp(90px,14vh,150px) + min(96vw,720px)*.34);right:max(-4vw,-40px);width:min(112vw,900px);max-width:none;
+  height:auto;filter:drop-shadow(0 34px 30px rgba(0,0,0,.55));transform-origin:60% 50%}
+@media (prefers-reduced-motion:no-preference){.hero-lens{opacity:0;transform:scale(.7)}.ready .hero-lens{animation:lens 1.3s var(--ease) both}
+  .hero-glass{opacity:0}.ready .hero-glass{animation:glass 1.4s .25s var(--ease) both}}
+@keyframes lens{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@keyframes glass{from{opacity:0;transform:translateX(18%) rotate(-8deg)}to{opacity:1;transform:none}}
+.hero::after{background:linear-gradient(180deg,rgba(11,9,9,.35),rgba(11,9,9,0) 35%,rgba(11,9,9,.55) 62%,rgba(11,9,9,.96))}
+.hero-name{font-size:clamp(6rem,36vw,22rem)}
+@media(min-width:900px){.hero-lens{right:6vw;top:50%;transform:translateY(-55%)}.ready .hero-lens{animation:lensD 1.3s var(--ease) both}
+  .hero-glass{right:2vw;top:50%;width:min(62vw,900px);margin-top:-8vw}}
+@keyframes lensD{from{opacity:0;transform:translateY(-55%) scale(.7)}to{opacity:1;transform:translateY(-55%)}}
+@media (prefers-reduced-motion:reduce){@media(min-width:900px){.hero-lens{transform:translateY(-55%)}}}
+/* vitrine: óculos em balcão claro */
+.cut button.ph{aspect-ratio:5/4;background:radial-gradient(120% 90% at 50% 20%,#fff,var(--paper) 60%,#e2d9d4);display:grid;place-items:center;padding:12%}
+.cut img{height:auto;object-fit:contain;filter:drop-shadow(0 18px 14px rgba(40,10,10,.22))}
+.cut button.ph:hover img{transform:scale(1.06) rotate(-2deg)}
+@media (prefers-reduced-motion:no-preference){.cut .ph img{clip-path:none;opacity:0;transform:translateY(16px)}.cut.in .ph img{opacity:1;transform:none;transition:opacity .9s var(--ease),transform .9s var(--ease)}}
+.cut-meta h3{font-size:1.45rem}
+@media(max-width:699px){.cuts{grid-template-columns:1fr 1fr;gap:26px 12px;margin-top:34px}.cut button.ph{padding:10%}
+  .cut-meta{grid-template-columns:1fr;gap:4px;margin-top:10px}.cut-meta .n{padding-top:0}.cut-meta h3{font-size:1.15rem;text-align:left}
+  .cut-meta .tag,.cut-meta .desc{display:none}.cut-ask{justify-self:start;font-size:.64rem;min-height:40px}}
+.cut-ask{grid-column:1/-1;justify-self:end;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);min-height:44px;display:inline-flex;align-items:center}
+dialog.lb{background:var(--paper);border-radius:14px}
+dialog.lb img{padding:6vw 4vw;max-height:70vh}
+dialog.lb button{color:#fff}
+/* bloco 30 minutos */
+.trinta{position:relative;margin-top:var(--sec);background:var(--brand);color:#fff;overflow:hidden;isolation:isolate;padding:clamp(80px,12vw,150px) 0}
+.trinta .big30{font-family:var(--f-display);font-size:clamp(11rem,58vw,34rem);line-height:.78;margin:.16em 0 0;letter-spacing:-.02em;color:#fff}
+.trinta .big30 small{display:block;font-size:.2em;line-height:1;letter-spacing:.02em;margin-top:.25em}
+.trinta img{height:auto;position:absolute;z-index:-1;right:-14%;top:8%;width:min(120vw,1000px);max-width:none;opacity:.95;filter:drop-shadow(0 30px 30px rgba(60,0,0,.45))}
+.trinta p{max-width:440px;margin:22px 0 0;font-size:1.05rem}
+.trinta .label{color:rgba(255,255,255,.8)}.trinta .label .dot{background:#fff}
+.trinta .btn{margin-top:26px;background:#fff;color:var(--ink)}.trinta .btn:hover{background:var(--ink);color:#fff}
+@media(max-width:899px){.trinta{padding-top:24px}.trinta img{position:relative;right:auto;top:auto;width:118%;margin:0 -9% 8px}}
+@media(min-width:900px){.trinta img{right:-4%;top:50%;width:min(62vw,900px);transform:translateY(-50%)}}
+/* vale-presente */
+.gcard{aspect-ratio:1.6;border-radius:18px;background:#fff;color:var(--ink);padding:clamp(18px,3vw,30px);display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 40px 80px rgba(0,0,0,.45);transform:rotate(-3deg);transition:transform .4s var(--ease);max-width:420px}
 .gcard:hover{transform:rotate(0)}
-.gcard .h{display:flex;align-items:center;gap:12px;font:800 18px Archivo,sans-serif}
-.gcard .h img{width:42px;height:42px;border-radius:50%}
-.gcard .v{font:800 clamp(40px,5vw,64px)/1 Archivo,sans-serif;color:var(--red)}
-.gcard small{color:var(--mut)}
-.gift p{font-size:18px;opacity:.95;max-width:40ch;margin:18px 0 28px}
-/* footer */
-footer{background:var(--ink);color:#D9D0CD;padding:56px 0 110px}
-footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:32px}
-footer b{color:#fff;font-family:Archivo,sans-serif;font-size:18px}
-footer p,footer a{font-size:14.5px;line-height:1.7}
-footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
-.credit{grid-column:1/-1;display:flex;justify-content:center;margin-top:20px}
-.credit a{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border:1px solid #3A3131;border-radius:999px;font-size:13px;color:#BFB4B1}
-.credit a:hover{border-color:#fff;color:#fff;text-decoration:none}
-.bar{display:none}
-@media (max-width:900px){
-  .nav ul{display:none}
-  .hero{padding:96px 0 104px;align-items:flex-start}
-  .hero .wrap,.visit .wrap,.gift .wrap{grid-template-columns:minmax(0,1fr)}
-  .shot{order:-1;margin-top:12px}
-  .shot img{width:112%;margin-left:-6%}
-  .grid{grid-template-columns:minmax(0,1fr)}
-  .shelf{grid-template-columns:repeat(2,minmax(0,1fr))}
-  footer .wrap{grid-template-columns:minmax(0,1fr)}
-  .bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px max(12px,env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,246,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid #E4DCD7}
-  .bar .btn{width:100%;padding:0 12px}
-}
-@media (max-width:600px){
-  .cta .btn{width:100%}
-  .hero h1{font-size:clamp(36px,10.5vw,48px)}
-  .item{padding:18px 12px 14px}
-  .item span svg{display:none}
-  .item b{font-size:14px}
-  section.s{min-height:auto}
-}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.gcard .h{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em}
+.gcard .h img{width:38px;height:38px;border-radius:50%}
+.gcard .v{font-family:var(--f-display);font-size:clamp(2.6rem,7vw,3.8rem);line-height:1;color:var(--brand)}
+.gcard small{font-family:var(--f-mono);font-size:.7rem;color:#6b605d}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Optician",
+ "@id": "https://sitesprevias.github.io/otica-ohana-v2/#negocio",
+ "name": "Óticas Ohana",
+ "url": "https://sitesprevias.github.io/otica-ohana-v2/",
+ "telephone": "+5561996076062",
+ "image": ["https://sitesprevias.github.io/otica-ohana-v2/img/logo.jpg"],
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Avenida Recanto, Quadra 203, Lote 11, Loja 01",
+  "addressLocality": "Recanto das Emas",
+  "addressRegion": "DF",
+  "postalCode": "72610-321",
+  "addressCountry": "BR"
+ },
+ "openingHoursSpecification": [
+  {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00"}
+ ],
+ "areaServed": ["Recanto das Emas", "Riacho Fundo II", "Samambaia", "Brasília"],
+ "sameAs": ["https://www.instagram.com/otica.ohana.recanto_das_emas/"]
+}
+</script>
 </head>
 <body>
-<a class="skip" href="#visita">Pular para o endereço</a>
-<header class="nav">
+<div class="grain" aria-hidden="true"></div>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-box"><svg viewBox="0 0 150 150"><circle cx="75" cy="75" r="70"/><circle cx="75" cy="75" r="64"/></svg><span class="lgc"><img src="img/logo.jpg" alt=""></span></div></div>
+
+<header class="nav" id="nav">
   <div class="wrap">
-    <a class="mark" href="#topo"><img src="img/logo.jpg" alt="Logo Óticas Ohana" width="48" height="48"><span><b>Óticas Ohana</b><small>Recanto das Emas · DF</small></span></a>
-    <nav aria-label="Seções"><ul><li><a href="#visita">Onde fica</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#vitrine">Vitrine</a></li><li><a href="#presente">Vale-presente</a></li></ul></nav>
+    <a href="#topo" class="brand" aria-label="Óticas Ohana, início">
+      <span class="lgc"><img src="img/logo.jpg" alt=""></span>
+      <span><b>Óticas Ohana</b><small>Recanto das Emas</small></span>
+    </a>
+    <span class="nav-status"><i></i><span id="clock">Recanto das Emas</span></span>
+    <nav class="nav-links" aria-label="Seções"><a href="#vitrine">Vitrine</a><a href="#servicos">Serviços</a><a href="#presente">Vale-presente</a><a href="#local">Local</a></nav>
+    <a href="#agendar" class="btn btn--gold">Reservar</a>
   </div>
 </header>
-<main>
-<section class="hero" id="topo" data-enter>
+
+<main id="topo">
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-lens" aria-hidden="true"></div>
+  <img class="hero-glass" src="img/o3.webp" alt="" width="1400" height="580" fetchpriority="high" data-float>
+  <canvas id="aurora" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div class="copy">
-      <div class="fact"><b>30 min</b> para seus óculos ficarem prontos</div>
-      <h1>Ótica no Recanto das Emas, de grau e de sol</h1>
-      <p class="lead">Traga sua receita, escolha a armação e saia com os óculos no mesmo dia. Mais de 10 mil óculos vendidos aqui na Avenida Recanto.</p>
-      <div class="cta">
-        <a class="btn btn-w js-wa" data-msg="Olá! Vi o site da Óticas Ohana e quero fazer meus óculos." href="https://wa.me/556196587904"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/><path fill="#fff" d="M17.3 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-3.8-3.3c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4Z"/></svg>Fazer meus óculos</a>
-        <a class="btn btn-o" href="#vitrine">Ver a vitrine</a>
+    <div class="hero-kicker"><span class="stars" aria-hidden="true">●</span><hr aria-hidden="true">Ótica no Recanto das Emas · DF</div>
+    <h1 id="h1"><span class="sr">Óticas Ohana, ótica no Recanto das Emas, DF. </span><span class="hero-name" aria-hidden="true"><span>O</span><span>H</span><span>A</span><span>N</span><span>A</span></span>
+      <span class="display hero-sub" style="display:block">Óculos de grau<br>prontos em <em>30 minutos.</em></span></h1>
+    <div class="hero-row">
+      <a href="#" class="btn btn--gold" data-wa="Olá, Óticas Ohana! Vim pelo site e quero fazer meus óculos."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.1-1.6A11.8 11.8 0 0 0 24 12.2c0-3.2-1.2-6.2-3.5-8.6Zm-8.4 18.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.6-.3Z"/></svg>Chamar no WhatsApp</a>
+      <a href="#vitrine" class="btn btn--ghost">Ver a vitrine</a>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track">
+  <span>Óculos de grau</span><span>Óculos de sol</span><span>Lentes de contato</span><span>Pronto em 30 min</span><span>Marcas exclusivas</span><span>Recanto das Emas</span>
+  <span>Óculos de grau</span><span>Óculos de sol</span><span>Lentes de contato</span><span>Pronto em 30 min</span><span>Marcas exclusivas</span><span>Recanto das Emas</span>
+</div></div>
+
+<section id="casa">
+  <div class="wrap">
+    <p class="label rv"><span class="dot"></span>A ótica</p>
+    <p class="display casa-text" id="casaText">Na Avenida Recanto, Quadra 203, a Ohana <span class="chip-img"><img src="img/logo.jpg" alt=""></span> transforma a sua receita em óculos no mesmo dia. Grau, sol e lentes de contato, com armação escolhida pro seu rosto. <span class="gold">Mais de 10 mil óculos vendidos aqui no Recanto.</span></p>
+    <div class="strip rv">
+      <div><h3>Endereço</h3><p>Av. Recanto, Qd 203, Lt 11<br>Loja 01 · Recanto das Emas</p></div>
+      <div><h3>Horário</h3><p>Seg a sex · 9h às 18h<br>Sáb e dom fechado</p></div>
+      <div><h3>Instagram</h3><p>3,7 mil seguidores<br><a href="https://www.instagram.com/otica.ohana.recanto_das_emas/" target="_blank" rel="noopener" style="color:var(--gold)">Ver o perfil ↗</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="vitrine">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label rv">Vitrine</p><h2 class="display h-sec rv">Escolha o modelo.<br><span class="gold">A gente faz o resto.</span></h2></div>
+      <div class="rv"><p>Viu um formato que combina com você? Toque em “Tem na loja?” e pergunte direto no WhatsApp da Ohana.</p>
+        <div class="filters" id="filters" role="group" aria-label="Filtrar modelos">
+          <button type="button" aria-pressed="true" data-f="todos">Todos</button><button type="button" aria-pressed="false" data-f="redondo">Redondos</button><button type="button" aria-pressed="false" data-f="metal">Metal</button><button type="button" aria-pressed="false" data-f="estilo">Com estilo</button>
+        </div></div>
+    </div>
+    <div class="cuts" id="cuts"></div>
+    <p class="ph-note">Fotos ilustrativas. Na versão final entram as armações e os óculos que vocês têm na loja.</p>
+  </div>
+</section>
+
+<section class="trinta" aria-labelledby="h-30">
+  <img src="img/o13.webp" alt="" loading="lazy" data-par>
+  <div class="wrap">
+    <p class="label rv"><span class="dot"></span>A assinatura</p>
+    <h2 class="big30 rv" id="h-30">30<small>minutos</small></h2>
+    <p class="rv">Receita na mão, óculos no rosto. Para muitas receitas, os óculos ficam prontos enquanto você espera na loja. Pergunte se a sua entra.</p>
+    <a href="#" class="btn rv" data-wa="Olá, Óticas Ohana! Minha receita fica pronta em 30 minutos? Posso mandar a foto dela?">Mandar minha receita ↗</a>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label rv">Serviços</p><h2 class="display h-sec rv">Da receita<br>ao óculos pronto.</h2></div>
+      <p class="rv">Atendimento de bairro, com marcas exclusivas e lentes pra cada rotina. Toque num serviço para reservar seu atendimento.</p>
+    </div>
+    <div class="svc-list" id="svcList"></div>
+  </div>
+</section>
+
+<section id="presente">
+  <div class="wrap">
+    <div class="plano rv">
+      <div><p class="label">Vale-presente</p><h3>Dê óculos novos<br><span class="gold">de presente.</span></h3>
+        <p style="margin-top:14px">Personalizado com o nome de quem vai ganhar, a partir de R$ 150 e em até 3x. Quem recebe escolhe a armação ou o óculos de sol na loja.</p>
+        <div class="row" style="margin-top:18px"><a class="btn btn--gold" href="#" data-wa="Olá, Óticas Ohana! Quero um vale-presente.">Pedir um vale-presente</a></div></div>
+      <div class="gcard" aria-hidden="true">
+        <div class="h"><img src="img/logo.jpg" alt="">Vale-presente</div>
+        <div><div class="v">R$ 150</div><small>Para: Maria · Óticas Ohana, Recanto das Emas</small></div>
       </div>
     </div>
-    <div class="shot"><img src="img/o3.webp" alt="Óculos de sol redondo preto com lente fumê" width="1400" height="580" fetchpriority="high"></div>
   </div>
 </section>
 
-<section class="s visit" id="visita">
-  <div class="wrap">
-    <div>
-      <p class="kick">Onde fica</p>
-      <h2 class="big">Qd 203<span>Avenida Recanto, Recanto das Emas</span></h2>
+<section id="agendar">
+  <div class="wrap book">
+    <div class="book-copy">
+      <p class="label rv">Atendimento</p>
+      <h2 class="display h-sec rv" style="font-size:clamp(3rem,9vw,5.6rem)">Reservar é<br>uma mensagem.</h2>
+      <p class="rv">Escolha o dia, o que você precisa e o horário no painel e toque em Reservar: a conversa abre no WhatsApp da Ohana com o pedido já escrito. Se tiver receita, mande a foto junto.</p>
+      <a class="btn btn--ghost rv" href="#" data-wa="Olá, Óticas Ohana! Vim pelo site e tenho uma dúvida.">Só quero tirar uma dúvida ↗</a>
     </div>
-    <div>
-      <dl class="info">
-        <div><dt>Endereço</dt><dd>Av. Recanto, Quadra 203, Lote 11, Loja 01</dd></div>
-        <div><dt>Horário</dt><dd>Segunda a sexta, 9h às 18h</dd></div>
-        <div><dt>WhatsApp</dt><dd>(61) 9658-7904</dd></div>
-        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/otica.ohana.recanto_das_emas/" target="_blank" rel="noopener">@otica.ohana.recanto_das_emas</a></dd></div>
-      </dl>
-      <div class="cta">
-        <a class="btn btn-r" href="https://www.google.com/maps/search/?api=1&query=%C3%93tica+Ohana+Recanto+das+Emas" target="_blank" rel="noopener">Ver no mapa</a>
-        <a class="btn btn-k js-wa" data-msg="Olá! Queria confirmar o horário de hoje da Óticas Ohana." href="https://wa.me/556196587904">Perguntar no WhatsApp</a>
+    <div class="app rv" id="app">
+      <div class="app-bar">
+        <span class="who"><img src="img/logo.jpg" alt="">Óticas Ohana</span>
+        <span class="search" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Reservar atendimento<kbd>Recanto das Emas</kbd></span>
+      </div>
+      <div class="app-body">
+        <div class="col"><p class="col-h">1 · Dia</p><div class="days" id="days" role="group" aria-label="Dia"></div></div>
+        <div class="col">
+          <p class="col-h">2 · Preciso de <span>marque 1 ou mais</span></p>
+          <div class="svcs" id="opts" role="group" aria-label="O que você precisa"></div>
+          <div class="divider"></div>
+          <p class="col-h">3 · Horário <b id="dayLbl"></b></p>
+          <div class="times" id="times" role="group" aria-label="Horário"></div>
+        </div>
+        <div class="col">
+          <p class="msg-h">Nova mensagem</p>
+          <div class="bubble" id="bubble" aria-live="polite"></div>
+          <label class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span class="sr">Seu nome</span><input id="nome" type="text" placeholder="Seu nome (opcional)" autocomplete="given-name"></label>
+          <dl class="kv"><dt>WhatsApp</dt><dd>(61) 9658-7904</dd><dt>Endereço</dt><dd>Av. Recanto, Qd 203, Lt 11, Loja 01</dd></dl>
+          <a href="#" class="btn btn--gold send" id="send" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.1-1.6A11.8 11.8 0 0 0 24 12.2c0-3.2-1.2-6.2-3.5-8.6Zm-8.4 18.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6Z"/></svg>Reservar atendimento</a>
+          <span class="hint" id="hint" aria-live="polite"></span>
+          <div class="divider"></div>
+          <p class="col-h">Como funciona</p>
+          <ol class="how"><li class="on"><b>Você envia o pedido <em>agora</em></b><span>Dia, horário e o que precisa já vão escritos.</span></li><li><b>A Ohana confirma</b><span>Responde confirmando o horário. Se quiser, mande a foto da receita.</span></li><li><b>Você sai de óculos</b><span>Av. Recanto, Qd 203, Recanto das Emas.</span></li></ol>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="s serv" id="servicos">
+<section id="local">
   <div class="wrap">
-    <p class="kick">Serviços</p>
-    <h2>Da receita ao óculos pronto, na mesma visita</h2>
-    <p class="sub">Atendimento de bairro, com marcas exclusivas e lentes para cada rotina.</p>
-    <div class="grid">
-      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="6.5" cy="14" r="3.5"/><circle cx="17.5" cy="14" r="3.5"/><path d="M10 14h4M3 14l1.5-6M21 14l-1.5-6"/></svg></div><h3>Óculos de grau</h3><p>Traga a receita do oftalmologista. A gente ajuda a escolher armação e lente para o seu rosto e o seu dia.</p></article>
-      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></div><h3>Pronto em 30 minutos</h3><p>Para muitas receitas, os óculos ficam prontos enquanto você espera. Pergunte se a sua entra.</p></article>
-      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/></svg></div><h3>Lentes de contato</h3><p>Lentes de contato com orientação de uso e reposição sem precisar ir longe de casa.</p></article>
-      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 10h16l-1.5 7a3 3 0 0 1-3 2.4h-7a3 3 0 0 1-3-2.4Z"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h3>Óculos de sol</h3><p>Modelos redondos, aviador, gatinho e esportivos, com proteção para o sol forte do DF.</p></article>
-      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.8Z"/></svg></div><h3>Marcas exclusivas</h3><p>Armações que você não encontra em qualquer ótica, escolhidas para quem gosta de personalidade.</p></article>
-      <article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>Formas de pagamento</h3><p>Pergunte pelo WhatsApp as condições de parcelamento antes de vir.</p></article>
+    <p class="label rv">Local</p>
+    <h2 class="display h-sec rv">Quadra 203,<br>Recanto das Emas.</h2>
+    <div class="loc">
+      <div class="map rv"><iframe title="Mapa da Óticas Ohana" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%C3%93ticas%20Ohana%2C%20Avenida%20Recanto%20Quadra%20203%2C%20Recanto%20das%20Emas%2C%20DF&amp;z=17&amp;output=embed"></iframe></div>
+      <div class="rv">
+        <p>Avenida Recanto, Quadra 203, Lote 11, Loja 01, Recanto das Emas, Brasília-DF, CEP 72610-321. Segunda a sexta, das 9h às 18h.</p>
+        <div class="row"><a class="btn btn--gold" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%93ticas+Ohana+Recanto+das+Emas" target="_blank" rel="noopener">Como chegar ↗</a><a class="btn btn--ghost" href="#" data-wa="Olá, Óticas Ohana! Pode me mandar a localização?">WhatsApp</a></div>
+        <div class="contacts"><div><h3>WhatsApp</h3><a href="#" data-wa="Olá, Óticas Ohana! Vim pelo site.">(61) 9658-7904</a></div><div><h3>Telefone</h3><a href="tel:+5561996076062">(61) 99607-6062</a></div><div><h3>Instagram</h3><a href="https://www.instagram.com/otica.ohana.recanto_das_emas/" target="_blank" rel="noopener">@otica.ohana</a></div></div>
+        <div class="chips" aria-label="Serviços"><span>Óculos de grau</span><span>Óculos de sol</span><span>Lentes de contato</span><span>Pronto em 30 min</span><span>Marcas exclusivas</span><span>Vale-presente</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="s vit" id="vitrine">
+<section class="final">
   <div class="wrap">
-    <div class="top">
-      <div><p class="kick">Vitrine</p><h2>Escolha o modelo e pergunte se tem</h2></div>
-      <a class="btn btn-k js-wa" data-msg="Olá! Queria ver os modelos de óculos de sol que vocês têm na loja." href="https://wa.me/556196587904">Ver mais modelos</a>
-    </div>
-    <div class="shelf" id="shelf"></div>
-  </div>
-</section>
-
-<section class="s gift" id="presente">
-  <div class="wrap">
-    <div>
-      <h2>Vale-presente Ohana, a partir de R$ 150</h2>
-      <p>Personalizado com o nome de quem vai ganhar, em até 3x. Quem recebe escolhe a armação ou o óculos de sol na loja.</p>
-      <a class="btn btn-w js-wa" data-msg="Olá! Quero um vale-presente da Óticas Ohana." href="https://wa.me/556196587904">Pedir um vale-presente</a>
-    </div>
-    <div class="gcard" aria-hidden="true">
-      <div class="h"><img src="img/logo.jpg" alt="" width="42" height="42">Vale-presente</div>
-      <div><div class="v">R$ 150</div><small>Para: Maria · Óticas Ohana, Recanto das Emas</small></div>
-    </div>
+    <h2 class="display rv">Seus próximos óculos<br><span class="gold">começam numa mensagem.</span></h2>
+    <div class="row rv"><a href="#agendar" class="btn btn--gold">Reservar atendimento</a><a href="#" class="btn btn--ghost" data-wa="Olá, Óticas Ohana! Vim pelo site e quero fazer meus óculos.">Chamar no WhatsApp</a></div>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div><b>Óticas Ohana</b><p>Ótica no Recanto das Emas, Brasília/DF. Óculos de grau e de sol, lentes de contato e óculos prontos em 30 minutos.</p></div>
-    <div><p>Av. Recanto, Qd 203, Lt 11, Loja 01<br>Recanto das Emas · DF<br>Seg a sex, 9h às 18h</p></div>
-    <div><p><a class="js-wa" data-msg="Olá! Vi o site da Óticas Ohana." href="https://wa.me/556196587904">WhatsApp (61) 9658-7904</a><br><a href="https://www.instagram.com/otica.ohana.recanto_das_emas/" target="_blank" rel="noopener">Instagram</a></p></div>
-    <div class="credit"><a href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor!%20Vi%20o%20site%20da%20%C3%93ticas%20Ohana%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener">Criado por Victor · quero um site assim</a></div>
+    <small>Prévia de demonstração feita com dados públicos. Fotos de óculos ilustrativas. Ainda não é o site oficial da Óticas Ohana.</small>
+    <a href="#topo" class="to-top">↑ Voltar ao topo</a>
   </div>
+<div style="text-align:center;padding:18px 16px 26px"><a href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor%21%20Vi%20o%20site%20da%20%C3%93ticas%20Ohana%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border:1px solid currentColor;border-radius:999px;font-size:13px;opacity:.75;color:inherit;text-decoration:none">Criado por Victor · quero um site assim</a></div>
 </footer>
 
-<div class="bar">
-  <a class="btn btn-r js-wa" data-msg="Olá! Vi o site da Óticas Ohana e quero fazer meus óculos." href="https://wa.me/556196587904">WhatsApp</a>
-  <a class="btn btn-k" href="https://www.google.com/maps/search/?api=1&query=%C3%93tica+Ohana+Recanto+das+Emas" target="_blank" rel="noopener">Como chegar</a>
-</div>
+<a class="wa-float" id="waFloat" href="#" data-wa="Olá, Óticas Ohana! Vim pelo site e quero fazer meus óculos." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.1-1.6A11.8 11.8 0 0 0 24 12.2c0-3.2-1.2-6.2-3.5-8.6Zm-8.4 18.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.6-.3Z"/></svg></a>
+
+<dialog class="lb" id="lb" aria-label="Modelo ampliado"><img alt=""><button type="button" aria-label="Fechar">✕</button></dialog>
 
 <script>
-{
-  const WA = 'https://wa.me/556196587904?text=';
-  const items = [
-    ['o1', 'Redondo havana escuro', 640, 258], ['o20', 'Aviador prata fumê', 640, 235], ['o44', 'Gatinho preto', 640, 262], ['o7', 'Redondo champanhe degradê', 640, 270],
-    ['o26', 'Octogonal prata degradê', 640, 225], ['o47', 'Borboleta vinho', 640, 278], ['o30', 'Redondo dourado lente verde', 640, 230], ['o65', 'Máscara gelo espelhada', 640, 281]
-  ];
-  const esc = s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  document.getElementById('shelf').innerHTML = items.map(([f, n, w, h]) =>
-    `<a class="item" target="_blank" rel="noopener" href="${WA + encodeURIComponent('Olá! Vi no site o modelo "' + n + '". Vocês têm parecido na loja?')}"><div class="ph"><img src="img/${f}.webp" alt="Óculos de sol ${esc(n.toLowerCase())}" width="${w}" height="${h}" loading="lazy"></div><b>${esc(n)}</b><span>Perguntar no WhatsApp <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 7h8M8 4l3 3-3 3" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span></a>`).join('');
-  document.querySelectorAll('.js-wa').forEach(a => { a.href = WA + encodeURIComponent(a.dataset.msg); a.target = '_blank'; a.rel = 'noopener'; });
+const WA = "556196587904";
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const waURL = t => "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc = s => s.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+$$("[data-wa]").forEach(a => { a.href = waURL(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; });
+
+// abertura: anel vermelho se desenha, a logo enche de baixo pra cima e some com desfoque (só na 1ª visita da sessão)
+const intro = $("#intro"); let visto = false; try { visto = sessionStorage.getItem("ohIntro") === "1"; sessionStorage.setItem("ohIntro","1"); } catch(e){}
+function abrir(){ if(intro.classList.contains("off")) return; intro.classList.add("off"); document.documentElement.classList.add("ready"); }
+if(reduce || visto) abrir(); else { setTimeout(abrir, 2000); setTimeout(abrir, 3500); }
+
+// texto da ótica acende palavra por palavra conforme rola
+(function(){ const el = $("#casaText"); if(reduce) return;
+  const wrap = n => { [...n.childNodes].forEach(c => { if(c.nodeType === 3){ const f = document.createDocumentFragment();
+      c.textContent.split(/(\s+)/).forEach(t => { if(!t) return; if(/^\s+$/.test(t)) f.append(t); else { const s = document.createElement("span"); s.className = "w"; s.textContent = t; f.append(s); } }); c.replaceWith(f); }
+    else if(c.nodeType === 1 && !c.classList.contains("chip-img")) wrap(c); }); };
+  wrap(el); const ws = $$("#casaText .w");
+  const go = () => { const r = el.getBoundingClientRect(); const p = Math.min(1, Math.max(0, (innerHeight * .85 - r.top) / (r.height + innerHeight * .35)));
+    const n = Math.round(p * ws.length); ws.forEach((w,i) => w.classList.toggle("on", i < n)); };
+  addEventListener("scroll", go, { passive: true }); go(); })();
+
+// relógio de Brasília no topo
+const bsb = () => new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
+function tick(){ const d = bsb(); const h = d.getHours() + d.getMinutes()/60, dia = d.getDay();
+  const aberto = dia >= 1 && dia <= 5 && h >= 9 && h < 18;
+  $("#clock").textContent = "Recanto das Emas · " + String(d.getHours()).padStart(2,"0") + ":" + String(d.getMinutes()).padStart(2,"0") + (aberto ? " · aberto" : " · fechado"); }
+tick(); setInterval(tick, 30000);
+
+// brilho vermelho no fundo do hero (canvas leve, pausa fora da tela)
+(function(){
+  const c = $("#aurora"), x = c.getContext("2d"); let w, h, t = 0, on = true, raf;
+  const blobs = [[.2,.8,.5,"232,33,31"],[.85,.9,.45,"150,16,20"],[.6,.4,.3,"255,120,100"]];
+  function size(){ const r = Math.min(devicePixelRatio, 1.5) * .5; w = c.width = c.offsetWidth * r; h = c.height = c.offsetHeight * r; }
+  function draw(){
+    x.clearRect(0,0,w,h);
+    blobs.forEach((b,i) => { const px = (b[0] + Math.sin(t*.0004 + i*2) * .08) * w, py = (b[1] + Math.cos(t*.0003 + i) * .06) * h, r = b[2] * Math.max(w,h);
+      const g = x.createRadialGradient(px,py,0,px,py,r); g.addColorStop(0,"rgba("+b[3]+",.22)"); g.addColorStop(1,"rgba("+b[3]+",0)"); x.fillStyle = g; x.fillRect(0,0,w,h); });
+  }
+  function loop(ts){ t = ts; draw(); if(on && !reduce) raf = requestAnimationFrame(loop); }
+  size(); draw(); addEventListener("resize", () => { size(); draw(); });
+  new IntersectionObserver(([e]) => { on = e.isIntersecting; if(on && !reduce){ cancelAnimationFrame(raf); raf = requestAnimationFrame(loop); } }).observe(c);
+})();
+
+// vitrine (fotos ilustrativas de óculos)
+const MODELOS = [
+  { f: "o1", nome: "Redondo havana", tag: "redondo", desc: "acetato tartaruga escuro" },
+  { f: "o20", nome: "Aviador prata", tag: "metal", desc: "metal fino, lente fumê" },
+  { f: "o44", nome: "Gatinho preto", tag: "estilo", desc: "acetato preto, ponta alongada" },
+  { f: "o7", nome: "Redondo champanhe", tag: "redondo", desc: "lente degradê" },
+  { f: "o26", nome: "Octogonal prata", tag: "metal", desc: "metal, lente degradê" },
+  { f: "o47", nome: "Borboleta vinho", tag: "estilo", desc: "acetato vinho translúcido" },
+  { f: "o30", nome: "Redondo dourado", tag: "metal", desc: "metal dourado, lente verde" },
+  { f: "o72", nome: "Oval azul", tag: "redondo", desc: "acetato azul translúcido" },
+  { f: "o41", nome: "Retangular havana", tag: "estilo", desc: "acetato tartaruga, lente marrom" },
+  { f: "o39", nome: "Oval prata", tag: "metal", desc: "metal fino, lente cinza" },
+  { f: "o65", nome: "Máscara gelo", tag: "estilo", desc: "lente espelhada" },
+  { f: "o3", nome: "Redondo preto", tag: "redondo", desc: "acetato preto, lente fumê" }
+];
+const TAGN = { redondo: "Redondo", metal: "Metal", estilo: "Com estilo" };
+$("#cuts").innerHTML = MODELOS.map((m,i) => `<article class="cut rv" data-tag="${m.tag}">
+  <button type="button" class="ph" data-lb="img/${m.f}.webp" aria-label="Ampliar: ${esc(m.nome)}"><img src="img/${m.f}.webp" alt="Óculos ${esc(m.nome.toLowerCase())}, ${esc(m.desc)}" loading="lazy"></button>
+  <div class="cut-meta"><span class="n">${String(i+1).padStart(2,"0")}</span><h3>${esc(m.nome)}</h3><span class="tag">${TAGN[m.tag]}</span><span class="desc">${esc(m.desc)}</span>
+  <a class="cut-ask" target="_blank" rel="noopener" href="${waURL('Olá, Óticas Ohana! Vi no site o modelo "' + m.nome + '". Vocês têm parecido na loja?')}">Tem na loja? ↗</a></div></article>`).join("");
+$("#filters").addEventListener("click", e => { const b = e.target.closest("[data-f]"); if(!b) return;
+  $$("#filters [data-f]").forEach(x => x.setAttribute("aria-pressed", x === b));
+  $$(".cut").forEach(c => { c.hidden = b.dataset.f !== "todos" && c.dataset.tag !== b.dataset.f; c.classList.add("in"); }); });
+
+// serviços
+const IC = {
+  grau: '<circle cx="6.5" cy="14" r="3.5"/><circle cx="17.5" cy="14" r="3.5"/><path d="M10 14h4M3 14l1.5-6M21 14l-1.5-6"/>',
+  rapido: '<circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/>',
+  lente: '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/>',
+  sol: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  marca: '<path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.8Z"/>',
+  presente: '<rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1.5S9 8 12 8Zm0 0c2-4 6-4 6-1.5S15 8 12 8Z"/>'
+};
+const SERV = [
+  { id: "grau", nome: "Óculos de grau", titulo: "Óculos de grau", sub: "traga a receita", desc: "A gente ajuda a escolher armação e lente pro seu rosto e o seu dia.", ic: "grau" },
+  { id: "rapido", nome: "Pronto em 30 min", titulo: "Óculos pronto em 30 min", sub: "conforme a receita", desc: "Para muitas receitas, os óculos ficam prontos enquanto você espera.", ic: "rapido" },
+  { id: "lentes", nome: "Lentes de contato", titulo: "Lentes de contato", sub: "com orientação de uso", desc: "Lentes com orientação de uso e reposição perto de casa.", ic: "lente" },
+  { id: "sol", nome: "Óculos de sol", titulo: "Óculos de sol", sub: "ver modelos na loja", desc: "Redondo, aviador, gatinho e esportivo, com proteção pro sol do DF.", ic: "sol" },
+  { id: "marcas", nome: "Marcas exclusivas", titulo: "Ver marcas exclusivas", sub: "armações com personalidade", desc: "Armações que você não encontra em qualquer ótica.", ic: "marca" },
+  { id: "vale", nome: "Vale-presente", titulo: "Vale-presente", sub: "a partir de R$ 150", desc: "Com o nome de quem vai ganhar, em até 3x.", preco: "150", aPartir: true, ic: "presente" }
+];
+const svg = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
+$("#svcList").innerHTML = SERV.map((s,i) => `<a href="#agendar" class="svc rv" data-pick="${s.id}">
+  <span class="n">${String(i+1).padStart(2,"0")}</span><h3>${s.nome}</h3>
+  <div class="svc-side">${svg(s.ic)}<div><p>${s.desc}</p><span class="price">${s.preco == null ? "<small>valor</small>consulte na loja" : (s.aPartir ? "<small>a partir de</small>" : "") + "R$ " + s.preco}</span><span class="svc-go">Reservar ↗</span></div></div></a>`).join("");
+
+// painel de reserva (seg a sex, 9h às 18h)
+const st = { day: null, svcs: new Set(), time: null };
+const DIAS = ["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+const now = bsb(), days = [];
+for(let k = 0; k < 9; k++){ const d = new Date(now); d.setDate(now.getDate() + k);
+  const dd = String(d.getDate()).padStart(2,"0") + "/" + String(d.getMonth()+1).padStart(2,"0");
+  days.push({ k, d, dd, lbl: k === 0 ? "Hoje" : k === 1 ? "Amanhã" : DIAS[d.getDay()].slice(0,3).replace(/^./, m => m.toUpperCase()),
+    full: (k === 0 ? "hoje (" : k === 1 ? "amanhã (" : "") + DIAS[d.getDay()] + (k < 2 ? ")" : "") + ", " + dd, fecha: 18, abre: 9,
+    off: d.getDay() === 0 || d.getDay() === 6 || (k === 0 && now.getHours() + now.getMinutes()/60 >= 17) }); }
+$("#days").innerHTML = days.map(d => `<button type="button" class="day" data-k="${d.k}" aria-pressed="false" ${d.off ? "disabled" : ""}>${d.lbl}<small>${d.off ? ([0,6].includes(d.d.getDay()) ? "fechado" : "encerrado") : d.dd}</small></button>`).join("");
+$("#opts").innerHTML = SERV.map(s => `<button type="button" class="opt" data-id="${s.id}" aria-pressed="false">${svg(s.ic)}<span><b>${s.titulo}</b><span>${s.sub}</span></span><i class="box" aria-hidden="true"></i></button>`).join("");
+function renderTimes(){
+  const d = days[st.day]; const h = now.getHours() + now.getMinutes()/60; const slots = [];
+  for(let t = d.abre; t < d.fecha; t += .5) slots.push(t);
+  $("#times").innerHTML = slots.map(t => { const l = Math.floor(t) + "h" + (t % 1 ? "30" : ""); const dis = d.k === 0 && t <= h + .5;
+    return `<button type="button" class="time" data-t="${l}" aria-pressed="${st.time === l}" ${dis ? "disabled" : ""}>${l}</button>`; }).join("");
+  $("#dayLbl").textContent = d.lbl + " · " + d.dd;
 }
+function text(){
+  const nome = $("#nome").value.trim(); const d = st.day != null ? days[st.day] : null;
+  const sv = SERV.filter(s => st.svcs.has(s.id)).map(s => s.titulo);
+  let m = "Olá! Vim pelo site e quero passar na Óticas Ohana" + (nome ? ". Sou " + nome : "") + ".";
+  if(d) m += "\nDia: " + d.full; if(st.time) m += "\nHorário: " + st.time; if(sv.length) m += "\nPreciso de: " + sv.join(" + ");
+  return m;
+}
+function falta(){ const f = []; if(!st.svcs.size) f.push("o que você precisa"); if(!st.time) f.push("o horário"); return f; }
+function upd(){
+  $("#bubble").textContent = text(); const f = falta();
+  $("#send").setAttribute("aria-disabled", f.length ? "true" : "false");
+  $("#hint").textContent = f.length ? "Falta escolher " + f.join(" e ") + "." : "Tudo pronto. Toque para abrir o WhatsApp.";
+}
+function setDay(k){ st.day = k; st.time = null; $$(".day").forEach(b => b.setAttribute("aria-pressed", +b.dataset.k === k)); renderTimes(); upd(); }
+$("#days").addEventListener("click", e => { const b = e.target.closest(".day"); if(b && !b.disabled) setDay(+b.dataset.k); });
+$("#opts").addEventListener("click", e => { const b = e.target.closest(".opt"); if(!b) return; const id = b.dataset.id;
+  st.svcs.has(id) ? st.svcs.delete(id) : st.svcs.add(id); b.setAttribute("aria-pressed", st.svcs.has(id)); upd(); });
+$("#times").addEventListener("click", e => { const b = e.target.closest(".time"); if(!b || b.disabled) return; st.time = b.dataset.t;
+  $$(".time").forEach(x => x.setAttribute("aria-pressed", x === b)); upd(); });
+$("#nome").addEventListener("input", upd);
+$("#send").addEventListener("click", e => { e.preventDefault();
+  if(falta().length){ const a = $("#app"); a.classList.remove("shake"); void a.offsetWidth; a.classList.add("shake"); return; }
+  window.open(waURL(text()), "_blank", "noopener"); });
+document.addEventListener("click", e => { const p = e.target.closest("[data-pick]"); if(!p) return;
+  st.svcs.add(p.dataset.pick); $$(".opt").forEach(b => b.setAttribute("aria-pressed", st.svcs.has(b.dataset.id))); upd(); });
+setDay(days.find(d => !d.off).k);
+
+// topo sólido, botão flutuante some no painel
+const nav = $("#nav"), fl = $("#waFloat");
+function onScroll(){ nav.classList.toggle("solid", scrollY > 40);
+  const r = $("#agendar").getBoundingClientRect(); fl.classList.toggle("hide", r.top < innerHeight * .7 && r.bottom > innerHeight * .3); }
+addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+// revelar ao rolar
+const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } }), { threshold: .12, rootMargin: "0px 0px -40px 0px" });
+$$(".rv").forEach(el => io.observe(el));
+
+// óculos do hero e do bloco 30 min se mexem de leve ao rolar
+if(!reduce){
+  const g = $("[data-float]"), par = $("[data-par]");
+  addEventListener("scroll", () => {
+    if(scrollY < innerHeight) g.style.translate = "0 " + (scrollY * .18).toFixed(1) + "px";
+    const r = par.parentElement.getBoundingClientRect(); if(r.bottom < 0 || r.top > innerHeight) return;
+    par.style.rotate = ((r.top / innerHeight) * -6).toFixed(2) + "deg"; par.style.translate = "0 " + ((r.top / innerHeight) * 40).toFixed(1) + "px";
+  }, { passive: true });
+}
+
+// modelo ampliado
+const lb = $("#lb");
+document.addEventListener("click", e => { const t = e.target.closest("[data-lb]"); if(!t) return; lb.querySelector("img").src = t.dataset.lb; lb.querySelector("img").alt = t.getAttribute("aria-label").replace("Ampliar: ", "Óculos "); lb.showModal(); });
+lb.addEventListener("click", e => { if(e.target !== lb.querySelector("img")) lb.close(); });
 </script>
 </body>
 </html>
