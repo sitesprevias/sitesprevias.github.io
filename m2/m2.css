@@ -172,7 +172,16 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 .card-av small{font-size:12px;color:var(--claro-3)}
 .card-av p{margin:0;font-size:14px;color:var(--claro-2)}
 .card-av .st{color:var(--acento);letter-spacing:2px;font-size:12px}
-@media (max-width:640px){.mural__plano{width:230%;grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){
+  .mural{height:520px;border-radius:18px}
+  .mural__plano{width:125%;grid-template-columns:repeat(2,1fr);gap:12px;transform:translate(-50%,-50%) perspective(900px) rotateX(28deg) rotateZ(-10deg)}
+  .mural__plano .coluna:nth-child(n+3){display:none}
+  .coluna{gap:12px}
+  .card-av{padding:14px}
+  .card-av p{font-size:13px}
+  .topo::before{content:"";position:absolute;inset:-16px calc(-1*var(--lado)) -14px;z-index:-1;background:linear-gradient(var(--escuro) 30%,transparent);opacity:.92;pointer-events:none;transition:opacity .3s}
+  .topo[data-tema="claro"]::before{background:linear-gradient(var(--acento) 30%,transparent)}
+}
 
 /* local */
 .local{display:grid;gap:40px}
