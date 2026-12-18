@@ -4,6 +4,13 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 18/12 (perto da Av. Governador, Vicente Pires), 1ª leva enviada 18/12 16h36-17h11
+    "juliana-mega-hair-fera": "2026-12-21T16:40:00-03:00",
+    "studio-elizabete-miqueletti": "2026-12-21T16:45:00-03:00",
+    "barbearia-rassilan-du-corte": "2026-12-21T16:50:00-03:00",
+    "rosiana-costa-centro-estetico": "2026-12-21T17:00:00-03:00",
+    "evandro-hairdressers": "2026-12-21T17:05:00-03:00",
+    "todas-elas": "2026-12-21T17:15:00-03:00",
     // lote 17/12 (Asa Norte, Asa Sul, Lago Sul, Lago Norte, Sobradinho II + DG Barbershop), envio 17/12 ~13h
     "dg-barbershop": "2026-12-20T13:00:00-03:00",
     "antonio-barbearia": "2026-12-20T13:00:00-03:00",
