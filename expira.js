@@ -107,7 +107,7 @@
     "barbearia-distrito-061": "2026-12-17T15:00:00-03:00",
     "barbearia-brooklyn-xxi": "2026-12-17T15:00:00-03:00",
     "barbearia-alfa-itapoa": "2026-12-17T15:00:00-03:00",
-    "tingo-barber-shop": "2026-12-17T15:00:00-03:00",
+    "tingo-barber-shop": "2026-12-22T16:50:00-03:00",
     "studio-ja-paranoa": "2026-12-17T15:00:00-03:00",
     "lindo-espaco-de-beleza": "2026-12-17T15:00:00-03:00",
     "ef-beauty-saloon": "2026-12-17T15:00:00-03:00",
