@@ -166,6 +166,7 @@
     // Óticas Ohana (Recanto das Emas), envio previsto 09/12 de manhã
     "otica-ohana": "2026-12-12T09:00:00-03:00",
     "otica-ohana-v2": "2026-12-20T15:30:00-03:00", // refeita no modelo 1 em 17/12 15h30, 72h
+    "jhessy-nails": "2026-12-19T16:20:00-03:00", // Victor pediu fechar em 19/12 16h18 (ela já viu pelo Instagram)
     // JGCM Cirurgiões-Dentistas, envio programado pelo Victor 09/12 de manhã
     "jgcm-cirurgioes-dentistas": "2026-12-12T12:00:00-03:00",
     // lote 08/12 (Santa Maria), enviadas 08/12 ~17h
