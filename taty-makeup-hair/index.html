@@ -461,7 +461,7 @@ h1,h2{text-wrap:balance}
         <label for="fSvc"><span class="n">1</span> Serviço</label>
         <select id="fSvc" required></select>
       </div>
-<div class="pills" id="fBarber" hidden></div>
+<div class="pills" id="fBarber" hidden style="display:none"></div>
       <div class="step">
         <span class="lbl"><span class="n">2</span> Dia</span>
         <div class="pills" id="fDay"></div>
@@ -558,6 +558,9 @@ const EQUIPE = [
 
 ];
 /* ================= a partir daqui, lógica ================= */
+// sem horário público (só hora marcada): libera seg a sáb no agendamento, sem mostrar faixa de horas
+LOJA.semHorario = Object.values(LOJA.horarios).every(v => !v);
+if(LOJA.semHorario){ for(let i=1;i<=6;i++) LOJA.horarios[i] = [8,20]; }
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const brl = v => v == null ? "Consultar" : "R$ " + v.toLocaleString("pt-BR");
 const brlH = v => v == null ? '<span class="cons">sob consulta</span>' : brl(v);
@@ -644,7 +647,7 @@ const PERIODOS = [{v:"manhã",l:"Manhã",a:0,b:12},{v:"tarde",l:"Tarde",a:12,b:1
 function updPeriods(){
   const d = days.find(x=>x.v===state.day) || days[0]; const hr = LOJA.horarios[d.dow]; const h = agoraBSB().getHours();
   const items = PERIODOS.map(p => { const ini = Math.max(p.a,hr[0]), fim = Math.min(p.b,hr[1]);
-    const dis = ini>=fim || (d.today && h+1>=fim); return {v:p.v,l:p.l,s:dis?"indisponível":`${ini}h às ${fim}h`,dis}; });
+    const dis = ini>=fim || (d.today && h+1>=fim); return {v:p.v,l:p.l,s:dis?"indisponível":(LOJA.semHorario?"":`${ini}h às ${fim}h`),dis}; });
   const el = $("#fPeriod"); const fresh = el.cloneNode(false); el.replaceWith(fresh);
   pills(fresh, items, "period");
   const ok = items.find(i=>i.v===state.period && !i.dis) || items.find(i=>!i.dis);
