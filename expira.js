@@ -73,7 +73,7 @@
     "magna-santos": "2026-12-19T15:00:00-03:00",
     "salao-susyhair": "2026-12-19T15:00:00-03:00",
     "power-black-barbearia": "2026-12-19T15:00:00-03:00",
-    "studio-vip-candangolandia": "2026-12-19T15:00:00-03:00",
+    "studio-vip-candangolandia": "2026-12-23T18:00:00-03:00",
     // lote 15/12 (Brazlândia), envio programado 15/12 8h
     "barbearia-brazlandia": "2026-12-18T08:00:00-03:00",
     "rochas-barbershop": "2026-12-18T08:00:00-03:00",
