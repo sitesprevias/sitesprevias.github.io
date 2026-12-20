@@ -20,6 +20,10 @@
     "taty-makeup-hair": "2026-12-22T16:25:00-03:00",
     "dumah-lash": "2026-12-22T16:30:00-03:00",
     "agro-veterinaria-mundo-animal": "2026-12-22T16:40:00-03:00",
+    "esmalteria-imperio-elegance": "2026-12-23T18:00:00-03:00",
+    "studio-kzam-nails": "2026-12-23T18:00:00-03:00",
+    "barbearia-florencio": "2026-12-23T18:00:00-03:00",
+    "movi-saude-e-bem-estar": "2026-12-23T18:00:00-03:00",
     // lote 17/12 (Asa Norte, Asa Sul, Lago Sul, Lago Norte, Sobradinho II + DG Barbershop), envio 17/12 ~13h
     "dg-barbershop": "2026-12-20T13:00:00-03:00",
     "antonio-barbearia": "2026-12-20T13:00:00-03:00",
@@ -41,7 +45,7 @@
     "dimaria-fashion-hair": "2026-12-20T13:00:00-03:00",
     "studio-fabiana-rodrigues": "2026-12-21T16:30:00-03:00",
     "helo-ferreira-cabeleireira": "2026-12-21T16:30:00-03:00",
-    "espaco-88-barbearia": "2026-12-20T13:00:00-03:00",
+    "espaco-88-barbearia": "2026-12-23T18:00:00-03:00",
     // Barbearia Prates (Padre Bernardo-GO), envio 16/12 22h57
     "barbearia-prates": "2026-12-19T23:00:00-03:00",
     // lote 16/12 (Candangolândia, Arniqueira, Sol Nascente, Varjão, Jardim Botânico, Estrutural, Vila Planalto), envio 16/12 à tarde
