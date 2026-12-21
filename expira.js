@@ -74,6 +74,17 @@
     "salao-susyhair": "2026-12-19T15:00:00-03:00",
     "power-black-barbearia": "2026-12-19T15:00:00-03:00",
     "studio-vip-candangolandia": "2026-12-23T18:00:00-03:00",
+    // lote 20/12 (cílios/sobrancelha), enviados 21/12 13h24-14h09
+    "cilios-day-dantas": "2026-12-24T14:10:00-03:00",
+    "studio-mara-cilios": "2026-12-24T14:10:00-03:00",
+    "lorrana-duarte-beauty": "2026-12-24T14:10:00-03:00",
+    "bem-estar-depilacao": "2026-12-24T14:10:00-03:00",
+    "daiane-freire-beauty": "2026-12-24T14:10:00-03:00",
+    "studio-layra-marta": "2026-12-24T14:10:00-03:00",
+    "sonia-instituto-sobrancelhas": "2026-12-24T14:10:00-03:00",
+    "milena-maia-sobrancelhas": "2026-12-24T14:10:00-03:00",
+    "adriana-santos-sobrancelhas": "2026-12-24T14:10:00-03:00",
+    "studio-anna-grieco": "2026-12-24T14:10:00-03:00",
     // lote 15/12 (Brazlândia), envio programado 15/12 8h
     "barbearia-brazlandia": "2026-12-18T08:00:00-03:00",
     "rochas-barbershop": "2026-12-18T08:00:00-03:00",
