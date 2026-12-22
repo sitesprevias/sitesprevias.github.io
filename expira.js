@@ -16,17 +16,17 @@
     "studio-karol-cilios": "2026-12-25T18:00:00-03:00",
     "patricia-costa-beauty-studio": "2026-12-25T18:00:00-03:00",
     // lote 18/12 (perto da Av. Governador, Vicente Pires), 1ª leva enviada 18/12 16h36-17h11
-    "juliana-mega-hair-fera": "2026-12-21T16:40:00-03:00",
-    "studio-elizabete-miqueletti": "2026-12-21T16:45:00-03:00",
-    "barbearia-rassilan-du-corte": "2026-12-21T16:50:00-03:00",
-    "rosiana-costa-centro-estetico": "2026-12-21T17:00:00-03:00",
-    "evandro-hairdressers": "2026-12-21T17:05:00-03:00",
-    "todas-elas": "2026-12-21T17:15:00-03:00",
-    "magalha-barbearia": "2026-12-22T15:45:00-03:00",
-    "styllus-salao-e-barbearia": "2026-12-22T15:50:00-03:00",
-    "julia-moura-studio-de-beleza": "2026-12-22T16:00:00-03:00",
-    "barbearia-palhares": "2026-12-22T16:05:00-03:00",
-    "espaco-pet-e-gato": "2026-12-22T16:10:00-03:00",
+    "juliana-mega-hair-fera": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "studio-elizabete-miqueletti": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "barbearia-rassilan-du-corte": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "rosiana-costa-centro-estetico": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "evandro-hairdressers": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "todas-elas": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "magalha-barbearia": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "styllus-salao-e-barbearia": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "julia-moura-studio-de-beleza": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "barbearia-palhares": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "espaco-pet-e-gato": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
     "blend-beauty-hair": "2026-12-22T16:20:00-03:00",
     "dumah-lash": "2026-12-22T16:30:00-03:00",
     "agro-veterinaria-mundo-animal": "2026-12-22T16:40:00-03:00",
@@ -43,7 +43,7 @@
     "barbearia-leozin-du-corte": "2026-12-20T13:00:00-03:00",
     "barbearia-dn-cortes": "2026-12-20T13:00:00-03:00",
     "barbearia-distrito-44": "2026-12-20T13:00:00-03:00",
-    "barbearia-do-carlos": "2026-12-21T16:30:00-03:00",
+    "barbearia-do-carlos": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
     "barbearia-shaolin": "2026-12-20T13:00:00-03:00",
     "andre-elite-barber-shop": "2026-12-20T13:00:00-03:00",
     "maria-fashion-salao": "2026-12-20T13:00:00-03:00",
@@ -53,8 +53,8 @@
     "the-beauty-spa": "2026-12-20T13:00:00-03:00",
     "lilih-salao-e-esmalteria": "2026-12-20T13:00:00-03:00",
     "dimaria-fashion-hair": "2026-12-20T13:00:00-03:00",
-    "studio-fabiana-rodrigues": "2026-12-21T16:30:00-03:00",
-    "helo-ferreira-cabeleireira": "2026-12-21T16:30:00-03:00",
+    "studio-fabiana-rodrigues": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "helo-ferreira-cabeleireira": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
     "espaco-88-barbearia": "2026-12-23T18:00:00-03:00",
     // Barbearia Prates (Padre Bernardo-GO), envio 16/12 22h57
     "barbearia-prates": "2026-12-19T23:00:00-03:00",
@@ -199,7 +199,7 @@
     "wellinson-barbearia": "2026-12-16T17:00:00-03:00",
     // Óticas Ohana (Recanto das Emas), envio previsto 09/12 de manhã
     "otica-ohana": "2026-12-12T09:00:00-03:00",
-    "otica-ohana-v2": "2026-12-20T15:30:00-03:00", // refeita no modelo 1 em 17/12 15h30, 72h
+    "otica-ohana-v2": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
     "jhessy-nails": "2026-12-19T16:20:00-03:00", // Victor pediu fechar em 19/12 16h18 (ela já viu pelo Instagram)
     // JGCM Cirurgiões-Dentistas, envio programado pelo Victor 09/12 de manhã
     "jgcm-cirurgioes-dentistas": "2026-12-12T12:00:00-03:00",
