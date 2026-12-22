@@ -4,6 +4,8 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // Essence Odonto (Águas Claras), envio 22/12 à tarde
+    "essence-odonto": "2026-12-25T18:00:00-03:00",
     // lote 22/12 (unhas) + 2 que sobraram do lote de cílios, envio previsto 22/12 à tarde
     "ana-sousa-nails": "2026-12-25T18:00:00-03:00",
     "enfermeira-das-unhas": "2026-12-25T18:00:00-03:00",
