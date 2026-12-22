@@ -6,13 +6,13 @@
 <script src="../protege.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Taty Makeup Hair | Maquiagem e penteado em Vicente Pires, Brasília-DF</title>
-<meta name="description" content="Taty Makeup Hair, maquiagem e penteado em Vicente Pires (Brasília). Colorimetrista há 17 anos, especialista em pele negra e madura. Agende pelo WhatsApp.">
+<meta name="description" content="Taty Makeup Hair, maquiagem e penteado em Vicente Pires (Brasília). Colorimetrista há 17 anos, especialista em pele negra e madura. Make a partir de R$ 150. Agende pelo WhatsApp.">
 <meta name="theme-color" content="#1a1015">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta property="og:title" content="Taty Makeup Hair · Maquiagem e Penteado em Vicente Pires">
-<meta property="og:description" content="Taty Makeup Hair, maquiagem e penteado em Vicente Pires (Brasília). Colorimetrista há 17 anos, especialista em pele negra e madura. Agende pelo WhatsApp.">
-<meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5oQxvSt-Tj8Rh-aSwhANJH0JWXVJf9AbI37m3RkAsYa41fG5TLZEC5ssZ5NYYuF7a0ZrqnHY9mfZVczDTDfElFuwLudhUeLO-h9DIB-QBfU13RIOIW1sinTBQ4iZ15sJQBDu03Xx1PGZ8=w1200-h630-k-no">
+<meta property="og:description" content="Taty Makeup Hair, maquiagem e penteado em Vicente Pires (Brasília). Colorimetrista há 17 anos, especialista em pele negra e madura. Make a partir de R$ 150. Agende pelo WhatsApp.">
+<meta property="og:image" content="https://sitesprevias.github.io/taty-makeup-hair/img/make-sorriso.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -89,7 +89,7 @@ section{position:relative;padding:clamp(72px,12vw,128px) 0}
 
 /* ---------- hero ---------- */
 .hero{min-height:100svh;display:flex;align-items:flex-end;padding:96px 0 clamp(80px,12vh,140px);overflow:hidden;isolation:isolate}
-.hero-bg{position:absolute;inset:-6%;z-index:-2;background:url('https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5oQxvSt-Tj8Rh-aSwhANJH0JWXVJf9AbI37m3RkAsYa41fG5TLZEC5ssZ5NYYuF7a0ZrqnHY9mfZVczDTDfElFuwLudhUeLO-h9DIB-QBfU13RIOIW1sinTBQ4iZ15sJQBDu03Xx1PGZ8=w1600-h1100-k-no') center 30%/cover no-repeat;animation:kenburns 22s ease-in-out infinite alternate;will-change:transform}
+.hero-bg{position:absolute;inset:-6%;z-index:-2;background:url('img/make-sorriso.jpg') center 20%/cover no-repeat;animation:kenburns 22s ease-in-out infinite alternate;will-change:transform}
 @media(max-width:700px){.hero{min-height:0;padding-top:330px;padding-bottom:72px}
   .hero-bg{inset:0;background-size:auto 440px;background-position:center 56px;animation-name:kenburns-m;transform-origin:50% 30%}
   .hero::before{background:linear-gradient(180deg,rgba(17,12,8,.5) 0,rgba(17,12,8,0) 120px,rgba(17,12,8,0) 230px,rgba(26,16,21,.85) 380px,var(--verde-800) 496px)}
@@ -124,7 +124,7 @@ section{position:relative;padding:clamp(72px,12vw,128px) 0}
 .about-grid{display:grid;gap:40px;align-items:center}
 @media(min-width:900px){.about-grid{grid-template-columns:1.05fr 1fr;gap:64px}}
 .about-photo{position:relative;border-radius:calc(var(--radius) + 6px);overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
-.about-photo img{width:100%;height:115%;object-fit:cover;object-position:35% center;will-change:transform}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:35% center;will-change:transform}
 .about-photo .tag{position:absolute;left:16px;bottom:16px;right:16px;padding:14px 16px;border-radius:14px;background:rgba(17,12,8,.72);backdrop-filter:blur(10px);border:1px solid var(--linha);font-family:var(--serif);font-style:italic;font-size:1.05rem}
 .about-photo .since{position:absolute;top:16px;right:16px;width:86px;height:86px;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--cobre);color:var(--verde-900);font-weight:800;font-size:.68rem;letter-spacing:.14em;line-height:1.2;animation:spin 18s linear infinite}
 .about-photo .since b{display:block;font-family:var(--serif);font-size:1.4rem;letter-spacing:0}
@@ -172,10 +172,8 @@ section{position:relative;padding:clamp(72px,12vw,128px) 0}
 /* ---------- galeria ---------- */
 .gallery{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px calc(var(--gutter) * -1) 0;padding:0 var(--gutter) 8px;scrollbar-width:none}
 .gallery::-webkit-scrollbar{display:none}
-@media(min-width:800px){.gallery{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;overflow:visible;margin:40px 0 0;padding:0}
-  .g-1{grid-column:span 2;grid-row:span 2}.g-2{grid-column:span 2}.g-6{grid-column:span 2}}
+@media(min-width:800px){.gallery{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;margin:40px 0 0;padding:0}}
 .g{scroll-snap-align:center;position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;background:var(--verde-700);border:1px solid var(--linha)}
-@media(min-width:800px){.g{aspect-ratio:auto}}
 .g img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .g:hover img{transform:scale(1.06)}
 .g figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(17,12,8,.9));font-weight:700;font-size:.88rem}
@@ -187,6 +185,28 @@ section{position:relative;padding:clamp(72px,12vw,128px) 0}
 .g button{position:absolute;inset:0;width:100%}
 .gal-hint{margin-top:12px;font-size:.8rem;color:var(--texto-suave);text-align:center}
 @media(min-width:800px){.gal-hint{display:none}}
+
+/* ---------- noivas ---------- */
+.noivas{background:var(--verde-900);border-block:1px solid var(--linha)}
+.noiva-grid{display:grid;gap:36px;align-items:center}
+.noiva-grid>*{min-width:0}
+.noiva-foto{border-radius:calc(var(--radius) + 6px);overflow:hidden;aspect-ratio:4/5}
+.noiva-foto img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.pacote{margin:24px 0 28px}
+.pacote dl>div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--linha)}
+.pacote dd{font-weight:700;color:var(--cobre-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pacote h3{margin-top:18px;font-family:var(--sans);font-weight:800;letter-spacing:0;color:var(--cobre-2);font-size:.92rem}
+.pacote .total{border:0;padding-top:18px;font-size:1.2rem;font-weight:800}
+.pacote .total dd{font-family:var(--serif);font-size:1.6rem}
+#pickNoiva{width:100%}
+@media(min-width:560px){#pickNoiva{width:auto}}
+@media(min-width:900px){.noiva-grid{grid-template-columns:1fr 1.1fr;gap:64px}
+  .hero-bg{inset:0 0 0 45%;background-position:center 15%}
+  .hero::before{background:linear-gradient(90deg,var(--verde-800) 45%,rgba(26,16,21,.35) 68%,rgba(26,16,21,0) 100%),linear-gradient(180deg,rgba(17,12,8,.5),rgba(17,12,8,0) 25%,rgba(17,12,8,0) 80%,var(--verde-800))}
+  .hero h1{max-width:9ch;font-size:clamp(3.4rem,6vw,5.4rem)}.hero p.lead{max-width:40ch}}
+
+@media(max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(17,12,8,.5) 0,rgba(17,12,8,0) 120px,rgba(17,12,8,0) 230px,rgba(26,16,21,.85) 400px,var(--verde-800) 490px)}
+  .hero-bg{animation:none}}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:300;background:rgba(17,12,8,.94);display:none;align-items:center;justify-content:center;padding:20px}
@@ -266,7 +286,7 @@ select option{background:var(--verde-800)}
 
 /* ---------- CTA final + rodapé ---------- */
 .final{text-align:center;overflow:hidden;isolation:isolate}
-.final::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(26,16,21,.88),rgba(17,12,8,.96)),url('https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6GvIaNM6Lpcuvzak6LZE0WodkZsPyZHzRRChhT87lRWNtdKGKetKTOYySwvppwFm4i5gtL9XoPK0aW_uydV5Sx1FjMi7OT9a3AUhT6yZqMA_5VpFyuGCnKKWf8S_5ygCidiGUjSQTKivk=w1400-h1000-k-no') center/cover}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(26,16,21,.88),rgba(17,12,8,.96)),url('img/noiva-olhos.jpg') center 35%/cover}
 .final h2{max-width:16ch;margin-left:auto;margin-right:auto}
 footer{padding:36px 0 120px;border-top:1px solid var(--linha);font-size:.84rem;color:var(--texto-suave);text-align:center}
 footer .brand{justify-content:center;margin-bottom:14px}
@@ -307,13 +327,9 @@ h1,h2{text-wrap:balance}
  "name": "Taty Makeup Hair",
  "url": "https://sitesprevias.github.io/taty-makeup-hair/",
  "telephone": "+5561998393686",
- "image": [
-  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6GvIaNM6Lpcuvzak6LZE0WodkZsPyZHzRRChhT87lRWNtdKGKetKTOYySwvppwFm4i5gtL9XoPK0aW_uydV5Sx1FjMi7OT9a3AUhT6yZqMA_5VpFyuGCnKKWf8S_5ygCidiGUjSQTKivk=w1200-h1500-k-no",
-  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6GvIaNM6Lpcuvzak6LZE0WodkZsPyZHzRRChhT87lRWNtdKGKetKTOYySwvppwFm4i5gtL9XoPK0aW_uydV5Sx1FjMi7OT9a3AUhT6yZqMA_5VpFyuGCnKKWf8S_5ygCidiGUjSQTKivk=w1000-h1000-k-no",
-  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6lkbKiF3zjzs9nfWLfKTB4JYp0hcq9ptP3I_ukRCudU0DFmIBSI3TyZ0a--dTBiz5IPWPwfwa-E59RGRo6mLMUqgysXGKQ31gCl8oN7KLOtPJKhWXqthKNVCVTbpymauv5BMj2P0koY6ee=w1000-h1000-k-no",
-  "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb52CClJwE197syLZLSudQe4rqh11b61AOQYZcTSDV67lP3Oe0z5g2Su72es5Lkg4Xv89OIXZslefVrGc61vxJeZuh4ucsf54TXUGxftCTzBwLem8MracwU1kmcWtsHla3qFEZxs_PUuqqc=w1000-h1000-k-no"
- ],
- "priceRange": "$$",
+ "image": ["https://sitesprevias.github.io/taty-makeup-hair/img/make-sorriso.jpg", "https://sitesprevias.github.io/taty-makeup-hair/img/noiva-buque.jpg", "https://sitesprevias.github.io/taty-makeup-hair/img/taty-e-noiva.jpg"],
+ "priceRange": "R$ 150 a R$ 1.510",
+ "sameAs": ["https://www.instagram.com/tatymakeup.hair"],
  "knowsAbout": ["Colorimetria", "Maquiagem para pele negra", "Maquiagem para pele madura", "Penteado"],
  "address": {
   "@type": "PostalAddress",
@@ -349,7 +365,7 @@ h1,h2{text-wrap:balance}
   <div class="wrap">
     <a href="#inicio" class="brand" aria-label="Taty Makeup Hair, início"><span class="wordmark">Taty<small>Maquiagem e Penteado</small></span></a>
     <nav class="nav" aria-label="Seções">
-      <a href="#experiencia">A experiência</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#local">Localização</a>
+      <a href="#experiencia">A experiência</a><a href="#servicos">Valores</a><a href="#noivas">Noivas</a><a href="#galeria">Galeria</a><a href="#local">Localização</a>
     </nav>
     <a href="#agendar" class="btn btn-zap">Agendar</a>
   </div>
@@ -363,13 +379,13 @@ h1,h2{text-wrap:balance}
       <span class="chip"><span class="dot" id="openDot"></span><span id="openTxt">Vicente Pires</span></span>
       <span class="chip"><span class="star">★★★★★</span> 4,9 no Google</span>
     </div>
-    <h1 class="rv d1"><small class="h1-kicker">Maquiagem e penteado em Vicente Pires · Brasília-DF</small>Make e penteado <em>até de última hora.</em></h1>
-    <p class="lead rv d2">Taty Makeup Hair (Studio Tatianne Ribeiro), no Trecho 3 de Vicente Pires: maquiagem e penteado com hora marcada. Nota 4,9 com 24 avaliações no Google.</p>
+    <h1 class="rv d1"><small class="h1-kicker">Maquiagem e penteado em Vicente Pires · Brasília-DF</small>Make que valoriza <em>a sua pele.</em></h1>
+    <p class="lead rv d2">Tatianne Ribeiro é colorimetrista há 17 anos e especialista em pele negra e madura. Maquiagem e penteado com hora marcada em Vicente Pires.</p>
     <div class="hero-ctas rv d3">
       <a href="#agendar" class="btn btn-zap pulse"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.1-1.6A11.8 11.8 0 0 0 24 12.2c0-3.2-1.2-6.2-3.5-8.6Zm-8.4 18.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.6-.3Z"/></svg>
         Agendar meu horário
       </a>
-      <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+      <a href="#servicos" class="btn btn-ghost">Ver valores</a>
     </div>
   </div>
   <span class="scroll-hint" aria-hidden="true"></span>
@@ -377,17 +393,15 @@ h1,h2{text-wrap:balance}
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Maquiagem</span><span>Penteado</span><span>Make de festa</span><span>Noivas</span><span>Debutantes</span><span>Escova</span>
-    <span>Maquiagem</span><span>Penteado</span><span>Make de festa</span><span>Noivas</span><span>Debutantes</span><span>Escova</span>
+    <span>Maquiagem</span><span>Penteado</span><span>Pele negra</span><span>Noivas</span><span>Pele madura</span><span>Babyliss</span>
+    <span>Maquiagem</span><span>Penteado</span><span>Pele negra</span><span>Noivas</span><span>Pele madura</span><span>Babyliss</span>
   </div>
 </div>
 
 <section id="experiencia">
   <div class="wrap about-grid">
     <figure class="about-photo rv">
-      <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6GvIaNM6Lpcuvzak6LZE0WodkZsPyZHzRRChhT87lRWNtdKGKetKTOYySwvppwFm4i5gtL9XoPK0aW_uydV5Sx1FjMi7OT9a3AUhT6yZqMA_5VpFyuGCnKKWf8S_5ygCidiGUjSQTKivk=w1200-h1500-k-no" alt="Taty Makeup Hair" loading="lazy" data-parallax referrerpolicy="no-referrer">
-      
-      <figcaption class="tag">“Experiência maravilhosa!”</figcaption>
+      <img src="img/taty-e-noiva.jpg" width="634" height="768" alt="Tatianne Ribeiro ao lado de uma noiva produzida por ela" loading="lazy">
     </figure>
     <div>
       <span class="eyebrow left rv">A experiência Taty</span>
@@ -395,10 +409,10 @@ h1,h2{text-wrap:balance}
       <p class="lead rv d2">Tatianne é colorimetrista há 17 anos, com 18 anos na área da beleza, e especialista em pele negra e madura.</p>
       <p class="lead rv d2" style="margin-top:14px">As clientes falam de capricho e atenção aos detalhes na make e no cabelo, e de uma Tatianne que atende com gentileza até quando avisam em cima da hora.</p>
       <div class="feats">
-        <div class="feat rv d1"><div class="ic">⭐</div><h3>4,9</h3><p>24 avaliações no Google.</p></div>
-        <div class="feat rv d2"><div class="ic">💄</div><h3>Maquiagem</h3><p>Especialista em pele negra e madura.</p></div>
-        <div class="feat rv d1"><div class="ic">💇‍♀️</div><h3>Penteado</h3><p>Feito no capricho.</p></div>
-        <div class="feat rv d2"><div class="ic">⏱️</div><h3>18 anos</h3><p>De experiência na área da beleza.</p></div>
+        <div class="feat rv d1"><h3>4,9</h3><p>24 avaliações no Google.</p></div>
+        <div class="feat rv d2"><h3>Maquiagem</h3><p>Especialista em pele negra e madura.</p></div>
+        <div class="feat rv d1"><h3>Penteado</h3><p>Feito no capricho.</p></div>
+        <div class="feat rv d2"><h3>18 anos</h3><p>De experiência na área da beleza.</p></div>
       </div>
     </div>
   </div>
@@ -408,25 +422,58 @@ h1,h2{text-wrap:balance}
 <section id="servicos">
   <div class="wrap">
     <span class="eyebrow left rv">Serviços</span>
-    <h2 class="rv d1">Escolha o seu <em>cuidado.</em></h2>
-    <p class="lead rv d2">Toque em um serviço para agendar. Os valores são confirmados pelo WhatsApp.</p>
-    <div class="tabs" role="tablist" id="tabs"></div>
-    <div class="svc-list" id="svcList" role="tabpanel"></div>
+    <h2 class="rv d1">Quanto <em>custa.</em></h2>
+    <p class="lead rv d2">Valores promocionais. Toque em um serviço para agendar.</p>
+        <div class="svc-list" id="svcList" style="margin-top:28px"></div>
     
   </div>
 </section>
 
-<section id="galeria" style="padding-top:0">
+<section id="noivas" class="noivas">
+  <div class="wrap noiva-grid">
+    <figure class="noiva-foto rv"><img src="img/noiva-buque.jpg" width="511" height="768" alt="Noiva sorrindo com buquê de rosas brancas, make e penteado de Taty" loading="lazy"></figure>
+    <div>
+      <h2 class="rv">Pacote de <em>noiva.</em></h2>
+      <p class="lead rv d1">Prévia, dia do casamento e a produção de quem vai com você.</p>
+      <div class="pacote rv d2">
+        <h3>Noiva</h3>
+        <dl>
+        <div><dt>Prévia de maquiagem</dt><dd>R$ 290</dd></div>
+        <div><dt>Maquiagem no dia do casamento</dt><dd>R$ 290</dd></div>
+        </dl>
+        <h3>Acompanhantes</h3>
+        <dl>
+        <div><dt>Maquiagem da mãe da noiva</dt><dd>R$ 290</dd></div>
+        <div><dt>Maquiagem da mãe do noivo</dt><dd>R$ 290</dd></div>
+        <div><dt>Produção da daminha ou noivinha</dt><dd>R$ 250</dd></div>
+        </dl>
+        <h3>Deslocamento</h3>
+        <dl>
+        <div><dt>Taxa de deslocamento</dt><dd>R$ 100</dd></div>
+        <div class="total"><dt>Pacote completo</dt><dd>R$ 1.510</dd></div>
+        </dl>
+      </div>
+      <button type="button" class="btn btn-zap rv d3" id="pickNoiva">Agendar pacote de noiva</button>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
   <div class="wrap">
     <div class="center">
       <span class="eyebrow rv">Galeria</span>
-      <h2 class="rv d1">Um cuidado feito pra <em>você voltar.</em></h2>
+      <h2 class="rv d1">Trabalhos <em>da Taty.</em></h2>
     </div>
     <div class="gallery" id="gallery">
-      <figure class="g g-1 rv d0"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6GvIaNM6Lpcuvzak6LZE0WodkZsPyZHzRRChhT87lRWNtdKGKetKTOYySwvppwFm4i5gtL9XoPK0aW_uydV5Sx1FjMi7OT9a3AUhT6yZqMA_5VpFyuGCnKKWf8S_5ygCidiGUjSQTKivk=w1000-h1000-k-no" alt="Make · Taty Makeup Hair" loading="lazy" referrerpolicy="no-referrer"><figcaption>Make</figcaption><button aria-label="Ampliar foto: Make" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6GvIaNM6Lpcuvzak6LZE0WodkZsPyZHzRRChhT87lRWNtdKGKetKTOYySwvppwFm4i5gtL9XoPK0aW_uydV5Sx1FjMi7OT9a3AUhT6yZqMA_5VpFyuGCnKKWf8S_5ygCidiGUjSQTKivk=w1600-h1600-k-no"></button></figure>
-      <figure class="g g-2 rv d1"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6lkbKiF3zjzs9nfWLfKTB4JYp0hcq9ptP3I_ukRCudU0DFmIBSI3TyZ0a--dTBiz5IPWPwfwa-E59RGRo6mLMUqgysXGKQ31gCl8oN7KLOtPJKhWXqthKNVCVTbpymauv5BMj2P0koY6ee=w1000-h1000-k-no" alt="Penteado · Taty Makeup Hair" loading="lazy" referrerpolicy="no-referrer"><figcaption>Penteado</figcaption><button aria-label="Ampliar foto: Penteado" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6lkbKiF3zjzs9nfWLfKTB4JYp0hcq9ptP3I_ukRCudU0DFmIBSI3TyZ0a--dTBiz5IPWPwfwa-E59RGRo6mLMUqgysXGKQ31gCl8oN7KLOtPJKhWXqthKNVCVTbpymauv5BMj2P0koY6ee=w1600-h1600-k-no"></button></figure>
-      <figure class="g rv d2"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb52CClJwE197syLZLSudQe4rqh11b61AOQYZcTSDV67lP3Oe0z5g2Su72es5Lkg4Xv89OIXZslefVrGc61vxJeZuh4ucsf54TXUGxftCTzBwLem8MracwU1kmcWtsHla3qFEZxs_PUuqqc=w1000-h1000-k-no" alt="Resultado · Taty Makeup Hair" loading="lazy" referrerpolicy="no-referrer"><figcaption>Resultado</figcaption><button aria-label="Ampliar foto: Resultado" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb52CClJwE197syLZLSudQe4rqh11b61AOQYZcTSDV67lP3Oe0z5g2Su72es5Lkg4Xv89OIXZslefVrGc61vxJeZuh4ucsf54TXUGxftCTzBwLem8MracwU1kmcWtsHla3qFEZxs_PUuqqc=w1600-h1600-k-no"></button></figure>
-      <figure class="g rv d3"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6rJy8ZCc6Rb-1hiEPBIlo490vx06oSDyQcBuSNTVSOJ0hvzwjw8-mbd7Fe120Vh9Lij39LCSKAZxbnOFMJSgU5hM_Z8U60p8aOwHkcbhcRWYr780Wn6uokQ4q9HRZ97o7J-uPklrCxv9m1=w1000-h1000-k-no" alt="Detalhe · Taty Makeup Hair" loading="lazy" referrerpolicy="no-referrer"><figcaption>Detalhe</figcaption><button aria-label="Ampliar foto: Detalhe" data-lb="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6rJy8ZCc6Rb-1hiEPBIlo490vx06oSDyQcBuSNTVSOJ0hvzwjw8-mbd7Fe120Vh9Lij39LCSKAZxbnOFMJSgU5hM_Z8U60p8aOwHkcbhcRWYr780Wn6uokQ4q9HRZ97o7J-uPklrCxv9m1=w1600-h1600-k-no"></button></figure>
+      <figure class="g rv"><img src="img/make-olhos.jpg" alt="Noiva de olhos fechados mostrando a sombra rosada e os cachos" loading="lazy"><button aria-label="Ampliar foto: Noiva de olhos fechados mostrando a sombra rosada e os cachos" data-lb="img/make-olhos.jpg"></button></figure>
+      <figure class="g rv"><img src="img/noiva-costas.jpg" alt="Noiva de perfil com cachos longos presos e buquê branco" loading="lazy"><button aria-label="Ampliar foto: Noiva de perfil com cachos longos presos e buquê branco" data-lb="img/noiva-costas.jpg"></button></figure>
+      <figure class="g rv"><img src="img/noiva-flores.jpg" alt="Noiva com cabelo semipreso e buquê de rosas amarelas" loading="lazy"><button aria-label="Ampliar foto: Noiva com cabelo semipreso e buquê de rosas amarelas" data-lb="img/noiva-flores.jpg"></button></figure>
+      <figure class="g rv"><img src="img/noiva-classica.jpg" alt="Noiva com cachos, tiara e vestido de renda" loading="lazy"><button aria-label="Ampliar foto: Noiva com cachos, tiara e vestido de renda" data-lb="img/noiva-classica.jpg"></button></figure>
+      <figure class="g rv"><img src="img/noiva-carro.jpg" alt="Noiva sorrindo com make iluminada e buquê branco" loading="lazy"><button aria-label="Ampliar foto: Noiva sorrindo com make iluminada e buquê branco" data-lb="img/noiva-carro.jpg"></button></figure>
+      <figure class="g rv"><img src="img/noiva-perfil.jpg" alt="Noiva de lado com trança e cabelo solto ondulado" loading="lazy"><button aria-label="Ampliar foto: Noiva de lado com trança e cabelo solto ondulado" data-lb="img/noiva-perfil.jpg"></button></figure>
+      <figure class="g rv"><img src="img/dama.jpg" alt="Noiva e daminha com penteados cacheados" loading="lazy"><button aria-label="Ampliar foto: Noiva e daminha com penteados cacheados" data-lb="img/dama.jpg"></button></figure>
+      <figure class="g rv"><img src="img/noiva-olhos.jpg" alt="Noiva de olhos fechados com penteado cacheado e véu" loading="lazy"><button aria-label="Ampliar foto: Noiva de olhos fechados com penteado cacheado e véu" data-lb="img/noiva-olhos.jpg"></button></figure>
+      <figure class="g rv"><img src="img/make-sorriso.jpg" alt="Noiva sorrindo com make rosada e cachos soltos" loading="lazy"><button aria-label="Ampliar foto: Noiva sorrindo com make rosada e cachos soltos" data-lb="img/make-sorriso.jpg"></button></figure>
     </div>
     <p class="gal-hint">Arraste para o lado →</p>
   </div>
@@ -454,7 +501,7 @@ h1,h2{text-wrap:balance}
       <h2 class="rv d1">Seu horário em <em>30 segundos.</em></h2>
       <p class="lead rv d2">Monte o pedido aqui e ele chega pronto no WhatsApp da Taty. É só enviar e a equipe confirma o horário.</p>
       <div class="feats" style="grid-template-columns:1fr;max-width:420px">
-        <div class="feat rv d2"><h3>① Escolha o serviço</h3><p>Make, penteado ou os dois.</p></div>
+        <div class="feat rv d2"><h3>① Escolha o serviço</h3><p>Make, penteado, os dois ou noiva.</p></div>
         <div class="feat rv d3"><h3>② Dia e período</h3><p>Manhã, tarde ou noite, conforme o horário da casa.</p></div>
       </div>
     </div>
@@ -495,8 +542,8 @@ h1,h2{text-wrap:balance}
           <h3>Endereço</h3>
           <p class="addr" id="addr"></p>
           <div class="actions">
-            <a class="btn btn-ghost" id="mapsBtn" target="_blank" rel="noopener">📍 Abrir no Maps</a>
-            <a class="btn btn-ghost" id="callBtn">📞 Ligar</a>
+            <a class="btn btn-ghost" id="mapsBtn" target="_blank" rel="noopener">Abrir no Maps</a>
+            <a class="btn btn-ghost" id="callBtn">Ligar</a>
           </div>
         </div>
         <div class="card rv d1">
@@ -526,16 +573,16 @@ h1,h2{text-wrap:balance}
     <a href="#inicio" class="brand"><span class="wordmark">Taty<small>Maquiagem e Penteado</small></span></a>
     <div class="social">
       
-      <a href="#" data-zap>WhatsApp</a>
+      <a href="https://www.instagram.com/tatymakeup.hair" target="_blank" rel="noopener">Instagram</a><a href="#" data-zap>WhatsApp</a>
     </div>
     <div id="footAddr"></div>
-    <small class="demo">Prévia de demonstração feita com dados públicos do Google. Ainda não é o site oficial da Taty.</small>
+    <small class="demo">Prévia para aprovação. Ainda não é o site oficial da Taty.</small>
   </div>
 <div style="text-align:center;padding:18px 16px 26px"><a href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor%21%20Vi%20o%20site%20da%20Taty%20Makeup%20Hair%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border:1px solid currentColor;border-radius:999px;font-size:13px;opacity:.75;color:inherit;text-decoration:none">Criado por Victor · quero um site assim</a></div>
 </footer>
 
 <div class="dock" id="dock">
-  <a href="#" class="btn btn-ghost mini" aria-label="Ligar" id="dockCall">📞</a>
+  <a href="#" class="btn btn-ghost mini" aria-label="Ligar" id="dockCall"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg></a>
   <a href="#agendar" class="btn btn-zap">Agendar no WhatsApp</a>
 </div>
 
@@ -551,11 +598,12 @@ const LOJA = {
   horarios: { 0:null, 1:null, 2:null, 3:null, 4:null, 5:null, 6:null }
 };
 const SERVICOS = [
-  { cat:"Make", nome:"Maquiagem", preco:null, min:null, top:true },
-  { cat:"Cabelo", nome:"Penteado", preco:null, min:null, top:true },
-  { cat:"Combo", nome:"Make + penteado", preco:null, min:null, top:true },
-  { cat:"Cabelo", nome:"Escova", preco:null, min:null }
+  { nome:"Make", preco:150 },
+  { nome:"Penteado", preco:150 },
+  { nome:"Make e babyliss", preco:230 },
+  { nome:"Make e penteado", preco:280 }
 ];
+const PACOTE_NOIVA = "Pacote de noiva (prévia + dia do casamento)";
 const EQUIPE = [
 
 ];
@@ -597,23 +645,17 @@ $("#mapFrame").src = "https://www.google.com/maps?q=" + encodeURIComponent(LOJA.
     $("#openTxt").textContent = `Fechado · abre ${prox}`; }
 })();
 
-// serviços com abas
-const cats = [...new Set(SERVICOS.map(s => s.cat))];
-const allCats = ["Mais pedidos", ...cats];
-function renderSvc(cat){
-  const list = cat === "Mais pedidos" ? SERVICOS.filter(s => s.top || s.promo) : SERVICOS.filter(s => s.cat === cat);
+// serviços
+function renderSvc(){
+  const list = SERVICOS;
   $("#svcList").innerHTML = list.map((s,i) => `
     <button class="svc" style="animation-delay:${i*40}ms;text-align:left;width:100%" data-pick="${s.nome}">
-      <div class="svc-info"><div class="svc-name">${s.nome}</div>
-        <div class="svc-meta">${s.min?`<span>⏱ ${s.min} min</span>`:""}${s.promo?'<span class="hot">Promo</span>':""}${s.top&&!s.promo?'<span class="hot">Favorito</span>':""}</div></div>
+      <div class="svc-info"><div class="svc-name">${s.nome}</div></div>
       <div class="svc-price">${s.aPartir&&s.preco!=null?"<small>a partir de</small>":""}${brlH(s.preco)}</div>
       <span class="svc-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
     </button>`).join("");
 }
-$("#tabs").innerHTML = allCats.map((c,i) => `<button class="tab" role="tab" aria-selected="${i===0}" data-cat="${c}">${c}</button>`).join("");
-$("#tabs").addEventListener("click", e => { const t = e.target.closest(".tab"); if(!t) return;
-  $$(".tab").forEach(x => x.setAttribute("aria-selected", x===t)); renderSvc(t.dataset.cat); });
-renderSvc(allCats[0]);
+renderSvc();
 
 // equipe
 if($("#team")) $("#team").innerHTML = EQUIPE.map((b,i) => `
@@ -625,8 +667,8 @@ if($("#team")) $("#team").innerHTML = EQUIPE.map((b,i) => `
 
 // formulário de agendamento
 const state = { barber:"Sem preferência", day:null, period:null };
-$("#fSvc").innerHTML = cats.map(c => `<optgroup label="${c}">${SERVICOS.filter(s=>s.cat===c).map(s=>`<option value="${s.nome}">${s.nome}${s.preco==null?"":" · "+(s.aPartir?"a partir de ":"")+brl(s.preco)}</option>`).join("")}</optgroup>`).join("");
-$("#fSvc").value = "Make + penteado";
+$("#fSvc").innerHTML = SERVICOS.map(s=>`<option value="${s.nome}">${s.nome} · ${brl(s.preco)}</option>`).join("") + `<option value="${PACOTE_NOIVA}">Pacote de noiva · R$ 1.510</option>`;
+$("#fSvc").value = "Make e penteado";
 
 function pills(el, items, key){
   el.innerHTML = items.map(it => `<button type="button" class="pill" aria-pressed="false" data-v="${it.v}" ${it.dis?"disabled":""}>${it.l}${it.s?`<small>${it.s}</small>`:""}</button>`).join("");
@@ -659,7 +701,7 @@ setPill($("#fDay"),"day",days[0].v);
 
 function msg(){
   const nome = $("#fName").value.trim();
-  return `Olá, Taty! ${nome?`Sou ${nome} e `:""}vim pelo site. Quero agendar:\n\n✨ Serviço: ${$("#fSvc").value}\n📅 Dia: ${state.day}\n🕐 Período: ${state.period||"a combinar"}\n\nTem horário disponível?`;
+  return `Olá, Taty! ${nome?`Sou ${nome} e `:""}vim pelo site. Quero agendar:\n\nServiço: ${$("#fSvc").value}\nDia: ${state.day}\nPeríodo: ${state.period||"a combinar"}\n\nTem horário disponível?`;
 }
 function upd(){ $("#summary").textContent = `${$("#fSvc").value}\n${state.day||""} · ${state.period||"período a combinar"}`; }
 $("#fSvc").addEventListener("change", upd); upd();
@@ -672,6 +714,8 @@ document.addEventListener("click", e => {
     if(p.tagName==="BUTTON"){ e.preventDefault(); $("#agendar").scrollIntoView({behavior:"smooth"}); } }
   if(b){ setPill($("#fBarber"),"barber",b.dataset.barber); }
 });
+
+$("#pickNoiva").addEventListener("click", () => { $("#fSvc").value = PACOTE_NOIVA; upd(); $("#agendar").scrollIntoView({behavior:"smooth"}); });
 
 // header sólido + barra fixa
 const hdr = $("#top"), dock = $("#dock");
