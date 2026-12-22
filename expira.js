@@ -170,6 +170,7 @@
     "studio-jessica-cunha": "2026-12-15T17:00:00-03:00",
     "dra-nayara-moema-beauty-clinic": "2026-12-15T17:00:00-03:00",
     "estetica-carla-medeiros": "2026-12-26T21:00:00-03:00",
+    "rafas-barber-club": "2026-12-25T11:00:00-03:00",
     "boiserie-depilacao-e-estetica": "2026-12-15T17:00:00-03:00",
     "milu-moda-fitness": "2026-12-15T17:00:00-03:00",
     "wr-moda-masculina": "2026-12-15T17:00:00-03:00",
