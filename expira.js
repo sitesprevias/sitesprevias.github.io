@@ -301,7 +301,7 @@
     // avulso 02/12: data provisória (72h a partir de agora); ajustar para envio+72h quando a mensagem sair
     "barbearia-nogueira": "2026-12-05T19:00:00-03:00",
     // lote 02/12 noite (Jarvis): data provisória, ajustar para envio+72h
-    "studio-wandersom-matos": "2027-01-12T21:00:00-03:00", // fecha em 10/01 (Victor, 22/12)
+    "studio-wandersom-matos": "2026-12-25T12:00:00-03:00", // no máximo 72h (Victor, 22/12)
     "felipe-santana-barber": "2026-12-05T20:00:00-03:00",
     "vania-castro-hair": "2026-12-05T20:00:00-03:00",
     "estudio-vik-bitar": "2026-12-05T20:00:00-03:00",
