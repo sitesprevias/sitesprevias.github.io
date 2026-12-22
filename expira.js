@@ -76,7 +76,7 @@
     "dora-brandao-beauty": "2026-12-19T15:00:00-03:00",
     "fran-beleza": "2026-12-19T15:00:00-03:00",
     "studio-maribella": "2026-12-19T15:00:00-03:00",
-    "oficina-do-aplique": "2026-12-22T21:00:00-03:00",
+    "oficina-do-aplique": "2026-12-24T21:00:00-03:00",
     "studio-lari-cavalcante": "2026-12-19T15:00:00-03:00",
     "salao-vania-souza": "2026-12-19T15:00:00-03:00",
     "irmao-cabeleireiro": "2026-12-19T15:00:00-03:00",
