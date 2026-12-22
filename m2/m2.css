@@ -283,3 +283,19 @@ textarea.campo{min-height:80px;resize:vertical}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .hero{height:100svh}
 }
+
+/* antes e depois (opcional: "antes_depois" na config) */
+.pares{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,48px) clamp(18px,2.4vw,32px)}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.par figure{position:relative;margin:0}
+.par img{width:100%;height:auto;aspect-ratio:3/5;object-fit:cover;border-radius:11%/6.6%}
+.par figcaption{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);padding:5px 12px;border-radius:999px;background:var(--claro);color:var(--escuro);font-size:12px;font-weight:700}
+.par figure+figure figcaption{background:var(--acento);color:var(--sobre-acento)}
+.pares h3{margin:14px 0 0;font-family:var(--display);font-weight:600;font-size:1rem;letter-spacing:-.02em}
+.ad+.secao{padding-top:0}
+@media (max-width:900px){.pares{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+  .pares{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:82%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--lado)*-1);padding-inline:var(--lado);scroll-padding-inline:var(--lado);scrollbar-width:none}
+  .pares::-webkit-scrollbar{display:none}
+  .pares li{scroll-snap-align:start}
+}
