@@ -28,7 +28,6 @@
     "barbearia-palhares": "2026-12-22T16:05:00-03:00",
     "espaco-pet-e-gato": "2026-12-22T16:10:00-03:00",
     "blend-beauty-hair": "2026-12-22T16:20:00-03:00",
-    "taty-makeup-hair": "2026-12-22T16:25:00-03:00",
     "dumah-lash": "2026-12-22T16:30:00-03:00",
     "agro-veterinaria-mundo-animal": "2026-12-22T16:40:00-03:00",
     "esmalteria-imperio-elegance": "2026-12-23T18:00:00-03:00",
