@@ -137,7 +137,7 @@
     "lindo-espaco-de-beleza": "2026-12-17T15:00:00-03:00",
     "ef-beauty-saloon": "2026-12-17T15:00:00-03:00",
     "daiane-souza-hair": "2026-12-17T15:00:00-03:00",
-    "jc-joelma-cristina-studio-beauty": "2026-12-17T15:00:00-03:00",
+    "jc-joelma-cristina-studio-beauty": "2026-12-23T21:00:00-03:00",
     "belas-unhas-e-depilacao": "2026-12-17T15:00:00-03:00",
     "ingrid-cristina-hair": "2026-12-17T15:00:00-03:00",
     "studio-emilly-itapoa": "2026-12-17T15:00:00-03:00",
