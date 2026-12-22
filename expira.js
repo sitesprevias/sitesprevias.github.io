@@ -4,6 +4,17 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 22/12 (unhas) + 2 que sobraram do lote de cílios, envio previsto 22/12 à tarde
+    "ana-sousa-nails": "2026-12-25T18:00:00-03:00",
+    "enfermeira-das-unhas": "2026-12-25T18:00:00-03:00",
+    "aline-rodrigues-unhas": "2026-12-25T18:00:00-03:00",
+    "bellas-unhas-guara": "2026-12-25T18:00:00-03:00",
+    "studio-juliana-marques": "2026-12-25T18:00:00-03:00",
+    "luana-mota-studio": "2026-12-25T18:00:00-03:00",
+    "espaco-camila-braga": "2026-12-25T18:00:00-03:00",
+    "paula-thalia-unhas": "2026-12-25T18:00:00-03:00",
+    "studio-karol-cilios": "2026-12-25T18:00:00-03:00",
+    "patricia-costa-beauty-studio": "2026-12-25T18:00:00-03:00",
     // lote 18/12 (perto da Av. Governador, Vicente Pires), 1ª leva enviada 18/12 16h36-17h11
     "juliana-mega-hair-fera": "2026-12-21T16:40:00-03:00",
     "studio-elizabete-miqueletti": "2026-12-21T16:45:00-03:00",
