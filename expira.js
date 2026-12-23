@@ -4,6 +4,26 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 23/12 (misto, 15 + 4 reservas), envio 23/12 a partir das 8h
+    "barbearia-faixa-preta": "2026-12-26T12:00:00-03:00",
+    "barbearia-imperio-114": "2026-12-26T12:00:00-03:00",
+    "belapele-estetica": "2026-12-26T12:00:00-03:00",
+    "cariocax-beauty": "2026-12-26T12:00:00-03:00",
+    "edilene-machado-estetica": "2026-12-26T12:00:00-03:00",
+    "estetica-requinte": "2026-12-26T12:00:00-03:00",
+    "luana-sales-estetica-facial": "2026-12-26T12:00:00-03:00",
+    "mary-help-cabeleireira": "2026-12-26T12:00:00-03:00",
+    "mm-studio": "2026-12-26T12:00:00-03:00",
+    "rosy-montalvao-studio": "2026-12-26T12:00:00-03:00",
+    "studio-anna-gomez": "2026-12-26T12:00:00-03:00",
+    "studio-az-irmas": "2026-12-26T12:00:00-03:00",
+    "studio-barbearia-recanto": "2026-12-26T12:00:00-03:00",
+    "studio-iasmim-rodrigues": "2026-12-26T12:00:00-03:00",
+    "studio-lilian-carvalho": "2026-12-26T12:00:00-03:00",
+    "studio-luana-cristina": "2026-12-26T12:00:00-03:00",
+    "taliban-barber": "2026-12-26T12:00:00-03:00",
+    "studio-paloma-rodrigues": "2026-12-26T12:00:00-03:00",
+    "day-nail-designer": "2026-12-26T12:00:00-03:00",
     // Essence Odonto (Águas Claras), envio 22/12 à tarde
     "essence-odonto": "2026-12-25T18:00:00-03:00",
     // lote 22/12 (unhas) + 2 que sobraram do lote de cílios, envio previsto 22/12 à tarde
