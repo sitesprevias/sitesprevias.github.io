@@ -653,7 +653,7 @@ tick(); setInterval(tick, 30000);
 const pv = { usar: false }, ideia = () => "";
 
 // serviços
-const IC = {"corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>", "barba": "<rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"1\" transform=\"rotate(-35 12 12)\"/><path d=\"M9 14l2 2\"/>", "maquina": "<path d=\"M8 8h8v11a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 8V4M10.700 8V4M13.300 8V4M16 8V4M12 12v3\"/>"};
+const IC = {"maquina": "<path d=\"M8 8h8v11a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 8V4M10.700 8V4M13.300 8V4M16 8V4M12 12v3\"/>", "corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>", "barba": "<rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"1\" transform=\"rotate(-35 12 12)\"/><path d=\"M9 14l2 2\"/>"};
 const SERV = [{"id": "cortedecabelo", "nome": "Corte", "titulo": "Corte de cabelo", "sub": "a consultar", "desc": "Do jeito que você pedir.", "preco": null, "ic": "corte"}, {"id": "degradê", "nome": "Degradê", "titulo": "Degradê", "sub": "a consultar", "desc": "Baixo, médio ou alto, sem marca entre as alturas.", "preco": null, "ic": "maquina"}, {"id": "barba", "nome": "Barba", "titulo": "Barba", "sub": "a consultar", "desc": "Alinhada no desenho do rosto.", "preco": null, "ic": "barba"}, {"id": "corteinfantil", "nome": "Corte infantil", "titulo": "Corte infantil", "sub": "a consultar", "desc": "Para a criançada, com paciência.", "preco": null, "ic": "corte"}];
 // horário de cada dia da semana (0 = domingo)
 const HOR = {"1": [8.0, 20.0], "2": [8.0, 20.0], "3": [8.0, 18.0], "4": [8.0, 20.0], "5": [8.0, 20.0], "6": [8.0, 20.0], "0": [8.0, 14.0]};
