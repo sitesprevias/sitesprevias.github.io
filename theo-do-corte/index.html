@@ -462,14 +462,13 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <span><b>Théo do Corte</b><small>Barbearia</small></span>
     </a>
     <span class="nav-status"><i></i><span id="clock">Santa Maria</span></span>
-    <nav class="nav-links" aria-label="Seções"><a href="#cores">Degradê</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <nav class="nav-links" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
     <a href="#agendar" class="btn btn--gold">Agendar</a>
   </div>
 </header>
 
 <main id="topo">
 <section class="hero" aria-labelledby="h1">
-  <div class="leque" id="leque" aria-hidden="true"></div>
   <canvas id="aurora" aria-hidden="true"></canvas>
   <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 40 L300 18 L460 110 L760 20 L930 120 L1210 30"/></svg>
   <div class="wrap">
@@ -495,22 +494,6 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <div><h3>Endereço</h3><p>Quadra 100, Conjunto S, Casa 6<br>Santa Maria</p></div>
       <div><h3>Horário</h3><p>Seg a sex · 9h às 20h<br>Sáb · 8h às 20h<br>Dom fechado</p></div>
       <div><h3>No Google</h3><p>Nota 5,0 · 92 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Th%C3%A9o%20do%20Corte%20Barbershop%20Santa%20Maria%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
-    </div>
-  </div>
-</section>
-
-<section id="cores">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><h2 class="display h-sec rv">Monte o<br>degradê.</h2></div>
-      <p class="rv">Escolha a altura, a lateral e o comprimento em cima. O desenho mostra o fio e a ideia vai junto no pedido do WhatsApp.</p>
-    </div>
-    <div class="prova rv" id="prova">
-      <div class="prova-v" id="provaV" role="img" aria-label="Desenho do degradê com a altura e os comprimentos escolhidos"></div>
-      <div class="prova-c">
-        <div id="provaOps" class="prova-ops"></div>
-        <a href="#agendar" class="btn btn--gold" id="usarCor">Agendar com esse corte</a>
-      </div>
     </div>
   </div>
 </section>
@@ -655,48 +638,10 @@ tick(); setInterval(tick, 30000);
   new IntersectionObserver(([e]) => { on = e.isIntersecting; if(on && !reduce){ cancelAnimationFrame(raf); raf = requestAnimationFrame(loop); } }).observe(c);
 })();
 
-const TOPO_CORES = ["#7a1626", "#c98a7c", "#9c1c30", "#ce7d77", "#5a0f1f"];
-// degradê desenhado fio a fio: servem ao topo e ao "monte o degradê"
-const suave = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
-function fios(alt, lado, topo, box, n, w, h){
-  let s = "", r = 11; const rnd = () => (r = (r * 16807) % 2147483647) / 2147483647;
-  for(let i = 0; i < n; i++){
-    const t = i / (n - 1), x = t * w, base = lado + (topo - lado) * suave((t - alt) / .34), L = Math.max(1.5, base * (.93 + rnd() * .14));
-    const lean = L * .34, o = .5 + rnd() * .5;
-    s += `<path d="M${x.toFixed(1)} ${h}q${(lean * .1).toFixed(1)} ${(-L * .6).toFixed(1)} ${lean.toFixed(1)} ${(-L).toFixed(1)}" stroke-opacity="${o.toFixed(2)}"/>`;
-    if(i % 12 === 11 && i < n - 1) s += `</g><g class="un" style="--i:${(i / 12).toFixed(0)}">`;
-  }
-  return `<svg viewBox="${box}" aria-hidden="true"><defs><linearGradient id="gf${n}" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${h}" y2="${h - topo}"><stop offset="0" stop-color="var(--gold-deep)"/><stop offset=".55" stop-color="var(--gold)"/><stop offset="1" stop-color="var(--gold-pale)"/></linearGradient></defs>
-    <g fill="none" stroke="url(#gf${n})" stroke-width="${(w / n * .62).toFixed(2)}" stroke-linecap="round"><g class="un" style="--i:0">${s}</g></g>
-    <path d="M0 ${h + 3}H${w}" stroke="var(--gold)" stroke-opacity=".5" stroke-width="1.5"/></svg>`;
-}
-const ARTE = {
-  topo: () => fios(.2, 3, 205, "0 0 560 250", 120, 480, 244),
-  grupos: [["alt","Degradê",[["Baixo"],["Médio"],["Alto"]], 1], ["lado","Lateral",[["Na zero"],["Pente 1"],["Pente 2"],["Pente 3"]]], ["topo","Em cima",[["Curto"],["Médio"],["Comprido"]], 1]],
-  desenha: s => fios({ Baixo: .1, "Médio": .3, Alto: .52 }[s.alt], { "Na zero": 1.5, "Pente 1": 9, "Pente 2": 18, "Pente 3": 28 }[s.lado], { Curto: 80, "Médio": 135, Comprido: 200 }[s.topo], "0 0 540 236", 110, 470, 222),
-  ideia: s => "degradê " + s.alt.toLowerCase() + ", lateral " + (s.lado === "Na zero" ? "na zero" : "no " + s.lado.toLowerCase()) + ", " + s.topo.toLowerCase() + " em cima"
-};
-$("#leque").innerHTML = ARTE.topo();
-
-// a cliente monta a ideia e ela vai junto no pedido
-const pv = { hex: {}, usar: false };
-ARTE.grupos.forEach(([k,,ops,ini = 0]) => { pv[k] = ops[ini][0]; pv.hex[k] = ops[ini][1]; });
-$("#provaOps").innerHTML = ARTE.grupos.map(([k,rot,ops]) => ops[0][1]
-  ? `<fieldset><legend>${rot}<b data-lbl="${k}"></b></legend><div class="cores">${ops.map(o => `<button type="button" data-k="${k}" data-v="${o[0]}" data-hex="${o[1]}" style="--c:${o[1]}" aria-label="${o[0]}"></button>`).join("")}</div></fieldset>`
-  : `<fieldset><legend>${rot}</legend><div class="ops">${ops.map(o => `<button type="button" data-k="${k}" data-v="${o[0]}">${o[0]}</button>`).join("")}</div></fieldset>`).join("");
-const ideia = () => ARTE.ideia(pv);
-function pinta(){
-  $("#provaV").innerHTML = ARTE.desenha(pv); if(ARTE.luz) $("#prova").style.setProperty("--esm", ARTE.luz(pv));
-  $$("#provaOps [data-k]").forEach(b => b.setAttribute("aria-pressed", pv[b.dataset.k] === b.dataset.v));
-  $$("#provaOps [data-lbl]").forEach(b => b.textContent = pv[b.dataset.lbl]);
-}
-$("#prova").addEventListener("click", e => { const b = e.target.closest("[data-k]");
-  if(b){ pv[b.dataset.k] = b.dataset.v; if(b.dataset.hex) pv.hex[b.dataset.k] = b.dataset.hex; pinta(); if(pv.usar) upd(); }
-  if(e.target.closest("#usarCor")){ pv.usar = true; upd(); } });
-pinta();
+const pv = { usar: false }, ideia = () => "";
 
 // serviços
-const IC = {"barba": "<rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"1\" transform=\"rotate(-35 12 12)\"/><path d=\"M9 14l2 2\"/>", "gota": "<path d=\"M12 3c3 4.500 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6.500 6-11z\"/><path d=\"M9.500 15a2.500 2.500 0 0 0 2.500 2.500\"/>", "maquina": "<path d=\"M8 8h8v11a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 8V4M10.700 8V4M13.300 8V4M16 8V4M12 12v3\"/>", "corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>"};
+const IC = {"gota": "<path d=\"M12 3c3 4.500 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6.500 6-11z\"/><path d=\"M9.500 15a2.500 2.500 0 0 0 2.500 2.500\"/>", "corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>", "barba": "<rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"1\" transform=\"rotate(-35 12 12)\"/><path d=\"M9 14l2 2\"/>", "maquina": "<path d=\"M8 8h8v11a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 8V4M10.700 8V4M13.300 8V4M16 8V4M12 12v3\"/>"};
 const SERV = [{"id": "cortedecabelo", "nome": "Corte", "titulo": "Corte de cabelo", "sub": "a consultar", "desc": "Do jeito que você pedir.", "preco": null, "ic": "corte"}, {"id": "degradê", "nome": "Degradê", "titulo": "Degradê", "sub": "a consultar", "desc": "Baixo, médio ou alto, sem marca entre as alturas.", "preco": null, "ic": "maquina"}, {"id": "barba", "nome": "Barba", "titulo": "Barba", "sub": "a consultar", "desc": "Alinhada no desenho do rosto.", "preco": null, "ic": "barba"}, {"id": "pinturadecabelo", "nome": "Pintura", "titulo": "Pintura de cabelo", "sub": "a consultar", "desc": "Mude ou disfarce a cor do cabelo.", "preco": null, "ic": "gota"}];
 // horário de cada dia da semana (0 = domingo)
 const HOR = {"1": [9.0, 20.0], "2": [9.0, 20.0], "3": [9.0, 20.0], "4": [9.0, 20.0], "5": [9.0, 20.0], "6": [8.0, 20.0], "0": null};
@@ -753,7 +698,7 @@ setDay(days.find(d => !d.off).k);
 // topo sólido, botão flutuante some no painel
 const nav = $("#nav"), fl = $("#waFloat");
 function onScroll(){ nav.classList.toggle("solid", scrollY > 40);
-  const r = $("#agendar").getBoundingClientRect(); const q = $("#cores").getBoundingClientRect(), dentro = b => b.top < innerHeight * .7 && b.bottom > innerHeight * .3; fl.classList.toggle("hide", dentro(r) || dentro(q)); }
+  const r = $("#agendar").getBoundingClientRect(); const dentro = b => b.top < innerHeight * .7 && b.bottom > innerHeight * .3; fl.classList.toggle("hide", dentro(r)); }
 addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
 // revelar ao rolar

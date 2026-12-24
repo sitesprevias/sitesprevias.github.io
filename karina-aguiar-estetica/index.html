@@ -453,14 +453,13 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <span><b>Karina Aguiar</b><small>Massoterapia e estética</small></span>
     </a>
     <span class="nav-status"><i></i><span id="clock">Gama</span></span>
-    <nav class="nav-links" aria-label="Seções"><a href="#cores">Seu cuidado</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <nav class="nav-links" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
     <a href="#agendar" class="btn btn--gold">Agendar</a>
   </div>
 </header>
 
 <main id="topo">
 <section class="hero" aria-labelledby="h1">
-  <div class="leque" id="leque" aria-hidden="true"></div>
   <canvas id="aurora" aria-hidden="true"></canvas>
   <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 60 C180 -30 330 150 560 78 S880 -20 1210 88"/></svg>
   <div class="wrap">
@@ -486,22 +485,6 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <div><h3>Endereço</h3><p>Quadra 18, CL 18, Lote 5<br>Setor Leste, Gama</p></div>
       <div><h3>Horário</h3><p>Ter a sex · 9h às 19h<br>Sáb · 9h às 15h<br>Seg e dom fechado</p></div>
       <div><h3>No Google</h3><p>Nota 5,0 · 32 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Karina%20Aguiar%20Massoterapia%20e%20Est%C3%A9tica%20Setor%20Leste%2C%20Gama%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
-    </div>
-  </div>
-</section>
-
-<section id="cores">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><h2 class="display h-sec rv">Conte como<br>quer sair.</h2></div>
-      <p class="rv">Diga onde, para quê e o toque que você prefere. Vai junto no pedido do WhatsApp, e a Karina indica o melhor atendimento.</p>
-    </div>
-    <div class="prova rv" id="prova">
-      <div class="prova-v" id="provaV" role="img" aria-label="Desenho de gotas e ondas na água que muda com as escolhas"></div>
-      <div class="prova-c">
-        <div id="provaOps" class="prova-ops"></div>
-        <a href="#agendar" class="btn btn--gold" id="usarCor">Agendar com esse cuidado</a>
-      </div>
     </div>
   </div>
 </section>
@@ -646,44 +629,10 @@ tick(); setInterval(tick, 30000);
   new IntersectionObserver(([e]) => { on = e.isIntersecting; if(on && !reduce){ cancelAnimationFrame(raf); raf = requestAnimationFrame(loop); } }).observe(c);
 })();
 
-const TOPO_CORES = ["#7a1626", "#c98a7c", "#9c1c30", "#9db98a", "#5a0f1f"];
-const ONDE = ["Corpo todo", "Pernas", "Costas", "Barriga"], QUERO = ["Relaxar", "Ficar leve", "Soltar o corpo"];
-// gota e ondas na água: servem ao topo e ao "conte como quer sair"
-let gid = 0;
-function agua(n, aneis, forca, box, cor){
-  const id = "ag" + (gid++), xs = { 1: [240], 2: [150, 335], 3: [105, 245, 385] }[n]; let s = "";
-  xs.forEach((x, j) => { const y = 176 + (j % 2) * 16;
-    let a = ""; for(let i = 0; i < aneis; i++){ const k = (i + 1) / aneis, rx = 16 + k * (n === 1 ? 215 : n === 2 ? 150 : 118); a += `<ellipse cx="${x}" cy="${y}" rx="${rx.toFixed(1)}" ry="${(rx * .24).toFixed(1)}" stroke-opacity="${((1 - k * .82) * .95).toFixed(2)}" stroke-width="${(forca * (1.25 - k * .7)).toFixed(2)}"/>`; }
-    s += `<g class="un" style="--i:${j * 2}" fill="none" stroke="${cor}">${a}</g><g class="un" style="--i:${j * 2 + 3}"><path d="M${x} ${y - 146 + j * 8}c17 30 30 48 30 68a30 30 0 0 1-60 0c0-20 13-38 30-68z" fill="url(#${id})"/><path d="M${x - 15} ${y - 74 + j * 8}c1 9 6 15 13 18" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/><ellipse cx="${x + 9}" cy="${y - 92 + j * 8}" rx="3" ry="6" fill="#fff" opacity=".5"/></g>`; });
-  return `<svg viewBox="${box}" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="var(--gold-pale)"/><stop offset=".5" stop-color="${cor}"/><stop offset="1" stop-color="var(--gold-deep)"/></linearGradient></defs>${s}</svg>`;
-}
-const ARTE = {
-  topo: () => agua(1, 9, 2, "10 20 460 230", "var(--gold)"),
-  grupos: [["onde","Onde",ONDE.map(x => [x])], ["quero","Quero",QUERO.map(x => [x])], ["toque","Toque",[["Suave"],["Médio"],["Firme"]]]],
-  desenha: s => agua({ "Corpo todo": 3, Rosto: 1, Costas: 2, Pernas: 2, Barriga: 1 }[s.onde], { Suave: 5, "Médio": 8, Firme: 12 }[s.toque], { Suave: 1.3, "Médio": 2, Firme: 2.8 }[s.toque], "0 16 480 236", "var(--gold)"),
-  ideia: s => s.onde.toLowerCase() + ", quero " + s.quero.toLowerCase() + ", toque " + s.toque.toLowerCase()
-};
-$("#leque").innerHTML = ARTE.topo();
-
-// a cliente monta a ideia e ela vai junto no pedido
-const pv = { hex: {}, usar: false };
-ARTE.grupos.forEach(([k,,ops,ini = 0]) => { pv[k] = ops[ini][0]; pv.hex[k] = ops[ini][1]; });
-$("#provaOps").innerHTML = ARTE.grupos.map(([k,rot,ops]) => ops[0][1]
-  ? `<fieldset><legend>${rot}<b data-lbl="${k}"></b></legend><div class="cores">${ops.map(o => `<button type="button" data-k="${k}" data-v="${o[0]}" data-hex="${o[1]}" style="--c:${o[1]}" aria-label="${o[0]}"></button>`).join("")}</div></fieldset>`
-  : `<fieldset><legend>${rot}</legend><div class="ops">${ops.map(o => `<button type="button" data-k="${k}" data-v="${o[0]}">${o[0]}</button>`).join("")}</div></fieldset>`).join("");
-const ideia = () => ARTE.ideia(pv);
-function pinta(){
-  $("#provaV").innerHTML = ARTE.desenha(pv); if(ARTE.luz) $("#prova").style.setProperty("--esm", ARTE.luz(pv));
-  $$("#provaOps [data-k]").forEach(b => b.setAttribute("aria-pressed", pv[b.dataset.k] === b.dataset.v));
-  $$("#provaOps [data-lbl]").forEach(b => b.textContent = pv[b.dataset.lbl]);
-}
-$("#prova").addEventListener("click", e => { const b = e.target.closest("[data-k]");
-  if(b){ pv[b.dataset.k] = b.dataset.v; if(b.dataset.hex) pv.hex[b.dataset.k] = b.dataset.hex; pinta(); if(pv.usar) upd(); }
-  if(e.target.closest("#usarCor")){ pv.usar = true; upd(); } });
-pinta();
+const pv = { usar: false }, ideia = () => "";
 
 // serviços
-const IC = {"gota": "<path d=\"M12 3c3 4.500 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6.500 6-11z\"/><path d=\"M9.500 15a2.500 2.500 0 0 0 2.500 2.500\"/>", "sobra": "<path d=\"M3 13c4-6 11-7 18-3-6-1-12 0-18 3zM7 18c3 1.500 7 1.500 10 0\"/>", "pedra": "<ellipse cx=\"12\" cy=\"18\" rx=\"8\" ry=\"3\"/><ellipse cx=\"12\" cy=\"12.500\" rx=\"6\" ry=\"2.500\"/><ellipse cx=\"12\" cy=\"7.500\" rx=\"4\" ry=\"2\"/>"};
+const IC = {"pedra": "<ellipse cx=\"12\" cy=\"18\" rx=\"8\" ry=\"3\"/><ellipse cx=\"12\" cy=\"12.500\" rx=\"6\" ry=\"2.500\"/><ellipse cx=\"12\" cy=\"7.500\" rx=\"4\" ry=\"2\"/>", "gota": "<path d=\"M12 3c3 4.500 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6.500 6-11z\"/><path d=\"M9.500 15a2.500 2.500 0 0 0 2.500 2.500\"/>", "sobra": "<path d=\"M3 13c4-6 11-7 18-3-6-1-12 0-18 3zM7 18c3 1.500 7 1.500 10 0\"/>"};
 const SERV = [{"id": "drenagemlinfática", "nome": "Drenagem", "titulo": "Drenagem linfática", "sub": "a consultar", "desc": "Movimentos leves e ritmados.", "preco": null, "ic": "gota"}, {"id": "massoterapia", "nome": "Massoterapia", "titulo": "Massoterapia", "sub": "a consultar", "desc": "Massagem para o corpo cansado.", "preco": null, "ic": "pedra"}, {"id": "designdesobrancelha", "nome": "Sobrancelha", "titulo": "Design de sobrancelha", "sub": "a consultar", "desc": "Desenhada para o formato do seu rosto.", "preco": null, "ic": "sobra"}];
 // horário de cada dia da semana (0 = domingo)
 const HOR = {"1": null, "2": [9.0, 19.0], "3": [9.0, 19.0], "4": [9.0, 19.0], "5": [9.0, 19.0], "6": [9.0, 15.0], "0": null};
@@ -740,7 +689,7 @@ setDay(days.find(d => !d.off).k);
 // topo sólido, botão flutuante some no painel
 const nav = $("#nav"), fl = $("#waFloat");
 function onScroll(){ nav.classList.toggle("solid", scrollY > 40);
-  const r = $("#agendar").getBoundingClientRect(); const q = $("#cores").getBoundingClientRect(), dentro = b => b.top < innerHeight * .7 && b.bottom > innerHeight * .3; fl.classList.toggle("hide", dentro(r) || dentro(q)); }
+  const r = $("#agendar").getBoundingClientRect(); const dentro = b => b.top < innerHeight * .7 && b.bottom > innerHeight * .3; fl.classList.toggle("hide", dentro(r)); }
 addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
 // revelar ao rolar

@@ -465,14 +465,13 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <span><b>Anna Gomez</b><small>Lash designer</small></span>
     </a>
     <span class="nav-status"><i></i><span id="clock">Recanto das Emas</span></span>
-    <nav class="nav-links" aria-label="Seções"><a href="#cores">Olhar</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <nav class="nav-links" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
     <a href="#agendar" class="btn btn--gold">Agendar</a>
   </div>
 </header>
 
 <main id="topo">
 <section class="hero" aria-labelledby="h1">
-  <div class="leque" id="leque" aria-hidden="true"></div>
   <canvas id="aurora" aria-hidden="true"></canvas>
   <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 60 C180 -30 330 150 560 78 S880 -20 1210 88"/></svg>
   <div class="wrap">
@@ -498,22 +497,6 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <div><h3>Endereço</h3><p>Quadra 401, Conjunto 19, Casa 6<br>Recanto das Emas</p></div>
       <div><h3>Horário</h3><p>Seg a sáb · 9h às 19h<br>Dom · 9h às 13h</p></div>
       <div><h3>No Google</h3><p>Nota 5,0 · 38 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Studio%20Anna%20Gomez%20Lash%20Designer%20Recanto%20das%20Emas%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
-    </div>
-  </div>
-</section>
-
-<section id="cores">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><h2 class="display h-sec rv">Monte o olhar<br>antes de vir.</h2></div>
-      <p class="rv">Escolha o que combina com você. A ideia vai junto no pedido do WhatsApp, e a Anna ajusta ao seu rosto.</p>
-    </div>
-    <div class="prova rv" id="prova">
-      <div class="prova-v" id="provaV" role="img" aria-label="Desenho do olhar com as opções escolhidas"></div>
-      <div class="prova-c">
-        <div id="provaOps" class="prova-ops"></div>
-        <a href="#agendar" class="btn btn--gold" id="usarCor">Agendar com esse olhar</a>
-      </div>
     </div>
   </div>
 </section>
@@ -658,54 +641,7 @@ tick(); setInterval(tick, 30000);
   new IntersectionObserver(([e]) => { on = e.isIntersecting; if(on && !reduce){ cancelAnimationFrame(raf); raf = requestAnimationFrame(loop); } }).observe(c);
 })();
 
-const TOPO_CORES = ["#7a1626", "#c98a7c", "#9c1c30", "#c78fd0", "#5a0f1f"];
-const MODO_OLHAR = "cilios", EFEITOS = ["Sirena", "Natural", "Boneca", "Gatinho"];
-// olhar desenhado fio a fio: serve ao topo e ao "monte o olhar"
-function olhar(o, box){
-  let s = "", r = 9; const rnd = () => (r = (r * 16807) % 2147483647) / 2147483647, q = (a,b,c,t) => (1-t)*(1-t)*a + 2*(1-t)*t*b + t*t*c;
-  // cílios
-  const n = { "Clássico": 30, "Híbrido": 46, Volume: 66 }[o.vol], perf = { Natural: t => .62 + .38 * Math.sin(t * 3.14), Boneca: t => .42 + .72 * Math.pow(Math.sin(t * 3.14), 2.2), Gatinho: t => .4 + .82 * Math.pow(t, 1.5), Sirena: t => (.5 + .5 * Math.pow(t, 1.1)) * (Math.floor(t * 9.99) % 2 ? .62 : 1.12) }[o.efe];
-  let c = "";
-  for(let i = 0; i < n; i++){ const t = (i + .5) / n, x = q(70, 235, 410, t), y = q(150, 212, 138, t), L = o.comp * perf(t) * (.94 + rnd() * .12), a = (-58 + t * 122 + (rnd() - .5) * 5) * Math.PI / 180;
-    const dx = Math.sin(a) * L, dy = Math.cos(a) * L; c += `<path d="M${x.toFixed(1)} ${y.toFixed(1)}q${(dx * .28).toFixed(1)} ${(dy * .72).toFixed(1)} ${dx.toFixed(1)} ${(dy * .8).toFixed(1)}"/>`; }
-  // sobrancelha
-  const arco = { Natural: 34, Arqueada: 6, Reta: 58 }[o.sob], alt = { Fina: 11, "Média": 17, Cheia: 24 }[o.esp], m = Math.round(70 + alt * 5); let b = "";
-  for(let i = 0; i < m; i++){ const t = Math.pow(i / m, .92), x = q(74, 285, 440, t), y = q(78, arco - 14, 74 + (o.sob === "Reta" ? -8 : 6), t), g = alt * (t < .12 ? .7 + t * 2.5 : t > .55 ? 1 - (t - .55) * 1.9 : 1), v = (rnd() - .5) * g;
-    const a = (-68 + t * 78) * Math.PI / 180, L = 15 * (1 - t * .3); b += `<path d="M${x.toFixed(1)} ${(y + v + 4).toFixed(1)}q${(Math.cos(a) * L * .4).toFixed(1)} ${(Math.sin(a) * L * .6).toFixed(1)} ${(Math.cos(a) * L).toFixed(1)} ${(Math.sin(a) * L * .7).toFixed(1)}" stroke-opacity="${(.6 + rnd() * .4).toFixed(2)}"/>`; }
-  return `<svg viewBox="${box}" aria-hidden="true"><g fill="none" stroke-linecap="round"><g class="un" style="--i:0" stroke="${o.corS}" stroke-width="2.1">${b}</g>
-    <g class="un" style="--i:3"><path d="M70 150Q235 212 410 138" stroke="${o.corC}" stroke-width="4"/><path d="M84 128Q235 172 400 116" stroke="${o.corC}" stroke-opacity=".35" stroke-width="1.6"/><g stroke="${o.corC}" stroke-width="${o.vol === "Volume" ? 1.7 : 2.1}">${c}</g></g></g></svg>`;
-}
-const base = { vol: "Híbrido", efe: "Gatinho", comp: 62, sob: "Natural", esp: "Média", corS: "var(--gold)", corC: "var(--gold-pale)" };
-const baixa = s => s.toLowerCase();
-const ARTE = MODO_OLHAR === "cilios" ? {
-  topo: () => olhar({ ...base, vol: "Volume" }, "50 0 400 250"),
-  grupos: [["efe","Efeito",EFEITOS.map(x => [x])], ["vol","Volume",[["Clássico"],["Híbrido"],["Volume"]]], ["comp","Tamanho",[["Curto"],["Médio"],["Longo"]]]],
-  desenha: s => olhar({ ...base, efe: s.efe, vol: s.vol, comp: { Curto: 40, "Médio": 56, Longo: 74 }[s.comp], corS: "#4a2d20", corC: "#1c100c" }, "50 0 400 270"),
-  ideia: s => "cílios " + { Natural: "naturais", Boneca: "efeito boneca", Gatinho: "efeito gatinho", Sirena: "modelo sirena" }[s.efe] + ", " + (s.vol === "Volume" ? "volume cheio" : baixa(s.vol)) + ", tamanho " + baixa(s.comp)
-} : {
-  topo: () => olhar({ ...base, esp: "Cheia" }, "50 0 400 250"),
-  grupos: [["tom","Tom",[["Castanho médio","#573524"],["Castanho claro","#7d5236"],["Castanho escuro","#33201a"],["Preto suave","#1f1715"]]], ["sob","Formato",[["Natural"],["Arqueada"],["Reta"]]], ["esp","Espessura",[["Média"],["Fina"],["Cheia"]]]],
-  desenha: s => olhar({ ...base, sob: s.sob, esp: s.esp, vol: "Clássico", efe: "Natural", comp: 34, corS: s.hex.tom, corC: "#1c100c" }, "50 0 400 250"),
-  ideia: s => "sobrancelha " + baixa(s.sob) + ", " + baixa(s.esp) + ", tom " + baixa(s.tom)
-};
-$("#leque").innerHTML = ARTE.topo();
-
-// a cliente monta a ideia e ela vai junto no pedido
-const pv = { hex: {}, usar: false };
-ARTE.grupos.forEach(([k,,ops,ini = 0]) => { pv[k] = ops[ini][0]; pv.hex[k] = ops[ini][1]; });
-$("#provaOps").innerHTML = ARTE.grupos.map(([k,rot,ops]) => ops[0][1]
-  ? `<fieldset><legend>${rot}<b data-lbl="${k}"></b></legend><div class="cores">${ops.map(o => `<button type="button" data-k="${k}" data-v="${o[0]}" data-hex="${o[1]}" style="--c:${o[1]}" aria-label="${o[0]}"></button>`).join("")}</div></fieldset>`
-  : `<fieldset><legend>${rot}</legend><div class="ops">${ops.map(o => `<button type="button" data-k="${k}" data-v="${o[0]}">${o[0]}</button>`).join("")}</div></fieldset>`).join("");
-const ideia = () => ARTE.ideia(pv);
-function pinta(){
-  $("#provaV").innerHTML = ARTE.desenha(pv); if(ARTE.luz) $("#prova").style.setProperty("--esm", ARTE.luz(pv));
-  $$("#provaOps [data-k]").forEach(b => b.setAttribute("aria-pressed", pv[b.dataset.k] === b.dataset.v));
-  $$("#provaOps [data-lbl]").forEach(b => b.textContent = pv[b.dataset.lbl]);
-}
-$("#prova").addEventListener("click", e => { const b = e.target.closest("[data-k]");
-  if(b){ pv[b.dataset.k] = b.dataset.v; if(b.dataset.hex) pv.hex[b.dataset.k] = b.dataset.hex; pinta(); if(pv.usar) upd(); }
-  if(e.target.closest("#usarCor")){ pv.usar = true; upd(); } });
-pinta();
+const pv = { usar: false }, ideia = () => "";
 
 // serviços
 const IC = {"cilio": "<path d=\"M3 10c5 6 13 6 18 0M5 12l-2 3M9 14.500L8 18M15 14.500l1 3.500M19 12l2 3M12 15v4\"/>"};
@@ -765,7 +701,7 @@ setDay(days.find(d => !d.off).k);
 // topo sólido, botão flutuante some no painel
 const nav = $("#nav"), fl = $("#waFloat");
 function onScroll(){ nav.classList.toggle("solid", scrollY > 40);
-  const r = $("#agendar").getBoundingClientRect(); const q = $("#cores").getBoundingClientRect(), dentro = b => b.top < innerHeight * .7 && b.bottom > innerHeight * .3; fl.classList.toggle("hide", dentro(r) || dentro(q)); }
+  const r = $("#agendar").getBoundingClientRect(); const dentro = b => b.top < innerHeight * .7 && b.bottom > innerHeight * .3; fl.classList.toggle("hide", dentro(r)); }
 addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
 // revelar ao rolar
