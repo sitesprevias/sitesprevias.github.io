@@ -455,13 +455,14 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <span><b>Fran Pessoa</b><small>Salão de beleza</small></span>
     </a>
     <span class="nav-status"><i></i><span id="clock">Samambaia Sul</span></span>
-    <nav class="nav-links" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <nav class="nav-links" aria-label="Seções"><a href="#galeria">Trabalhos</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
     <a href="#agendar" class="btn btn--gold">Agendar</a>
   </div>
 </header>
 
 <main id="topo">
-<section class="hero" aria-labelledby="h1">
+<section class="hero foto" aria-labelledby="h1">
+  <img class="hero-bg" src="img/01.jpg" alt="" fetchpriority="high">
   <canvas id="aurora" aria-hidden="true"></canvas>
   <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 60 C180 -30 330 150 560 78 S880 -20 1210 88"/></svg>
   <div class="wrap">
@@ -488,6 +489,13 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <div><h3>Horário</h3><p>Ter a sáb · 8h às 18h<br>Seg e dom fechado</p></div>
       <div><h3>No Google</h3><p>Nota 4,9 · 75 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Studio%20Fran%20Pessoa%20Samambaia%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
     </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 class="display h-sec rv">Trabalhos<br>da casa.</h2></div><p class="rv">Fotos de Studio Fran Pessoa. Toque na foto para ampliar.</p></div>
+    <div class="cuts" id="cuts"><article class="cut rv"><button type="button" class="ph" data-lb="img/01.jpg" aria-label="Ampliar foto: Mechas"><img src="img/01.jpg" alt="Mechas, foto de Studio Fran Pessoa" loading="lazy"></button><div class="cut-meta"><span class="n">01</span><h3>Mechas</h3><span class="desc">Trabalho da Fran</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/02.jpg" aria-label="Ampliar foto: Mechas"><img src="img/02.jpg" alt="Mechas, foto de Studio Fran Pessoa" loading="lazy"></button><div class="cut-meta"><span class="n">02</span><h3>Mechas</h3><span class="desc">Trabalho da Fran</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/03.jpg" aria-label="Ampliar foto: Mechas"><img src="img/03.jpg" alt="Mechas, foto de Studio Fran Pessoa" loading="lazy"></button><div class="cut-meta"><span class="n">03</span><h3>Mechas</h3><span class="desc">Trabalho da Fran</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/04.jpg" aria-label="Ampliar foto: Mechas"><img src="img/04.jpg" alt="Mechas, foto de Studio Fran Pessoa" loading="lazy"></button><div class="cut-meta"><span class="n">04</span><h3>Mechas</h3><span class="desc">Ondas e brilho</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/05.jpg" aria-label="Ampliar foto: Mechas"><img src="img/05.jpg" alt="Mechas, foto de Studio Fran Pessoa" loading="lazy"></button><div class="cut-meta"><span class="n">05</span><h3>Mechas</h3><span class="desc">Luzes no comprimento</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/06.jpg" aria-label="Ampliar foto: Mechas"><img src="img/06.jpg" alt="Mechas, foto de Studio Fran Pessoa" loading="lazy"></button><div class="cut-meta"><span class="n">06</span><h3>Mechas</h3><span class="desc">Morena iluminada</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/07.jpg" aria-label="Ampliar foto: Grisalho"><img src="img/07.jpg" alt="Grisalho, foto de Studio Fran Pessoa" loading="lazy"></button><div class="cut-meta"><span class="n">07</span><h3>Grisalho</h3><span class="desc">Corte e luzes</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/08.jpg" aria-label="Ampliar foto: A Fran"><img src="img/08.jpg" alt="A Fran, foto de Studio Fran Pessoa" loading="lazy"></button><div class="cut-meta"><span class="n">08</span><h3>A Fran</h3><span class="desc">Especialista em mechas</span></div></article></div>
   </div>
 </section>
 
@@ -634,7 +642,7 @@ tick(); setInterval(tick, 30000);
 const pv = { usar: false }, ideia = () => "";
 
 // serviços
-const IC = {"corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>", "fios": "<path d=\"M6 3c4 5-3 9 0 18M11 3c4 5-3 9 0 18M16 3c4 5-3 9 0 18\"/>", "mao": "<path d=\"M8 21c-2-2-4-5-4.500-8 0-1 1.400-1.400 2-.5L8 15V5.500a1.500 1.500 0 0 1 3 0V11V4a1.500 1.500 0 0 1 3 0v7V5.500a1.500 1.500 0 0 1 3 0V12V8a1.500 1.500 0 0 1 3 0v6c0 3-1.500 5-3 7z\"/>"};
+const IC = {"mao": "<path d=\"M8 21c-2-2-4-5-4.500-8 0-1 1.400-1.400 2-.5L8 15V5.500a1.500 1.500 0 0 1 3 0V11V4a1.500 1.500 0 0 1 3 0v7V5.500a1.500 1.500 0 0 1 3 0V12V8a1.500 1.500 0 0 1 3 0v6c0 3-1.500 5-3 7z\"/>", "corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>", "fios": "<path d=\"M6 3c4 5-3 9 0 18M11 3c4 5-3 9 0 18M16 3c4 5-3 9 0 18\"/>"};
 const SERV = [{"id": "mechas", "nome": "Mechas", "titulo": "Mechas", "sub": "a consultar", "desc": "Das finas às marcadas, no seu tom.", "preco": null, "ic": "fios"}, {"id": "cortedecabelo", "nome": "Corte", "titulo": "Corte de cabelo", "sub": "a consultar", "desc": "Do jeito que você pedir.", "preco": null, "ic": "corte"}, {"id": "escova", "nome": "Escova", "titulo": "Escova", "sub": "a consultar", "desc": "Cabelo pronto para sair.", "preco": null, "ic": "fios"}, {"id": "manicureepedicure", "nome": "Pé e mão", "titulo": "Manicure e pedicure", "sub": "a consultar", "desc": "Unhas feitas na mesma visita.", "preco": null, "ic": "mao"}];
 // horário de cada dia da semana (0 = domingo)
 const HOR = {"1": null, "2": [8.0, 18.0], "3": [8.0, 18.0], "4": [8.0, 18.0], "5": [8.0, 18.0], "6": [8.0, 18.0], "0": null};

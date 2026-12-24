@@ -459,13 +459,14 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <span><b>Darlla Keyse</b><small>Beauty studio</small></span>
     </a>
     <span class="nav-status"><i></i><span id="clock">Ceilândia</span></span>
-    <nav class="nav-links" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <nav class="nav-links" aria-label="Seções"><a href="#galeria">Trabalhos</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
     <a href="#agendar" class="btn btn--gold">Agendar</a>
   </div>
 </header>
 
 <main id="topo">
-<section class="hero" aria-labelledby="h1">
+<section class="hero foto" aria-labelledby="h1">
+  <img class="hero-bg" src="img/01.jpg" alt="" fetchpriority="high">
   <canvas id="aurora" aria-hidden="true"></canvas>
   <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 60 C180 -30 330 150 560 78 S880 -20 1210 88"/></svg>
   <div class="wrap">
@@ -492,6 +493,13 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <div><h3>Horário</h3><p>Ter · 8h30 às 18h<br>Qua · 8h30 às 17h<br>Qui e sex · 8h30 às 19h30<br>Sáb · 8h30 às 17h<br>Dom · 8h30 às 12h<br>Seg fechado</p></div>
       <div><h3>No Google</h3><p>Nota 5,0 · 111 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Darlla%20Keyse%20Beauty%20Studio%20Ceil%C3%A2ndia%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
     </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 class="display h-sec rv">Trabalhos<br>da casa.</h2></div><p class="rv">Fotos de Darlla Keyse Beauty Studio. Toque na foto para ampliar.</p></div>
+    <div class="cuts" id="cuts"><article class="cut rv"><button type="button" class="ph" data-lb="img/01.jpg" aria-label="Ampliar foto: O studio"><img src="img/01.jpg" alt="O studio, foto de Darlla Keyse Beauty Studio" loading="lazy"></button><div class="cut-meta"><span class="n">01</span><h3>O studio</h3><span class="desc">Recepção</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/02.jpg" aria-label="Ampliar foto: Atendimento"><img src="img/02.jpg" alt="Atendimento, foto de Darlla Keyse Beauty Studio" loading="lazy"></button><div class="cut-meta"><span class="n">02</span><h3>Atendimento</h3><span class="desc">Sala com cliente</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/04.jpg" aria-label="Ampliar foto: Cílios"><img src="img/04.jpg" alt="Cílios, foto de Darlla Keyse Beauty Studio" loading="lazy"></button><div class="cut-meta"><span class="n">03</span><h3>Cílios</h3><span class="desc">Olhar marcado</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/03.jpg" aria-label="Ampliar foto: Volume"><img src="img/03.jpg" alt="Volume, foto de Darlla Keyse Beauty Studio" loading="lazy"></button><div class="cut-meta"><span class="n">04</span><h3>Volume</h3><span class="desc">Cílios e sobrancelha</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/06.jpg" aria-label="Ampliar foto: Cílios"><img src="img/06.jpg" alt="Cílios, foto de Darlla Keyse Beauty Studio" loading="lazy"></button><div class="cut-meta"><span class="n">05</span><h3>Cílios</h3><span class="desc">Fio a fio</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/08.jpg" aria-label="Ampliar foto: Sobrancelha"><img src="img/08.jpg" alt="Sobrancelha, foto de Darlla Keyse Beauty Studio" loading="lazy"></button><div class="cut-meta"><span class="n">06</span><h3>Sobrancelha</h3><span class="desc">Desenho natural</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/05.jpg" aria-label="Ampliar foto: Lábios"><img src="img/05.jpg" alt="Lábios, foto de Darlla Keyse Beauty Studio" loading="lazy"></button><div class="cut-meta"><span class="n">07</span><h3>Lábios</h3><span class="desc">Trabalho do studio</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/07.jpg" aria-label="Ampliar foto: Lábios"><img src="img/07.jpg" alt="Lábios, foto de Darlla Keyse Beauty Studio" loading="lazy"></button><div class="cut-meta"><span class="n">08</span><h3>Lábios</h3><span class="desc">Cor viva</span></div></article></div>
   </div>
 </section>
 
@@ -638,7 +646,7 @@ tick(); setInterval(tick, 30000);
 const pv = { usar: false }, ideia = () => "";
 
 // serviços
-const IC = {"unha": "<path d=\"M7 17C6 10 9 4 12 2c3 2 6 8 5 15-.3 3-2.500 4.500-5 4.500S7.300 20 7 17z\"/><path d=\"M8 11c2.500 1.800 5.500 1.800 8 0\"/>", "cilio": "<path d=\"M3 10c5 6 13 6 18 0M5 12l-2 3M9 14.500L8 18M15 14.500l1 3.500M19 12l2 3M12 15v4\"/>"};
+const IC = {"cilio": "<path d=\"M3 10c5 6 13 6 18 0M5 12l-2 3M9 14.500L8 18M15 14.500l1 3.500M19 12l2 3M12 15v4\"/>", "unha": "<path d=\"M7 17C6 10 9 4 12 2c3 2 6 8 5 15-.3 3-2.500 4.500-5 4.500S7.300 20 7 17z\"/><path d=\"M8 11c2.500 1.800 5.500 1.800 8 0\"/>"};
 const SERV = [{"id": "extensãodecílios", "nome": "Extensão de cílios", "titulo": "Extensão de cílios", "sub": "a consultar", "desc": "Fio a fio, no efeito que você escolher.", "preco": null, "ic": "cilio"}, {"id": "manutençãodecílios", "nome": "Manutenção", "titulo": "Manutenção de cílios", "sub": "a consultar", "desc": "Para manter os cílios sempre cheios.", "preco": null, "ic": "cilio"}, {"id": "unhadefibradevidro", "nome": "Fibra de vidro", "titulo": "Unha de fibra de vidro", "sub": "a consultar", "desc": "Unha alongada com fibra de vidro.", "preco": null, "ic": "unha"}];
 // horário de cada dia da semana (0 = domingo)
 const HOR = {"1": null, "2": [8.5, 18.0], "3": [8.5, 17.0], "4": [8.5, 19.5], "5": [8.5, 19.5], "6": [8.5, 17.0], "0": [8.5, 12.0]};
