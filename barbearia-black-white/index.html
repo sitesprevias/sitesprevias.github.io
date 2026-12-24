@@ -454,7 +454,7 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
 </script>
 <link rel="preload" href="img/logo-traco.png" as="image">
 <script src="img/logo-traco.js"></script>
-<script src="/carregamento/carregamento.js" data-nicho="barbearia" data-nome="Barbearia Black White" data-cor="#b9bec6" data-fundo="#08090a" data-texto="#f8f3ec" data-fonte="Anton" data-traco="img/logo-traco.png"></script>
+<script src="/carregamento/carregamento.js" data-nicho="barbearia" data-nome="Barbearia Black White" data-cor="#deca80" data-fundo="#121214" data-texto="#ffffff" data-fonte="Anton" data-traco="img/logo-traco.png"></script>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -462,16 +462,18 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
 <header class="nav" id="nav">
   <div class="wrap">
     <a href="#topo" class="brand" aria-label="Barbearia Black White, início">
+      <span class="lgc"><img src="img/logo.jpg" alt="" width="42" height="42"></span>
       <span><b>Black White</b><small>Barbearia</small></span>
     </a>
     <span class="nav-status"><i></i><span id="clock">Samambaia Sul</span></span>
-    <nav class="nav-links" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <nav class="nav-links" aria-label="Seções"><a href="#galeria">Trabalhos</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
     <a href="#agendar" class="btn btn--gold">Agendar</a>
   </div>
 </header>
 
 <main id="topo">
-<section class="hero" aria-labelledby="h1">
+<section class="hero foto" aria-labelledby="h1">
+  <img class="hero-bg" src="img/06.jpg" alt="" fetchpriority="high">
   <canvas id="aurora" aria-hidden="true"></canvas>
   <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 40 L300 18 L460 110 L760 20 L930 120 L1210 30"/></svg>
   <div class="wrap">
@@ -498,6 +500,13 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <div><h3>Horário</h3><p>Seg a sáb · 9h às 20h<br>Dom · 9h às 14h</p></div>
       <div><h3>No Google</h3><p>Nota 5,0 · 48 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia%20Black%20White%20Samambaia%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
     </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 class="display h-sec rv">Trabalhos<br>da casa.</h2></div><p class="rv">Fotos de Barbearia Black White. Toque na foto para ampliar.</p></div>
+    <div class="cuts" id="cuts"><article class="cut rv"><button type="button" class="ph" data-lb="img/03.jpg" aria-label="Ampliar foto: Ferramentas"><img src="img/03.jpg" alt="Ferramentas, foto de Barbearia Black White" loading="lazy"></button><div class="cut-meta"><span class="n">01</span><h3>Ferramentas</h3><span class="desc">Bancada organizada</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/05.jpg" aria-label="Ampliar foto: A casa"><img src="img/05.jpg" alt="A casa, foto de Barbearia Black White" loading="lazy"></button><div class="cut-meta"><span class="n">02</span><h3>A casa</h3><span class="desc">Fachada da Black White</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/04.jpg" aria-label="Ampliar foto: Balcão"><img src="img/04.jpg" alt="Balcão, foto de Barbearia Black White" loading="lazy"></button><div class="cut-meta"><span class="n">03</span><h3>Balcão</h3><span class="desc">Prancha com o nome da casa</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/02.jpg" aria-label="Ampliar foto: Cadeira"><img src="img/02.jpg" alt="Cadeira, foto de Barbearia Black White" loading="lazy"></button><div class="cut-meta"><span class="n">04</span><h3>Cadeira</h3><span class="desc">Pronta para o próximo</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/01.jpg" aria-label="Ampliar foto: O salão"><img src="img/01.jpg" alt="O salão, foto de Barbearia Black White" loading="lazy"></button><div class="cut-meta"><span class="n">05</span><h3>O salão</h3><span class="desc">Bancos para esperar</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/06.jpg" aria-label="Ampliar foto: Por dentro"><img src="img/06.jpg" alt="Por dentro, foto de Barbearia Black White" loading="lazy"></button><div class="cut-meta"><span class="n">06</span><h3>Por dentro</h3><span class="desc">Vista do salão</span></div></article></div>
   </div>
 </section>
 
@@ -644,7 +653,7 @@ tick(); setInterval(tick, 30000);
 const pv = { usar: false }, ideia = () => "";
 
 // serviços
-const IC = {"fios": "<path d=\"M6 3c4 5-3 9 0 18M11 3c4 5-3 9 0 18M16 3c4 5-3 9 0 18\"/>", "corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>", "barba": "<rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"1\" transform=\"rotate(-35 12 12)\"/><path d=\"M9 14l2 2\"/>", "maquina": "<path d=\"M8 8h8v11a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 8V4M10.700 8V4M13.300 8V4M16 8V4M12 12v3\"/>"};
+const IC = {"maquina": "<path d=\"M8 8h8v11a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 8V4M10.700 8V4M13.300 8V4M16 8V4M12 12v3\"/>", "fios": "<path d=\"M6 3c4 5-3 9 0 18M11 3c4 5-3 9 0 18M16 3c4 5-3 9 0 18\"/>", "corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>", "barba": "<rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"1\" transform=\"rotate(-35 12 12)\"/><path d=\"M9 14l2 2\"/>"};
 const SERV = [{"id": "cortedecabelo", "nome": "Corte", "titulo": "Corte de cabelo", "sub": "a consultar", "desc": "Do jeito que você pedir.", "preco": null, "ic": "corte"}, {"id": "alisamento", "nome": "Alisamento", "titulo": "Alisamento", "sub": "a consultar", "desc": "Fio alinhado e mais fácil de arrumar.", "preco": null, "ic": "fios"}, {"id": "degradê", "nome": "Degradê", "titulo": "Degradê", "sub": "a consultar", "desc": "Baixo, médio ou alto, sem marca entre as alturas.", "preco": null, "ic": "maquina"}, {"id": "barba", "nome": "Barba", "titulo": "Barba", "sub": "a consultar", "desc": "Alinhada no desenho do rosto.", "preco": null, "ic": "barba"}];
 // horário de cada dia da semana (0 = domingo)
 const HOR = {"1": [9.0, 20.0], "2": [9.0, 20.0], "3": [9.0, 20.0], "4": [9.0, 20.0], "5": [9.0, 20.0], "6": [9.0, 20.0], "0": [9.0, 14.0]};
