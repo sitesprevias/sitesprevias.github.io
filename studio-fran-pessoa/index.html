@@ -1,162 +1,772 @@
-<!doctype html>
-<html lang="pt-BR" style="--acento:#d98f5c;--acento-2:#f5d2b4;--escuro:#0c0a08;--sobre-acento:#0b0b0b">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<script src="/protege.js"></script>
-<script src="/expira.js"></script>
+<meta charset="UTF-8">
+<script src="../protege.js"></script>
+<script src="../expira.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Studio Fran Pessoa · Salão de beleza em Samambaia Sul – DF</title>
-<meta name="description" content="Studio Fran Pessoa, em Samambaia Sul: mechas, corte de cabelo, escova e manicure e pedicure. Agende pelo WhatsApp.">
-<meta name="robots" content="noindex, nofollow">
+<title>Studio Fran Pessoa | Salão de beleza em Samambaia Sul</title>
+<meta name="description" content="Studio Fran Pessoa, na QS 110, em Samambaia Sul: mechas, corte, escova, manicure e pedicure, de terça a sábado. Nota 4,9 no Google com 75 avaliações. Agende pelo WhatsApp.">
 <meta name="theme-color" content="#0c0a08">
-<meta property="og:title" content="Studio Fran Pessoa">
-<meta property="og:description" content="Studio Fran Pessoa, em Samambaia Sul: mechas, corte de cabelo, escova e manicure e pedicure. Agende pelo WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Studio Fran Pessoa · Samambaia Sul">
+<meta property="og:description" content="Especialista em mechas na QS 110 de Samambaia. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&family=Fragment+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0c0a08; --lacquer:#191512; --raised:#211d19; --line:#352e2a;
+  --fg:#f8f3ec; --soft:#dcd4cb; --muted:#a69c94; --faint:#8d847d;
+  --gold:#d98f5c; --gold-pale:#f5d2b4; --gold-deep:#835739; --led:#fff6dc;
+  --f-display:'Marcellus','Optima','Palatino Linotype',serif;
+  --f-body:'Figtree',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --f-mono:'Fragment Mono',ui-monospace,Menlo,Consolas,monospace;
+  --gutter:max(20px,env(safe-area-inset-left,0px));
+  --ease:cubic-bezier(.16,1,.3,1);
+  --sec:clamp(88px,12vw,170px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 var(--gutter)}
+.mono{font-family:var(--f-mono);letter-spacing:.06em}
+.label{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
+.label .dot{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.display{font-family:var(--f-display);font-weight:400;line-height:1.04;letter-spacing:-.022em;margin:0;text-wrap:balance}
+.h-sec{font-size:clamp(2.7rem,10.4vw,6.6rem);margin-top:14px}
+.gold{color:var(--gold)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
-<link rel="preload" href="/m2/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/m2/m2.css">
+/* granulado */
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:no-preference){.grain{animation:grain 1.2s steps(4) infinite}}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(0,0)}}
 
+/* abertura */
+.intro{position:fixed;inset:0;z-index:100;background:var(--ink);display:grid;place-items:center;transition:opacity .7s var(--ease),visibility .7s,filter .7s var(--ease)}
+.intro-box{position:relative;width:150px;height:150px;display:grid;place-items:center;transition:transform .8s var(--ease)}
+.intro svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.intro circle{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:440;stroke-dashoffset:440;animation:ring 1s var(--ease) forwards}
+.intro circle+circle{stroke:rgba(217,143,92,.25);animation-delay:.15s}
+.intro .lgc{width:118px;height:118px;clip-path:inset(100% 0 0 0);animation:fill .8s .85s var(--ease) forwards}
+.intro.off{opacity:0;visibility:hidden;filter:blur(14px)}
+.intro.off .intro-box{transform:scale(1.25)}
+@keyframes ring{to{stroke-dashoffset:0}}
+@keyframes fill{to{clip-path:inset(0 0 0 0)}}
 
-<script type="importmap">{"imports":{"three":"/m2/lib/three.module.min.js"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HairSalon", "name": "Studio Fran Pessoa", "url": "https://sitesprevias.github.io/studio-fran-pessoa/", "telephone": "+5561986253824", "address": {"@type": "PostalAddress", "streetAddress": "QS 110, Conjunto 8, Lote 4", "addressLocality": "Brasília", "addressRegion": "DF", "postalCode": "72302-500", "addressCountry": "BR"}, "geo": {"@type": "GeoCoordinates", "latitude": -15.8735668, "longitude": -48.0745227}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00"}], "sameAs": ["https://www.instagram.com/studio_franpessoa/"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "75"}}</script>
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font-family:var(--f-body);font-weight:700;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid transparent;transition:background .25s,border-color .25s,color .25s,transform .25s var(--ease)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn--gold{background:var(--gold);color:var(--ink)}
+.btn--gold:hover{background:var(--gold-pale)}
+.btn--ghost{border-color:var(--line);color:var(--fg)}
+.btn--ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn:active{transform:scale(.98)}
+
+/* topo */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(12,10,8,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .lgc{width:42px;height:42px;border:1px solid rgba(217,143,92,.5)}
+.lgc{display:block;position:relative;overflow:hidden;border-radius:50%;background:#1d1f24;flex:none}
+.lgc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.brand b{display:block;font-family:var(--f-display);font-weight:400;font-size:1.25rem;line-height:1;letter-spacing:.02em}
+.brand small{display:block;font-family:var(--f-mono);font-size:.62rem;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-top:3px}
+.nav-status{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;display:none;align-items:center;gap:8px}
+.nav-status i{width:6px;height:6px;border-radius:50%;background:var(--gold);display:inline-block}
+.nav-links{display:none;margin-left:auto;gap:26px;font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.nav-links a:hover,.to-top:hover,.contacts a:hover{color:var(--gold)}
+.nav .btn{margin-left:auto;min-height:42px;padding:0 16px;font-size:.74rem}
+@media(min-width:900px){.nav-status{display:flex}.nav-links{display:flex}.nav .btn{margin-left:8px}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:110px 0 48px;overflow:hidden;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2;mix-blend-mode:screen}
+.hero-bg{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;opacity:.32;filter:saturate(.7) contrast(1.05)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,10,8,.55),rgba(12,10,8,.1) 40%,rgba(12,10,8,.92))}
+.led{position:absolute;left:0;right:0;top:64px;width:100%;height:150px;z-index:-1;pointer-events:none}
+.led path{fill:none;stroke:var(--led);stroke-width:2;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(255,236,180,.9)) drop-shadow(0 0 18px rgba(217,143,92,.6))}
+@media (prefers-reduced-motion:no-preference){.led path{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 2.2s .5s var(--ease) forwards}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero-kicker{display:flex;align-items:center;gap:12px;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.hero-kicker .stars{color:var(--gold);letter-spacing:.1em}
+.hero-kicker hr{flex:0 0 40px;border:0;border-top:1px solid var(--faint);margin:0}
+.hero-name{font-family:var(--f-display);font-weight:400;color:var(--gold);font-size:min(26vw,20rem,38svh);white-space:nowrap;line-height:.86;letter-spacing:-.045em;margin-left:-.02em;margin-block:18px 14px;text-transform:uppercase}
+.hero-name span{display:inline-block}
+@media (prefers-reduced-motion:no-preference){.hero-name span{opacity:0}.ready .hero-name span{animation:rise 1s var(--ease) both}.hero-name span:nth-child(2){animation-delay:.06s}.hero-name span:nth-child(3){animation-delay:.12s}.hero-name span:nth-child(4){animation-delay:.18s}.hero-name span:nth-child(5){animation-delay:.24s}}
+@keyframes rise{from{opacity:0;transform:translateY(30%);filter:blur(12px)}to{opacity:1;transform:none;filter:none}}
+.hero-sub{font-size:clamp(1.9rem,7vw,3.7rem)}
+.hero-sub em{font-style:normal;color:var(--gold)}
+.hero-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-row .btn{flex:1 1 220px}
+@media(min-width:700px){.hero-row .btn{flex:0 0 auto}}
+
+/* faixa */
+.ticker{background:var(--gold);color:var(--ink);overflow:hidden;border-block:1px solid var(--gold-deep)}
+.ticker-track{display:flex;width:max-content;gap:0}
+@media (prefers-reduced-motion:no-preference){.ticker-track{animation:marquee 32s linear infinite}}
+.ticker span{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:clamp(1.5rem,4vw,2.3rem);padding:16px 0;white-space:nowrap;display:flex;align-items:center}
+.ticker span::after{content:"";width:.34em;height:.34em;border-radius:50%;background:currentColor;margin:0 26px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* blocos */
+section{padding-top:var(--sec)}
+.strip{display:grid;grid-template-columns:1fr;gap:22px;border-top:1px solid var(--line);margin-top:56px;padding-top:26px}
+@media(min-width:760px){.strip{grid-template-columns:repeat(3,1fr)}}
+.strip h3{font-family:var(--f-mono);font-weight:400;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin:0 0 8px}
+.strip p{font-family:var(--f-mono);font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;margin:0;color:var(--soft)}
+.casa-text{font-size:clamp(1.9rem,5.6vw,4.3rem);line-height:1.2;margin-top:18px}
+.casa-text .w{color:var(--faint);transition:color .25s}
+.casa-text .w.on{color:var(--fg)}
+.casa-text .gold .w.on{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){.casa-text .w{color:inherit}}
+@media (prefers-reduced-motion:no-preference){.cut .ph img,.salao>img{clip-path:inset(100% 0 0 0);transition:clip-path 1.2s var(--ease),transform .9s var(--ease)}.cut.in .ph img,.salao.in>img{clip-path:inset(0 0 0 0)}}
+.chip-img{display:inline-block;width:1.9em;height:.82em;vertical-align:-.02em;border-radius:999px;overflow:hidden;margin:0 .12em;border:1px solid rgba(217,143,92,.5)}
+.chip-img img{width:100%;height:100%;object-fit:cover}
+
+/* cortes */
+.sec-head{display:grid;gap:22px;align-items:end}
+@media(min-width:900px){.sec-head{grid-template-columns:1.3fr 1fr}}
+.sec-head p{color:var(--soft);margin:0;max-width:430px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.filters button{min-height:42px;padding:0 16px;border:1px solid var(--line);font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);transition:background .2s,border-color .2s,color .2s}
+.filters button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.cuts{display:grid;grid-template-columns:1fr;gap:44px;margin-top:48px}
+@media(min-width:700px){.cuts{grid-template-columns:repeat(2,1fr);column-gap:48px}.cut:nth-child(even){margin-top:120px}}
+@media(min-width:1000px){.cuts{grid-template-columns:repeat(3,1fr)}.cut:nth-child(even){margin-top:0}.cut:nth-child(3n+2){margin-top:200px}.cut:nth-child(3n){margin-top:60px}}
+.cut[hidden]{display:none}
+.cut button.ph{display:block;width:100%;aspect-ratio:4/5;overflow:hidden;background:var(--lacquer);position:relative}
+.cut img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.cut button.ph:hover img{transform:scale(1.04)}
+.cut-meta{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin-top:14px;align-items:start}
+.cut-meta .n{font-family:var(--f-mono);font-size:.74rem;color:var(--gold);padding-top:6px}
+.cut-meta h3{font-family:var(--f-display);font-weight:400;font-size:1.7rem;line-height:1.05;margin:0;text-align:right}
+.cut-meta .tag{grid-column:2;justify-self:end;font-family:var(--f-mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:3px 8px}
+.cut-meta .desc{grid-column:1/-1;font-family:var(--f-mono);font-size:.76rem;color:var(--muted)}
+.ph-note{margin-top:34px;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;color:var(--faint)}
+
+/* salão */
+.salao{position:relative;min-height:88svh;display:flex;align-items:flex-end;padding:0;margin-top:var(--sec);overflow:hidden;isolation:isolate}
+.salao img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;z-index:-2;filter:saturate(.8) contrast(1.05)}
+.salao::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,10,8,.15),rgba(12,10,8,.25) 45%,rgba(12,10,8,.94))}
+.salao .led{top:24px}
+.salao .wrap{padding-bottom:56px}
+.salao p{color:var(--soft);max-width:460px;margin:18px 0 0}
+
+/* serviços */
+.svc-list{margin-top:48px;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:40px 1fr;gap:6px 18px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+.svc .n{font-family:var(--f-mono);font-size:.74rem;color:var(--gold);padding-top:10px}
+.svc h3{font-family:var(--f-display);font-weight:400;letter-spacing:-.02em;font-size:clamp(2.2rem,8.4vw,4.8rem);line-height:1.08;margin:0;transition:color .3s,transform .5s var(--ease)}
+.svc:hover h3{color:var(--gold);transform:translateX(8px)}
+.svc-side{grid-column:2;display:flex;gap:14px;align-items:flex-start;max-width:360px}
+.svc-side svg{width:30px;height:30px;flex:none;color:var(--gold);stroke:currentColor;fill:none;stroke-width:1.6}
+.svc-side p{margin:0;color:var(--soft);font-size:.95rem}
+.price{display:block;font-family:var(--f-mono);font-size:.9rem;letter-spacing:.08em;color:var(--fg);margin-top:8px}
+.price small{color:var(--muted);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;margin-right:6px}
+.svc-go{display:inline-block;margin-top:8px;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+@media(min-width:900px){.svc{grid-template-columns:90px 1fr 360px;align-items:center}.svc-side{grid-column:3}}
+
+/* produtos */
+.prods{display:grid;grid-template-columns:1fr;gap:14px;margin-top:48px}
+@media(min-width:640px){.prods{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.prods{grid-template-columns:repeat(4,1fr)}}
+.prod{border:1px solid var(--line);background:var(--lacquer);padding:22px;display:flex;flex-direction:column;min-height:240px}
+.prod .slot{flex:1;display:grid;place-items:center;border:1px dashed var(--line);margin-bottom:18px;min-height:120px;color:var(--faint);font-family:var(--f-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}
+.prod .cat{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.prod h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:1.6rem;line-height:1;margin:6px 0}
+.prod p{font-family:var(--f-mono);font-size:.74rem;color:var(--muted);margin:0}
+.prod-cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:24px}
+.prod-cta small{font-family:var(--f-mono);font-size:.72rem;color:var(--faint)}
+
+html{color-scheme:dark}
+section{scroll-margin-top:0}
+a,button{touch-action:manipulation;-webkit-tap-highlight-color:rgba(217,143,92,.18)}
+.strip p a{text-decoration:underline;text-underline-offset:4px}
+.salao img{object-position:50% 50%}
+
+/* desenho do topo */
+.leque{position:absolute;z-index:-1;left:50%;top:104px;width:min(108vw,520px);height:min(38svh,340px);transform:translateX(-50%);pointer-events:none}
+.leque svg{width:100%;height:100%;overflow:visible}
+.leque::before{content:"";position:absolute;inset:4% 0 -6%;background:radial-gradient(closest-side,rgba(145,96,63,.55),rgba(12,10,8,0));z-index:-1}
+@media(min-width:900px){.leque{left:auto;right:max(0px,calc(50vw - 640px));top:104px;width:min(50vw,680px);height:min(37svh,360px);transform:none}}
+.hero{min-height:max(100svh,640px)}
+.hero.foto .leque{display:none}
+.pular{position:fixed;left:12px;top:-80px;z-index:120;background:var(--gold);color:var(--ink);padding:14px 18px;font-weight:700}
+.pular:focus{top:12px}
+.time,.day small,.kv dd{font-variant-numeric:tabular-nums}
+dialog.lb{overscroll-behavior:contain}
+@media(max-width:480px){.hero-kicker{font-size:.66rem;letter-spacing:.07em;white-space:nowrap}.hero-kicker hr{flex-basis:18px}}
+.un{transform-box:fill-box;transform-origin:50% 100%}
+@media (prefers-reduced-motion:no-preference){.leque .un{opacity:0}.ready .leque .un{animation:unha 1.3s calc(var(--i)*.09s) var(--ease) both}.un .cor{transition:fill .5s var(--ease)}}
+@keyframes unha{from{opacity:0;transform:translateY(22%) scale(.9)}to{opacity:1;transform:none}}
+
+/* prove a cor */
+.prova{display:grid;margin-top:48px;border:1px solid var(--line);background:var(--lacquer)}
+.prova>*{min-width:0}
+.prova-v{position:relative;min-height:330px;display:grid;place-items:center;padding:34px 12px 24px;background:radial-gradient(90% 80% at 50% 70%,color-mix(in srgb,var(--esm) 34%,transparent),transparent 72%);transition:background .5s}
+.prova-v svg{width:100%;max-width:560px;height:clamp(250px,34vw,420px);overflow:visible}
+.prova-c{padding:26px 20px 28px;border-top:1px solid var(--line);display:grid;gap:24px;align-content:center}
+@media(min-width:900px){.prova{grid-template-columns:1.25fr 1fr}.prova-c{border-top:0;border-left:1px solid var(--line);padding:40px 36px}}
+.prova-ops{display:grid;gap:24px}
+.prova fieldset{border:0;margin:0;padding:0;min-width:0}
+.prova legend{padding:0;margin-bottom:12px;font-weight:600;color:var(--fg)}
+.prova legend b{font-weight:400;color:var(--gold);margin-left:8px}
+.cores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:330px}
+.cores button{aspect-ratio:1;min-height:44px;border-radius:50%;background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.75) 0 5%,rgba(255,255,255,0) 26%),radial-gradient(circle at 60% 74%,rgba(0,0,0,.32),transparent 60%),var(--c);box-shadow:0 0 0 1px rgba(255,255,255,.12);transition:box-shadow .25s,transform .25s var(--ease)}
+.cores button:hover{transform:translateY(-2px)}
+.cores button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--lacquer),0 0 0 5px var(--gold)}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button{min-height:44px;padding:0 16px;border:1px solid var(--line);font-size:.92rem;color:var(--soft);transition:background .2s,color .2s,border-color .2s}
+.ops button:hover{border-color:var(--gold)}
+.ops button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.prova .btn{width:100%}
+
+/* avaliações */
+.score{display:inline-flex;align-items:center;gap:16px;border:1px solid var(--line);background:var(--lacquer);padding:16px 20px;margin-top:22px}
+.score b{font-family:var(--f-display);font-weight:400;font-size:3.4rem;line-height:1}
+.score .st{color:var(--gold);letter-spacing:.12em}
+.score small{display:block;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.rev-grid{display:grid;gap:28px;margin-top:40px}
+@media(min-width:900px){.rev-grid{grid-template-columns:1fr 1.3fr;gap:64px}}
+.also{margin-top:26px;font-family:var(--f-mono);font-size:.78rem;letter-spacing:.04em;color:var(--muted);max-width:760px}
+.also b{color:var(--soft);font-weight:400}
+.also a{color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);padding:7px 10px;color:var(--soft)}
+.plano .gold{color:var(--gold)}
+.plano{margin-top:40px;border:1px solid var(--line);padding:26px 22px;display:grid;gap:14px}
+@media(min-width:760px){.plano{grid-template-columns:1.3fr 1fr;align-items:center;padding:34px}}
+.plano h3{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:clamp(1.9rem,5vw,2.8rem);line-height:.95;margin:0}
+.plano p{margin:0;color:var(--soft)}
+.plano .row{display:flex;flex-wrap:wrap;gap:10px}
+.logo-block{background:var(--gold);aspect-ratio:1;display:grid;place-items:center;padding:12%}
+.logo-block img{width:100%;height:100%;object-fit:cover;border-radius:50%;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.quotes blockquote{margin:0;padding:28px 0;border-top:1px solid var(--line)}
+.quotes blockquote:last-child{border-bottom:1px solid var(--line)}
+.quotes p{font-size:clamp(1.4rem,3.4vw,2.1rem);line-height:1.25;margin:0;font-weight:500}
+.quotes cite{display:block;margin-top:14px;font-style:normal;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.rev-more{display:inline-block;margin-top:24px;font-family:var(--f-mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold-deep);padding-bottom:4px}
+
+/* agendamento estilo app */
+.book{display:grid;gap:40px;align-items:center}
+.book>*,.app-body>.col,.sec-head>*,.loc>*,.rev-grid>*{min-width:0}
+@media(min-width:1000px){.book{grid-template-columns:.8fr 1.6fr;gap:56px}}
+.book-copy p{color:var(--soft);margin:18px 0 0;max-width:420px}
+.book-copy .btn{margin-top:26px}
+.app{background:linear-gradient(180deg,#211d19,#191512);border:1px solid var(--line);border-radius:18px;box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 1px rgba(217,143,92,.06) inset;overflow:hidden}
+.app-bar{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.app-bar .who{display:flex;align-items:center;gap:8px;font-family:var(--f-display);font-size:1.12rem}
+.app-bar .who img{width:22px;height:22px;border-radius:50%;object-fit:cover}
+.app-bar .search{flex:1;display:none;align-items:center;gap:8px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.84rem;color:var(--muted)}
+.app-bar .search kbd{margin-left:auto;font-family:var(--f-mono);font-size:.66rem;background:rgba(255,255,255,.06);padding:2px 8px;border-radius:6px;color:var(--soft)}
+@media(min-width:640px){.app-bar .search{display:flex}}
+.app-body{display:grid;grid-template-columns:1fr}
+@media(min-width:900px){.app-body{grid-template-columns:170px 1fr 1fr}}
+.col{padding:16px;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.col{border-bottom:0;border-right:1px solid var(--line)}.col:last-child{border-right:0}}
+.col-h{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 10px;display:flex;justify-content:space-between;gap:8px}
+.col-h b{color:var(--gold);font-weight:400}
+.days{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+@media(min-width:900px){.days{flex-direction:column;overflow:visible}}
+.day{flex:none;display:flex;justify-content:space-between;gap:14px;min-height:44px;align-items:center;padding:0 12px;border:1px solid transparent;border-radius:10px;font-size:.88rem;color:var(--soft)}
+.day small{font-family:var(--f-mono);font-size:.68rem;color:var(--faint)}
+.day[aria-pressed="true"]{background:rgba(217,143,92,.12);border-color:rgba(217,143,92,.5);color:var(--gold-pale)}
+.day[aria-pressed="true"] small{color:var(--gold)}
+.day:disabled{opacity:.4;cursor:not-allowed}
+.svcs{display:grid;gap:4px}
+.opt{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;min-height:56px;padding:8px 10px;border-radius:10px;text-align:left;transition:background .2s}
+.opt:hover{background:rgba(255,255,255,.03)}
+.opt svg{width:18px;height:18px;stroke:var(--muted);fill:none;stroke-width:1.6}
+.opt b{display:block;font-weight:600;font-size:.92rem}
+.opt span{display:block;font-size:.76rem;color:var(--muted)}
+.opt .box{width:22px;height:22px;border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;transition:background .2s,border-color .2s,color .2s}
+.opt[aria-pressed="true"]{background:rgba(217,143,92,.08)}
+.opt[aria-pressed="true"] .box{background:var(--gold);border-color:var(--gold)}
+.opt[aria-pressed="true"] .box::after{content:"";width:10px;height:6px;border:2px solid var(--ink);border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px}
+.time{min-height:42px;border:1px solid var(--line);border-radius:9px;font-family:var(--f-mono);font-size:.8rem;background:rgba(255,255,255,.02)}
+.time[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.time:disabled{opacity:.3;cursor:not-allowed}
+.divider{height:1px;background:var(--line);margin:16px 0}
+.msg-h{font-size:1.15rem;font-weight:600;margin:0 0 12px}
+.bubble{background:rgba(217,143,92,.1);border:1px solid rgba(217,143,92,.35);border-radius:12px;padding:12px 14px;font-size:.9rem;line-height:1.5;white-space:pre-line;min-height:96px;color:var(--fg)}
+.bubble::after{content:"";display:inline-block;width:2px;height:1em;background:var(--gold);vertical-align:-.15em;margin-left:2px}
+@media (prefers-reduced-motion:no-preference){.bubble::after{animation:blink 1s steps(1) infinite}}
+@keyframes blink{50%{opacity:0}}
+.field{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:0 12px;margin-top:10px;min-height:48px}
+.field svg{width:16px;height:16px;stroke:var(--muted);fill:none;stroke-width:1.6;flex:none}
+.field input{flex:1;background:none;border:0;color:var(--fg);font:inherit;font-size:16px;min-height:46px}
+.field input:focus{outline:none}
+.field:focus-within{border-color:var(--gold)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin-top:14px;font-size:.84rem}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;color:var(--soft)}
+.send{width:100%;margin-top:14px}
+.send[aria-disabled="true"]{background:var(--gold-deep);color:rgba(12,10,8,.85)}
+.hint{display:block;text-align:center;font-size:.76rem;color:var(--muted);margin-top:8px;min-height:1.2em}
+.app.shake .hint{color:var(--gold-pale)}
+@media (prefers-reduced-motion:no-preference){.app.shake .send{animation:shake .4s}}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.how{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
+.how li{position:relative;padding-left:22px;font-size:.84rem}
+.how li::before{content:"";position:absolute;left:0;top:5px;width:10px;height:10px;border-radius:50%;border:1px solid var(--faint)}
+.how li.on::before{background:var(--gold);border-color:var(--gold)}
+.how b{display:block;font-weight:600}
+.how span{color:var(--muted);font-size:.78rem}
+.how em{font-style:normal;font-family:var(--f-mono);font-size:.62rem;background:var(--gold);color:var(--ink);padding:1px 6px;border-radius:4px;margin-left:6px}
+
+/* local */
+.loc{display:grid;gap:28px;margin-top:40px}
+@media(min-width:900px){.loc{grid-template-columns:1fr 1fr;gap:56px;align-items:start}}
+.map{aspect-ratio:4/3;border:1px solid var(--line);background:var(--lacquer);overflow:hidden}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.85) invert(.9) contrast(.9)}
+.loc p{color:var(--soft);margin:0}
+.loc .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.contacts h3{font-family:var(--f-mono);font-weight:400;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin:0 0 4px}
+.contacts a,.contacts span{font-family:var(--f-mono);font-size:.84rem}
+
+/* fim */
+.final{margin-top:var(--sec);border-top:1px solid var(--line);padding:var(--sec) 0 0}
+.final .display{font-size:clamp(2.5rem,8.4vw,6rem)}
+.final .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+footer{padding:56px 0 120px;margin-top:var(--sec);border-top:1px solid var(--line);text-align:center}
+footer small{display:block;font-family:var(--f-mono);font-size:.7rem;color:var(--faint);max-width:520px;margin:0 auto;line-height:1.6}
+.to-top{display:inline-block;margin-top:18px;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* flutuante */
+.wa-float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:60;width:60px;height:60px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .35s var(--ease),opacity .35s}
+.wa-float svg{width:28px;height:28px}
+.wa-float.hide{transform:scale(.6);opacity:0;pointer-events:none}
+
+/* revelar */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* lightbox */
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,900px);max-height:90vh}
+dialog.lb::backdrop{background:rgba(12,10,8,.92)}
+dialog.lb img{max-height:84vh;width:auto;margin:0 auto}
+dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;background:rgba(12,10,8,.7);font-size:1.1rem}
+
+/* avaliações rolando */
+.rmarq{margin-top:44px;display:grid;gap:14px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.rrow{overflow:hidden}
+.rtrack{display:flex;gap:14px;width:max-content}
+@media (prefers-reduced-motion:no-preference){.rtrack{animation:marquee 46s linear infinite}.rrow--rev .rtrack{animation-direction:reverse;animation-duration:52s}.rmarq:hover .rtrack,.rmarq:focus-within .rtrack{animation-play-state:paused}}
+@media (prefers-reduced-motion:reduce){.rrow{overflow-x:auto}}
+.rcard{margin:0;flex:none;width:min(82vw,340px);background:var(--lacquer);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:14px}
+.rtop{display:flex;align-items:center;gap:12px}
+.rtop .av{width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-family:var(--f-display);font-size:1.2rem;flex:none}
+.rtop b{display:block;font-size:.92rem;font-weight:600}
+.rtop small{display:block;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.08em;color:var(--muted)}
+.rst{margin-left:auto;color:var(--gold);font-size:.8rem;letter-spacing:.08em}
+.rcard blockquote{margin:0;font-size:1.02rem;line-height:1.45;color:var(--fg)}
+.ticker span{font-style:normal}.hero-name{letter-spacing:-.03em}
+.leque{top:0;height:min(58svh,560px);width:min(112vw,560px)}.leque svg{filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+@media(min-width:900px){.leque{top:0;right:max(-40px,calc(50vw - 700px));width:min(46vw,640px);height:min(74svh,680px)}}.prova-v svg{height:clamp(300px,36vw,440px)}.prova-v{padding-top:0;place-items:start center}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "HairSalon",
+ "@id": "https://sitesprevias.github.io/studio-fran-pessoa/#negocio",
+ "name": "Studio Fran Pessoa",
+ "url": "https://sitesprevias.github.io/studio-fran-pessoa/",
+ "telephone": "+5561986253824",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "QS 110, Conjunto 8, Lote 4",
+  "addressLocality": "Samambaia Sul, Brasília",
+  "addressRegion": "DF",
+  "postalCode": "72302-500",
+  "addressCountry": "BR"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": -15.8735668,
+  "longitude": -48.0745227
+ },
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "Tuesday",
+   "opens": "08:00",
+   "closes": "18:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "Wednesday",
+   "opens": "08:00",
+   "closes": "18:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "Thursday",
+   "opens": "08:00",
+   "closes": "18:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "Friday",
+   "opens": "08:00",
+   "closes": "18:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": "Saturday",
+   "opens": "08:00",
+   "closes": "18:00"
+  }
+ ],
+ "aggregateRating": {
+  "@type": "AggregateRating",
+  "ratingValue": "4.9",
+  "reviewCount": "75"
+ },
+ "areaServed": [
+  "Samambaia Sul",
+  "Distrito Federal"
+ ],
+ "sameAs": [
+  "https://www.instagram.com/studio_franpessoa"
+ ]
+}
+</script>
+<link rel="preload" href="img/logo-traco.png" as="image">
+<script src="img/logo-traco.js"></script>
+<script src="/carregamento/carregamento.js" data-nicho="salao" data-nome="Studio Fran Pessoa" data-cor="#d98f5c" data-fundo="#0c0a08" data-texto="#f8f3ec" data-fonte="Marcellus" data-traco="img/logo-traco.png"></script>
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
 <a class="pular" href="#servicos">Pular para os serviços</a>
-<header class="topo" data-tema="escuro">
-  <a class="marca" href="#topo" aria-label="Studio Fran Pessoa, início"><span>Studio Fran Pessoa</span></a>
-  <nav class="menu" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#endereco">Endereço</a></nav>
-  <a class="bt bt--cheio" href="#agendar" data-agendar>Agendar<span class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#topo" class="brand" aria-label="Studio Fran Pessoa, início">
+      <span><b>Fran Pessoa</b><small>Salão de beleza</small></span>
+    </a>
+    <span class="nav-status"><i></i><span id="clock">Samambaia Sul</span></span>
+    <nav class="nav-links" aria-label="Seções"><a href="#cores">Cor</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <a href="#agendar" class="btn btn--gold">Agendar</a>
+  </div>
 </header>
 
 <main id="topo">
-<section class="hero" aria-label="Início">
-  <div class="hero__palco">
-    <div class="holofote" aria-hidden="true"></div>
-    <div class="gigante" aria-hidden="true"><span class="g1" style="font-size:21vw">fran</span><span class="g2" style="font-size:17.4vw">pessoa</span></div>
-    <div class="chao" aria-hidden="true"></div>
-    <canvas id="cena" aria-hidden="true"></canvas>
-    
-    <div class="hero__info">
-      <div class="hero__topo">
-        <h1>Especialista em mechas <b>na QS 110 de Samambaia.</b></h1>
-        <p class="status" data-status><i></i><span>seg fechado · ter a sáb 8h–18h · dom fechado</span></p>
+<section class="hero" aria-labelledby="h1">
+  <div class="leque" id="leque" aria-hidden="true"></div>
+  <canvas id="aurora" aria-hidden="true"></canvas>
+  <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 60 C180 -30 330 150 560 78 S880 -20 1210 88"/></svg>
+  <div class="wrap">
+    <div class="hero-kicker"><span class="stars" aria-hidden="true">★★★★★</span><hr aria-hidden="true">4,9 no Google · Samambaia Sul</div>
+    <h1 id="h1"><span class="sr">Studio Fran Pessoa, salão de beleza em Samambaia Sul, Brasília. </span><span class="hero-name" id="nomeGrande" aria-hidden="true"><span>F</span><span>R</span><span>A</span><span>N</span></span>
+      <span class="display hero-sub" style="display:block">Especialista em <em>mechas</em><br>na QS 110 de Samambaia.</span></h1>
+    <div class="hero-row">
+      <a href="#agendar" class="btn btn--gold"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.1-1.6A11.8 11.8 0 0 0 24 12.2c0-3.2-1.2-6.2-3.5-8.6Zm-8.4 18.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.6-.3Z"/></svg>Agendar pelo WhatsApp</a>
+      <a href="#servicos" class="btn btn--ghost">Ver serviços</a>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track">
+  <span>Mechas</span><span>Corte de cabelo</span><span>Escova</span><span>Manicure e pedicure</span><span>Samambaia Sul</span><span>Mechas</span><span>Corte de cabelo</span><span>Escova</span><span>Manicure e pedicure</span><span>Samambaia Sul</span><span>Mechas</span><span>Corte de cabelo</span><span>Escova</span><span>Manicure e pedicure</span><span>Samambaia Sul</span><span>Mechas</span><span>Corte de cabelo</span><span>Escova</span><span>Manicure e pedicure</span><span>Samambaia Sul</span>
+</div></div>
+
+<section id="casa">
+  <div class="wrap">
+    <p class="label rv"><span class="dot"></span>O salão</p>
+    <p class="display casa-text" id="casaText">Na QS 110, a Fran é especialista em mechas. Com a equipe, cuida também do corte, da escova e das unhas. <span class="gold">75 avaliações no Google. Nota 4,9.</span></p>
+    <div class="strip rv">
+      <div><h3>Endereço</h3><p>QS 110, Conjunto 8, Lote 4<br>Samambaia Sul</p></div>
+      <div><h3>Horário</h3><p>Ter a sáb · 8h às 18h<br>Seg e dom fechado</p></div>
+      <div><h3>No Google</h3><p>Nota 4,9 · 75 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Studio%20Fran%20Pessoa%20Samambaia%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cores">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 class="display h-sec rv">Prove a cor<br>antes de vir.</h2></div>
+      <p class="rv">Escolha a cor, a textura e as mechas. A ideia vai junto no pedido do WhatsApp, e a Fran diz o que combina com o seu cabelo.</p>
+    </div>
+    <div class="prova rv" id="prova">
+      <div class="prova-v" id="provaV" role="img" aria-label="Desenho de uma mecha com a cor e a textura escolhidas"></div>
+      <div class="prova-c">
+        <div id="provaOps" class="prova-ops"></div>
+        <a href="#agendar" class="btn btn--gold" id="usarCor">Agendar com essa ideia</a>
       </div>
-      <div class="hero__base">
-        <p>Fran e equipe atendem de terça a sábado. <b>Escolha o serviço e o horário</b> e confirme pelo WhatsApp.</p>
-        <div class="acoes">
-          <a class="bt bt--cheio" href="#agendar" data-agendar>Agendar horário<span class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-          <a class="bt bt--linha" href="https://wa.me/5561986253824" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2 class="display h-sec rv">Serviços<br>do salão.</h2></div>
+      <p class="rv">Toque num serviço para agendar. A Fran passa o valor na conversa.</p>
+    </div>
+    <div class="svc-list" id="svcList"></div>
+    </div>
+</section>
+
+<section id="avaliacoes">
+  <div class="wrap">
+    <h2 class="display h-sec rv">75 avaliações.<br><span class="gold">Nota 4,9.</span></h2>
+    <a class="score rv" href="https://www.google.com/maps/search/?api=1&amp;query=Studio%20Fran%20Pessoa%20Samambaia%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener"><b>4,9</b><span><span class="st" aria-hidden="true">★★★★★</span><small>75 avaliações no Google ↗</small></span></a>
+  </div>
+  <div class="rmarq rv" role="region" aria-label="Avaliações de clientes no Google">
+    <div class="rrow"><div class="rtrack"><figure class="rcard"><div class="rtop"><span class="av">I</span><span><b>Irenilda Sousa</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“As mechas que a Fran faz são simplesmente maravilhosas.”</blockquote></figure><figure class="rcard"><div class="rtop"><span class="av">C</span><span><b>Cristiane Pio</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Fui fazer minhas mechas e simplesmente amei tudo!”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">I</span><span><b>Irenilda Sousa</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“As mechas que a Fran faz são simplesmente maravilhosas.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">C</span><span><b>Cristiane Pio</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Fui fazer minhas mechas e simplesmente amei tudo!”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">I</span><span><b>Irenilda Sousa</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“As mechas que a Fran faz são simplesmente maravilhosas.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">C</span><span><b>Cristiane Pio</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Fui fazer minhas mechas e simplesmente amei tudo!”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">I</span><span><b>Irenilda Sousa</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“As mechas que a Fran faz são simplesmente maravilhosas.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">C</span><span><b>Cristiane Pio</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Fui fazer minhas mechas e simplesmente amei tudo!”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">I</span><span><b>Irenilda Sousa</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“As mechas que a Fran faz são simplesmente maravilhosas.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">C</span><span><b>Cristiane Pio</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Fui fazer minhas mechas e simplesmente amei tudo!”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">I</span><span><b>Irenilda Sousa</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“As mechas que a Fran faz são simplesmente maravilhosas.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">C</span><span><b>Cristiane Pio</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Fui fazer minhas mechas e simplesmente amei tudo!”</blockquote></figure></div></div>
+    <div class="rrow rrow--rev"><div class="rtrack"><figure class="rcard"><div class="rtop"><span class="av">J</span><span><b>Josane Rocha</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Lugar maravilhoso com excelentes profissionais.”</blockquote></figure><figure class="rcard"><div class="rtop"><span class="av">L</span><span><b>Letícia Melo</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Amei meu cabelo que eu fiz nesse salão”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">J</span><span><b>Josane Rocha</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Lugar maravilhoso com excelentes profissionais.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">L</span><span><b>Letícia Melo</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Amei meu cabelo que eu fiz nesse salão”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">J</span><span><b>Josane Rocha</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Lugar maravilhoso com excelentes profissionais.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">L</span><span><b>Letícia Melo</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Amei meu cabelo que eu fiz nesse salão”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">J</span><span><b>Josane Rocha</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Lugar maravilhoso com excelentes profissionais.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">L</span><span><b>Letícia Melo</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Amei meu cabelo que eu fiz nesse salão”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">J</span><span><b>Josane Rocha</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Lugar maravilhoso com excelentes profissionais.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">L</span><span><b>Letícia Melo</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Amei meu cabelo que eu fiz nesse salão”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">J</span><span><b>Josane Rocha</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Lugar maravilhoso com excelentes profissionais.”</blockquote></figure><figure class="rcard" aria-hidden="true"><div class="rtop"><span class="av">L</span><span><b>Letícia Melo</b><small>Google</small></span><span class="rst" role="img" aria-label="5 estrelas">★★★★★</span></div><blockquote>“Amei meu cabelo que eu fiz nesse salão”</blockquote></figure></div></div>
+  </div>
+</section>
+
+<section id="agendar">
+  <div class="wrap book">
+    <div class="book-copy">
+            <h2 class="display h-sec rv" style="font-size:clamp(2.7rem,8vw,4.4rem)">Agendar é<br>uma mensagem.</h2>
+      <p class="rv">Escolha o dia, o serviço e o horário no painel e toque em Agendar: a conversa abre no WhatsApp da Fran com o pedido já escrito.</p>
+      <a class="btn btn--ghost rv" href="#" data-wa="Olá, Fran! Vim pelo site e tenho uma dúvida.">Só quero tirar uma dúvida ↗</a>
+    </div>
+    <div class="app rv" id="app">
+      <div class="app-bar">
+        <span class="who">Fran Pessoa</span>
+        <span class="search" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Agendar horário<kbd>Samambaia Sul</kbd></span>
+      </div>
+      <div class="app-body">
+        <div class="col"><p class="col-h">1 · Dia</p><div class="days" id="days" role="group" aria-label="Dia"></div></div>
+        <div class="col">
+          <p class="col-h">2 · Serviço <span>pode marcar mais de um</span></p>
+          <div class="svcs" id="opts" role="group" aria-label="Serviços"></div>
+          <div class="divider"></div>
+          <p class="col-h">3 · Horário <b id="dayLbl"></b></p>
+          <div class="times" id="times" role="group" aria-label="Horário"></div>
         </div>
-        <p class="estrelas"><b>★ 4,9</b> · 75 avaliações no Google</p>
+        <div class="col">
+          <p class="msg-h">Nova mensagem</p>
+          <div class="bubble" id="bubble" aria-live="polite"></div>
+          <label class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span class="sr">Seu nome</span><input id="nome" name="nome" type="text" placeholder="Seu nome (opcional)…" autocomplete="given-name"></label>
+          <dl class="kv"><dt>WhatsApp</dt><dd>(61) 98625-3824</dd><dt>Endereço</dt><dd>QS 110, Conjunto 8, Lote 4 · Samambaia Sul</dd></dl>
+          <a href="#" class="btn btn--gold send" id="send" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.1-1.6A11.8 11.8 0 0 0 24 12.2c0-3.2-1.2-6.2-3.5-8.6Zm-8.4 18.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6Z"/></svg>Agendar horário</a>
+          <span class="hint" id="hint" aria-live="polite"></span>
+          <div class="divider"></div>
+          <p class="col-h">Como funciona</p>
+          <ol class="how"><li class="on"><b>Você envia o pedido <em>agora</em></b><span>Dia, horário e serviço já vão escritos.</span></li><li><b>A Fran confirma</b><span>A resposta vem com o horário e o valor.</span></li><li><b>Você vem se cuidar</b><span>QS 110, Conjunto 8, Lote 4, Samambaia Sul.</span></li></ol>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="secao secao--acento servicos" id="servicos" data-tema="claro">
+<section id="local">
   <div class="wrap">
-    <p class="rotulo">#0 · Serviços</p>
-    <h2 class="titulo">Cabelo, <b>do jeito certo.</b></h2>
-    <p class="sub">Valores sob consulta. Escolha o serviço e confirme o horário pelo WhatsApp.</p>
-    <ol class="lista">
-      <li class="voador" aria-hidden="true"></li>
-      <li class="item"><span class="num" aria-hidden="true">#0</span><h3>Mechas</h3>
-      <div class="dir"><span class="preco consulta">Consultar</span><a class="mini" href="#agendar" data-agendar data-servico="Mechas" aria-label="Agendar Mechas">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></li><li class="item"><span class="num" aria-hidden="true">#1</span><h3>Corte de cabelo</h3>
-      <div class="dir"><span class="preco consulta">Consultar</span><a class="mini" href="#agendar" data-agendar data-servico="Corte de cabelo" aria-label="Agendar Corte de cabelo">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></li><li class="item"><span class="num" aria-hidden="true">#2</span><h3>Escova</h3>
-      <div class="dir"><span class="preco consulta">Consultar</span><a class="mini" href="#agendar" data-agendar data-servico="Escova" aria-label="Agendar Escova">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></li><li class="item"><span class="num" aria-hidden="true">#3</span><h3>Manicure e pedicure</h3>
-      <div class="dir"><span class="preco consulta">Consultar</span><a class="mini" href="#agendar" data-agendar data-servico="Manicure e pedicure" aria-label="Agendar Manicure e pedicure">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></li>
-    </ol>
-    <p class="nota-rodape">Confirmação pelo WhatsApp</p>
-  </div>
-</section>
-
-<section class="secao secao--acento manifesto" aria-label="Como funciona" data-tema="claro">
-  <p class="rotulo">#1 · Como funciona</p>
-  <div class="flutua f1" aria-hidden="true"><img alt=""></div>
-  <div class="flutua f2" aria-hidden="true"><img alt=""></div>
-  <div>
-    <h2 class="frase">Escolheu o serviço, marcou o horário. <b>Confirma no WhatsApp.</b></h2>
-    <p class="pilula"><strong>8h–18h</strong><span>seg fechado · ter a sáb 8h–18h · dom fechado</span></p>
-  </div>
-  <div class="flutua f3" aria-hidden="true"><img alt=""></div>
-</section>
-
-
-
-
-<section class="secao secao--escura" id="avaliacoes" data-tema="escuro">
-  <div class="wrap">
-    <p class="rotulo">#3 · Avaliações</p>
-    <h2 class="titulo">Nota 4,9 <b>no Google.</b></h2>
-    <p class="sub">75 avaliações no Google. Alguns comentários de clientes:</p>
-    <div class="mural"><div class="mural__plano"><div class="coluna" aria-hidden="false"><article class="card-av"><header><span class="av" aria-hidden="true">I</span><span><b>Irenilda Sousa</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>As mechas que a Fran faz são simplesmente maravilhosas.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">C</span><span><b>Cristiane Pio</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Fui fazer minhas mechas e simplesmente amei tudo!</p></article><article class="card-av"><header><span class="av" aria-hidden="true">J</span><span><b>Josane Rocha</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Lugar maravilhoso com excelentes profissionais.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">L</span><span><b>Letícia Melo</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Amei meu cabelo que eu fiz nesse salão</p></article><article class="card-av"><header><span class="av" aria-hidden="true">I</span><span><b>Irenilda Sousa</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>As mechas que a Fran faz são simplesmente maravilhosas.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">C</span><span><b>Cristiane Pio</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Fui fazer minhas mechas e simplesmente amei tudo!</p></article><article class="card-av"><header><span class="av" aria-hidden="true">J</span><span><b>Josane Rocha</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Lugar maravilhoso com excelentes profissionais.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">L</span><span><b>Letícia Melo</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Amei meu cabelo que eu fiz nesse salão</p></article></div><div class="coluna" aria-hidden="true"><article class="card-av"><header><span class="av" aria-hidden="true">C</span><span><b>Cristiane Pio</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Fui fazer minhas mechas e simplesmente amei tudo!</p></article><article class="card-av"><header><span class="av" aria-hidden="true">J</span><span><b>Josane Rocha</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Lugar maravilhoso com excelentes profissionais.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">L</span><span><b>Letícia Melo</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Amei meu cabelo que eu fiz nesse salão</p></article><article class="card-av"><header><span class="av" aria-hidden="true">I</span><span><b>Irenilda Sousa</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>As mechas que a Fran faz são simplesmente maravilhosas.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">C</span><span><b>Cristiane Pio</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Fui fazer minhas mechas e simplesmente amei tudo!</p></article><article class="card-av"><header><span class="av" aria-hidden="true">J</span><span><b>Josane Rocha</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Lugar maravilhoso com excelentes profissionais.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">L</span><span><b>Letícia Melo</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Amei meu cabelo que eu fiz nesse salão</p></article><article class="card-av"><header><span class="av" aria-hidden="true">I</span><span><b>Irenilda Sousa</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>As mechas que a Fran faz são simplesmente maravilhosas.</p></article></div><div class="coluna" aria-hidden="true"><article class="card-av"><header><span class="av" aria-hidden="true">J</span><span><b>Josane Rocha</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Lugar maravilhoso com excelentes profissionais.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">L</span><span><b>Letícia Melo</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Amei meu cabelo que eu fiz nesse salão</p></article><article class="card-av"><header><span class="av" aria-hidden="true">I</span><span><b>Irenilda Sousa</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>As mechas que a Fran faz são simplesmente maravilhosas.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">C</span><span><b>Cristiane Pio</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Fui fazer minhas mechas e simplesmente amei tudo!</p></article><article class="card-av"><header><span class="av" aria-hidden="true">J</span><span><b>Josane Rocha</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Lugar maravilhoso com excelentes profissionais.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">L</span><span><b>Letícia Melo</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Amei meu cabelo que eu fiz nesse salão</p></article><article class="card-av"><header><span class="av" aria-hidden="true">I</span><span><b>Irenilda Sousa</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>As mechas que a Fran faz são simplesmente maravilhosas.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">C</span><span><b>Cristiane Pio</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Fui fazer minhas mechas e simplesmente amei tudo!</p></article></div><div class="coluna" aria-hidden="true"><article class="card-av"><header><span class="av" aria-hidden="true">L</span><span><b>Letícia Melo</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Amei meu cabelo que eu fiz nesse salão</p></article><article class="card-av"><header><span class="av" aria-hidden="true">I</span><span><b>Irenilda Sousa</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>As mechas que a Fran faz são simplesmente maravilhosas.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">C</span><span><b>Cristiane Pio</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Fui fazer minhas mechas e simplesmente amei tudo!</p></article><article class="card-av"><header><span class="av" aria-hidden="true">J</span><span><b>Josane Rocha</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Lugar maravilhoso com excelentes profissionais.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">L</span><span><b>Letícia Melo</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Amei meu cabelo que eu fiz nesse salão</p></article><article class="card-av"><header><span class="av" aria-hidden="true">I</span><span><b>Irenilda Sousa</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>As mechas que a Fran faz são simplesmente maravilhosas.</p></article><article class="card-av"><header><span class="av" aria-hidden="true">C</span><span><b>Cristiane Pio</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Fui fazer minhas mechas e simplesmente amei tudo!</p></article><article class="card-av"><header><span class="av" aria-hidden="true">J</span><span><b>Josane Rocha</b><small>Google</small></span></header><p class="st" aria-label="5 estrelas">★★★★★</p><p>Lugar maravilhoso com excelentes profissionais.</p></article></div></div></div>
-  </div>
-</section>
-
-
-<section class="secao secao--escura" id="endereco" data-tema="escuro">
-  <div class="wrap local">
-    <div>
-      <p class="rotulo">#4 · Onde fica</p>
-      <h2 class="cidade">Samambaia Sul<b>QS 110.</b></h2>
-      <p class="dados">QS 110, Conjunto 8, Lote 4<br>Samambaia Sul, Brasília – DF<br>CEP 72302-500<br>WhatsApp <a href="https://wa.me/5561986253824" target="_blank" rel="noopener">(61) 98625-3824</a></p>
-      <table class="horas"><caption class="pular">Horários</caption><tr data-dia="1"><td>Segunda</td><td>Fechado</td></tr><tr data-dia="2"><td>Terça</td><td>8h – 18h</td></tr><tr data-dia="3"><td>Quarta</td><td>8h – 18h</td></tr><tr data-dia="4"><td>Quinta</td><td>8h – 18h</td></tr><tr data-dia="5"><td>Sexta</td><td>8h – 18h</td></tr><tr data-dia="6"><td>Sábado</td><td>8h – 18h</td></tr><tr data-dia="0"><td>Domingo</td><td>Fechado</td></tr></table>
-      <a class="adesivo" href="https://www.google.com/maps/search/?api=1&amp;query=Studio%20Fran%20Pessoa%20Samambaia%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener">Como chegar · abrir no Google Maps →</a>
-    </div>
-    <div class="mapa">
-      <iframe title="Mapa: Studio Fran Pessoa" src="https://www.google.com/maps?q=-15.8735668,-48.0745227&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      <a href="https://www.google.com/maps/search/?api=1&amp;query=Studio%20Fran%20Pessoa%20Samambaia%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener">Abrir no Maps ↗</a>
+    <h2 class="display h-sec rv">QS 110,<br>Samambaia Sul.</h2>
+    <div class="loc">
+      <div class="map rv"><iframe title="Mapa: Studio Fran Pessoa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=-15.8735668,-48.0745227&amp;z=16&amp;output=embed"></iframe></div>
+      <div class="rv">
+        <p>QS 110, Conjunto 8, Lote 4, Samambaia Sul, Brasília-DF, CEP 72302-500.</p>
+        <div class="row"><a class="btn btn--gold" href="https://www.google.com/maps/search/?api=1&amp;query=Studio%20Fran%20Pessoa%20Samambaia%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener">Como chegar ↗</a><a class="btn btn--ghost" href="#" data-wa="Olá, Fran! Pode me mandar a localização?">WhatsApp</a></div>
+        <div class="contacts"><div><h3>WhatsApp</h3><a href="tel:+5561986253824">(61) 98625-3824</a></div><div><h3>Horário</h3><span>Ter a sáb · 8h às 18h<br>Seg e dom fechado</span></div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="secao secao--escura" aria-label="Perguntas" data-tema="escuro">
-  <div class="wrap faq">
-    <h2 class="titulo">Antes de <b>agendar.</b></h2>
-    <div><details><summary>Como funciona o agendamento?<i aria-hidden="true"></i></summary><p>Toque em “Agendar horário”, escolha o serviço, o dia e o horário. A mensagem chega pronta no WhatsApp da Fran Pessoa. A confirmação do horário vem por lá.</p></details><details><summary>Quais serviços vocês fazem?<i aria-hidden="true"></i></summary><p>Mechas, corte de cabelo, escova e manicure e pedicure.</p></details><details><summary>Quais são os horários?<i aria-hidden="true"></i></summary><p>Seg fechado · ter a sáb 8h–18h · dom fechado.</p></details><details><summary>Onde fica?<i aria-hidden="true"></i></summary><p>QS 110, Conjunto 8, Lote 4 · Samambaia Sul, Brasília – DF, CEP 72302-500.</p></details></div>
-  </div>
-</section>
-
-<section class="secao secao--escura final" data-tema="escuro">
+<section class="final">
   <div class="wrap">
-    <div class="chamada">
-      <h2 data-status-titulo>Agende <b>pelo WhatsApp.</b></h2>
-      <a class="bt bt--cheio" href="#agendar" data-agendar>Agendar horário<span class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-    </div>
-    
-    <p class="nome-fim" aria-hidden="true" style="font-size:11.5vw"><span>fran</span> <span>pessoa</span></p>
-    <div class="redes"><a href="https://www.instagram.com/studio_franpessoa/" target="_blank" rel="noopener" aria-label="Instagram da Fran Pessoa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="https://wa.me/5561986253824" target="_blank" rel="noopener" aria-label="WhatsApp da Fran Pessoa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.2-.2-.2-.5-.4z"/></svg></a></div>
-    <footer class="rodape">
-      <nav aria-label="Rodapé"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#endereco">Endereço</a><a href="https://wa.me/5561986253824" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/studio_franpessoa/" target="_blank" rel="noopener">Instagram</a></nav>
-      <small>Studio Fran Pessoa · QS 110, Conjunto 8, Lote 4 · Samambaia Sul, Brasília – DF</small>
-    </footer>
+    <h2 class="display rv">Seu próximo cabelo<br><span class="gold">começa numa mensagem.</span></h2>
+    <div class="row rv"><a href="#agendar" class="btn btn--gold">Agendar horário</a><a href="#" class="btn btn--ghost" data-wa="Olá, Fran! Vim pelo site e quero agendar um horário.">Chamar no WhatsApp</a></div>
   </div>
-  <div class="victor"><a href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor%21%20Vi%20o%20site%20da%20Fran%20Pessoa%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener">Criado por Victor · quero um site assim</a></div>
 </section>
 </main>
 
-<div class="lateral"><a href="https://www.instagram.com/studio_franpessoa/" target="_blank" rel="noopener" aria-label="Instagram da Fran Pessoa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="https://wa.me/5561986253824" target="_blank" rel="noopener" aria-label="WhatsApp da Fran Pessoa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.2-.2-.2-.5-.4z"/></svg></a></div>
+<footer>
+  <div class="wrap">
+    <small>Prévia de demonstração feita com dados públicos do Google. Ainda não é o site oficial: Studio Fran Pessoa.</small>
+    <a href="#topo" class="to-top">↑ Voltar ao topo</a>
+  </div>
+<div style="text-align:center;padding:18px 16px 26px"><a href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor%21%20Vi%20o%20site%20do%20Studio%20Fran%20Pessoa%20e%20quero%20um%20site%20assim." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border:1px solid currentColor;border-radius:999px;font-size:13px;opacity:.75;color:inherit;text-decoration:none">Criado por Victor · quero um site assim</a></div>
+</footer>
 
-<dialog class="folha" id="agendar" aria-labelledby="agendar-t">
-  <form>
-    <header><h2 id="agendar-t">Agendar horário</h2><button class="fechar" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
-    <div class="corpo">
-      <fieldset><legend>Serviço</legend><div class="chips"><label><input type="radio" name="servico" value="Mechas" checked><span>Mechas</span></label><label><input type="radio" name="servico" value="Corte de cabelo"><span>Corte de cabelo</span></label><label><input type="radio" name="servico" value="Escova"><span>Escova</span></label><label><input type="radio" name="servico" value="Manicure e pedicure"><span>Manicure e pedicure</span></label></div></fieldset>
-      <fieldset><legend>Dia</legend><div class="carrossel"><button class="seta-dia esq" type="button" aria-label="Dias anteriores" data-rola="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><div class="chips dias" data-dias></div><button class="seta-dia dir" type="button" aria-label="Próximos dias" data-rola="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div></fieldset>
-      <fieldset><legend>Horário</legend><div class="chips" data-horas></div></fieldset>
-      <label for="f-nome">Seu nome</label><input class="campo" id="f-nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?">
-      <label for="f-obs">Observação (opcional)</label><textarea class="campo" id="f-obs" name="obs" placeholder="Alguma preferência…"></textarea>
-    </div>
-    <footer>
-      <button class="bt bt--cheio" type="submit">Enviar pelo WhatsApp<span class="seta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
-      <p aria-live="polite">A mensagem abre pronta no WhatsApp da Fran Pessoa. O horário é confirmado por lá.</p>
-    </footer>
-  </form>
-</dialog>
+<a class="wa-float" id="waFloat" href="#" data-wa="Olá, Fran! Vim pelo site e quero agendar um horário." aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.1-1.6A11.8 11.8 0 0 0 24 12.2c0-3.2-1.2-6.2-3.5-8.6Zm-8.4 18.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.6-.3Z"/></svg></a>
 
-<script type="application/json" id="m2-dados">{"curto": "Fran Pessoa", "whatsapp": "5561986253824", "direct": null, "horarios": [[], [], [["08:00", "18:00"]], [["08:00", "18:00"]], [["08:00", "18:00"]], [["08:00", "18:00"]], [["08:00", "18:00"]]], "cores": {"acento": "#d98f5c"}, "hero": {"tipo": "secador", "corpo": "#141414", "metal": "ouro"}, "lista": [{"tipo": "tigela"}, {"tipo": "maquina"}, {"tipo": "secador"}, {"tipo": "esmalte", "liquido": "#f2a7b8", "tampa": "#e6e6e6"}], "frase": [{"tipo": "tigela"}, {"tipo": "maquina"}, {"tipo": "secador"}]}</script>
-<script src="/m2/lib/gsap.min.js" defer></script>
-<script src="/m2/lib/ScrollTrigger.min.js" defer></script>
-<script src="/m2/lib/lenis.min.js" defer></script>
-<script type="module" src="/m2/m2.js"></script>
+<dialog class="lb" id="lb" aria-label="Foto ampliada"><img alt="" referrerpolicy="no-referrer"><button type="button" aria-label="Fechar">✕</button></dialog>
+
+<script>
+const WA = "5561986253824";
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const waURL = t => "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+$$("[data-wa]").forEach(a => { a.href = waURL(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; });
+
+// o topo entra quando o carregamento começa a abrir
+function cabe(){ const n = $("#nomeGrande"), w = n.parentElement.clientWidth; n.style.fontSize = "100px"; let L = 0; [...n.children].forEach(s => L += s.offsetWidth); const alto = .36;
+  n.style.fontSize = Math.min(w / (L / 100) * .98, innerHeight * alto, 340) + "px"; }
+cabe(); addEventListener("resize", cabe); if(document.fonts) document.fonts.ready.then(cabe);
+function abrir(){ document.documentElement.classList.add("ready"); }
+if(window.Carregamento) Carregamento.pronto(abrir); else abrir();
+setTimeout(abrir, 9000);
+
+// texto do studio acende palavra por palavra conforme rola
+(function(){ const el = $("#casaText"); if(reduce) return;
+  const wrap = n => { [...n.childNodes].forEach(c => { if(c.nodeType === 3){ const f = document.createDocumentFragment();
+      c.textContent.split(/(\s+)/).forEach(t => { if(!t) return; if(/^\s+$/.test(t)) f.append(t); else { const s = document.createElement("span"); s.className = "w"; s.textContent = t; f.append(s); } }); c.replaceWith(f); }
+    else if(c.nodeType === 1 && !c.classList.contains("chip-img")) wrap(c); }); };
+  wrap(el); const ws = $$("#casaText .w");
+  const go = () => { const r = el.getBoundingClientRect(); const p = Math.min(1, Math.max(0, (innerHeight * .85 - r.top) / (r.height + innerHeight * .35)));
+    const n = Math.round(p * ws.length); ws.forEach((w,i) => w.classList.toggle("on", i < n)); };
+  addEventListener("scroll", go, { passive: true }); go(); })();
+
+// linha de LED: comprimento para o efeito de desenhar
+$$(".led path").forEach(p => p.style.setProperty("--len", Math.ceil(p.getTotalLength())));
+
+// relógio de Brasília no topo
+const bsb = () => new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
+function tick(){ const d = bsb(); $("#clock").textContent = "Samambaia Sul · " + String(d.getHours()).padStart(2,"0") + ":" + String(d.getMinutes()).padStart(2,"0"); }
+tick(); setInterval(tick, 30000);
+
+// aurora dourada no fundo do hero (canvas leve, pausa fora da tela)
+(function(){
+  const c = $("#aurora"), x = c.getContext("2d"); let w, h, t = 0, on = true, raf;
+  const blobs = [[.2,.75,.55,"217,143,92"],[.8,.85,.5,"145,96,63"],[.55,.35,.35,"245,210,180"]];
+  function size(){ const r = Math.min(devicePixelRatio, 1.5) * .5; w = c.width = c.offsetWidth * r; h = c.height = c.offsetHeight * r; }
+  function draw(){
+    x.clearRect(0,0,w,h);
+    blobs.forEach((b,i) => { const px = (b[0] + Math.sin(t*.0004 + i*2) * .08) * w, py = (b[1] + Math.cos(t*.0003 + i) * .06) * h, r = b[2] * Math.max(w,h);
+      const g = x.createRadialGradient(px,py,0,px,py,r); g.addColorStop(0,"rgba("+b[3]+",.30)"); g.addColorStop(1,"rgba("+b[3]+",0)"); x.fillStyle = g; x.fillRect(0,0,w,h); });
+  }
+  function loop(ts){ t = ts; draw(); if(on && !reduce) raf = requestAnimationFrame(loop); }
+  size(); draw(); addEventListener("resize", () => { size(); draw(); });
+  new IntersectionObserver(([e]) => { on = e.isIntersecting; if(on && !reduce){ cancelAnimationFrame(raf); raf = requestAnimationFrame(loop); } }).observe(c);
+})();
+
+const TOPO_CORES = ["#7a4527"];
+// mecha desenhada fio a fio: serve ao topo e ao "prove o cabelo"
+const hexN = c => [1,3,5].map(i => parseInt(c.slice(i, i + 2), 16));
+const tinta = (c, k) => "rgb(" + hexN(c).map(v => Math.round(Math.min(255, k > 1 ? v + (255 - v) * (k - 1) : v * k))).join() + ")";
+let mid = 0;
+function mecha(forma, cor, luzes, W, H, n){
+  let s = "", r = 5; const rnd = () => (r = (r * 16807) % 2147483647) / 2147483647, id = "me" + (mid++);
+  const [amp, freq] = { Liso: [5, 3.4], Ondas: [20, 11], Cachos: [27, 20] }[forma], ord = [...Array(n).keys()].map(i => [rnd(), i]).sort((a,b) => a[0] - b[0]).map(a => a[1]);
+  ord.forEach(i => { const t = i / (n - 1), jit = rnd() - .5, fim = H * (.86 + rnd() * .14 - Math.abs(t - .5) * .22); let d = "";
+    for(let k = 0; k <= 44; k++){ const y = k / 44, junta = 1 - .5 * Math.pow(y, 2.2);
+      const x = W / 2 + (t - .5) * W * .74 * junta + jit * 9 + Math.sin(y * freq + Math.floor(t * 5) * .8 + t * 1.4) * amp * Math.min(1, y * 2.6) + Math.sin(y * 2.4) * 16;
+      d += (k ? "L" : "M") + x.toFixed(1) + " " + (y * fim).toFixed(1); }
+    const lz = luzes && rnd() < luzes, c = lz ? tinta(cor === luzCor(cor) ? "#f0dcb4" : luzCor(cor), .85 + rnd() * .3) : tinta(cor, .5 + .62 * Math.pow(Math.sin(t * 9.4 + 1) * .5 + .5, 1.4) + rnd() * .28);
+    s += `<path d="${d}" stroke="${c}" stroke-width="${(W * .74 / n * (1.1 + rnd())).toFixed(2)}"/>`; });
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMin meet" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/></linearGradient><mask id="${id}m"><rect width="${W}" height="${H}" fill="url(#${id})"/></mask></defs>
+    <g class="un" style="--i:1" mask="url(#${id}m)" fill="none" stroke-linecap="round" stroke-linejoin="round">${s}</g></svg>`;
+}
+const luzCor = c => ({ "#231713": "#7a4b2c", "#4a2c1d": "#a8703f", "#7a4527": "#c98d52", "#b07238": "#e6bd80", "#d6ab6c": "#f3e0bb", "#a3431f": "#dc8a4c", "#6d1a2a": "#b5475a" })[c] || c;
+const ARTE = {
+  topo: () => mecha("Ondas", TOPO_CORES[0], .28, 480, 420, 190),
+  grupos: [["cor","Cor",[["Preto","#231713"],["Castanho","#4a2c1d"],["Chocolate","#7a4527"],["Mel","#b07238"],["Loiro","#d6ab6c"],["Acobreado","#a3431f"],["Marsala","#6d1a2a"]], 2],
+    ["forma","Textura",[["Ondas"],["Liso"],["Cachos"]]], ["luz","Mechas",[["Sem mechas"],["Mechas finas"],["Mechas marcadas"]], 1]],
+  desenha: s => mecha(s.forma, s.hex.cor, { "Sem mechas": 0, "Mechas finas": .16, "Mechas marcadas": .42 }[s.luz], 480, 330, 170),
+  luz: s => s.hex.cor,
+  ideia: s => "cabelo " + s.cor.toLowerCase() + ", " + { Liso: "liso", Ondas: "com ondas", Cachos: "com cachos" }[s.forma] + ", " + s.luz.toLowerCase()
+};
+$("#leque").innerHTML = ARTE.topo();
+
+// a cliente monta a ideia e ela vai junto no pedido
+const pv = { hex: {}, usar: false };
+ARTE.grupos.forEach(([k,,ops,ini = 0]) => { pv[k] = ops[ini][0]; pv.hex[k] = ops[ini][1]; });
+$("#provaOps").innerHTML = ARTE.grupos.map(([k,rot,ops]) => ops[0][1]
+  ? `<fieldset><legend>${rot}<b data-lbl="${k}"></b></legend><div class="cores">${ops.map(o => `<button type="button" data-k="${k}" data-v="${o[0]}" data-hex="${o[1]}" style="--c:${o[1]}" aria-label="${o[0]}"></button>`).join("")}</div></fieldset>`
+  : `<fieldset><legend>${rot}</legend><div class="ops">${ops.map(o => `<button type="button" data-k="${k}" data-v="${o[0]}">${o[0]}</button>`).join("")}</div></fieldset>`).join("");
+const ideia = () => ARTE.ideia(pv);
+function pinta(){
+  $("#provaV").innerHTML = ARTE.desenha(pv); if(ARTE.luz) $("#prova").style.setProperty("--esm", ARTE.luz(pv));
+  $$("#provaOps [data-k]").forEach(b => b.setAttribute("aria-pressed", pv[b.dataset.k] === b.dataset.v));
+  $$("#provaOps [data-lbl]").forEach(b => b.textContent = pv[b.dataset.lbl]);
+}
+$("#prova").addEventListener("click", e => { const b = e.target.closest("[data-k]");
+  if(b){ pv[b.dataset.k] = b.dataset.v; if(b.dataset.hex) pv.hex[b.dataset.k] = b.dataset.hex; pinta(); if(pv.usar) upd(); }
+  if(e.target.closest("#usarCor")){ pv.usar = true; upd(); } });
+pinta();
+
+// serviços
+const IC = {"fios": "<path d=\"M6 3c4 5-3 9 0 18M11 3c4 5-3 9 0 18M16 3c4 5-3 9 0 18\"/>", "mao": "<path d=\"M8 21c-2-2-4-5-4.500-8 0-1 1.400-1.400 2-.5L8 15V5.500a1.500 1.500 0 0 1 3 0V11V4a1.500 1.500 0 0 1 3 0v7V5.500a1.500 1.500 0 0 1 3 0V12V8a1.500 1.500 0 0 1 3 0v6c0 3-1.500 5-3 7z\"/>", "corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>"};
+const SERV = [{"id": "mechas", "nome": "Mechas", "titulo": "Mechas", "sub": "a consultar", "desc": "Das finas às marcadas, no seu tom.", "preco": null, "ic": "fios"}, {"id": "cortedecabelo", "nome": "Corte", "titulo": "Corte de cabelo", "sub": "a consultar", "desc": "Do jeito que você pedir.", "preco": null, "ic": "corte"}, {"id": "escova", "nome": "Escova", "titulo": "Escova", "sub": "a consultar", "desc": "Cabelo pronto para sair.", "preco": null, "ic": "fios"}, {"id": "manicureepedicure", "nome": "Pé e mão", "titulo": "Manicure e pedicure", "sub": "a consultar", "desc": "Unhas feitas na mesma visita.", "preco": null, "ic": "mao"}];
+// horário de cada dia da semana (0 = domingo)
+const HOR = {"1": null, "2": [8.0, 18.0], "3": [8.0, 18.0], "4": [8.0, 18.0], "5": [8.0, 18.0], "6": [8.0, 18.0], "0": null};
+const svg = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
+$("#svcList").innerHTML = SERV.map((s,i) => `<a href="#agendar" class="svc rv" data-pick="${s.id}">
+  <span class="n">${String(i+1).padStart(2,"0")}</span><h3>${s.nome}</h3>
+  <div class="svc-side">${svg(s.ic)}<div><p>${s.desc}</p><span class="price">${s.preco == null ? "<small>valor</small>a consultar" : (s.aPartir ? "<small>a partir de</small>" : "") + "R$ " + s.preco}</span><span class="svc-go">Agendar ↗</span></div></div></a>`).join("");
+
+// painel de agendamento
+const st = { day: null, svcs: new Set(), time: null };
+const DIAS = ["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+const now = bsb(), days = [];
+for(let k = 0; k < 7; k++){ const d = new Date(now); d.setDate(now.getDate() + k);
+  const dd = String(d.getDate()).padStart(2,"0") + "/" + String(d.getMonth()+1).padStart(2,"0");
+  days.push({ k, d, dd, lbl: k === 0 ? "Hoje" : k === 1 ? "Amanhã" : DIAS[d.getDay()].slice(0,3).replace(/^./, m => m.toUpperCase()),
+    full: (k === 0 ? "hoje (" : k === 1 ? "amanhã (" : "") + DIAS[d.getDay()] + (k < 2 ? ")" : "") + ", " + dd, fecha: (HOR[d.getDay()] || [0,0])[1], abre: (HOR[d.getDay()] || [0,0])[0],
+    off: !HOR[d.getDay()] || (k === 0 && now.getHours() + now.getMinutes()/60 >= HOR[d.getDay()][1] - 1) }); }
+$("#days").innerHTML = days.map(d => `<button type="button" class="day" data-k="${d.k}" aria-pressed="false" ${d.off ? "disabled" : ""}>${d.lbl}<small>${d.off ? (!HOR[d.d.getDay()] ? "fechado" : "encerrado") : d.dd}</small></button>`).join("");
+$("#opts").innerHTML = SERV.map(s => `<button type="button" class="opt" data-id="${s.id}" aria-pressed="false">${svg(s.ic)}<span><b>${s.titulo}</b><span>${s.sub}</span></span><i class="box" aria-hidden="true"></i></button>`).join("");
+function renderTimes(){
+  const d = days[st.day]; const h = now.getHours() + now.getMinutes()/60; const slots = [];
+  for(let t = d.abre; t < d.fecha; t += .5) slots.push(t);
+  $("#times").innerHTML = slots.map(t => { const l = Math.floor(t) + "h" + (t % 1 ? "30" : ""); const dis = d.k === 0 && t <= h + .5;
+    return `<button type="button" class="time" data-t="${l}" aria-pressed="${st.time === l}" ${dis ? "disabled" : ""}>${l}</button>`; }).join("");
+  $("#dayLbl").textContent = d.lbl + " · " + d.dd;
+}
+function text(){
+  const nome = $("#nome").value.trim(); const d = st.day != null ? days[st.day] : null;
+  const sv = SERV.filter(s => st.svcs.has(s.id)).map(s => s.titulo);
+  let m = "Olá, Fran! Vim pelo site do Studio Fran Pessoa e quero agendar um horário" + (nome ? ". Sou " + nome : "") + ".";
+  if(d) m += "\nDia: " + d.full; if(st.time) m += "\nHorário: " + st.time; if(sv.length) m += "\nServiço: " + sv.join(" + "); if(pv.usar) m += "\nIdeia: " + ideia();
+  return m;
+}
+function falta(){ const f = []; if(!st.svcs.size) f.push("o serviço"); if(!st.time) f.push("o horário"); return f; }
+function upd(){
+  $("#bubble").textContent = text(); const f = falta();
+  $("#send").setAttribute("aria-disabled", f.length ? "true" : "false");
+  $("#hint").textContent = f.length ? "Falta escolher " + f.join(" e ") + "." : "Tudo pronto. Toque para abrir o WhatsApp.";
+}
+function setDay(k){ st.day = k; st.time = null; $$(".day").forEach(b => b.setAttribute("aria-pressed", +b.dataset.k === k)); renderTimes(); upd(); }
+$("#days").addEventListener("click", e => { const b = e.target.closest(".day"); if(b && !b.disabled) setDay(+b.dataset.k); });
+$("#opts").addEventListener("click", e => { const b = e.target.closest(".opt"); if(!b) return; const id = b.dataset.id;
+  st.svcs.has(id) ? st.svcs.delete(id) : st.svcs.add(id); b.setAttribute("aria-pressed", st.svcs.has(id)); upd(); });
+$("#times").addEventListener("click", e => { const b = e.target.closest(".time"); if(!b || b.disabled) return; st.time = b.dataset.t;
+  $$(".time").forEach(x => x.setAttribute("aria-pressed", x === b)); upd(); });
+$("#nome").addEventListener("input", upd);
+$("#send").addEventListener("click", e => { e.preventDefault();
+  if(falta().length){ const a = $("#app"); a.classList.remove("shake"); void a.offsetWidth; a.classList.add("shake"); return; }
+  window.open(waURL(text()), "_blank", "noopener"); });
+document.addEventListener("click", e => { const p = e.target.closest("[data-pick]"); if(!p) return;
+  st.svcs.add(p.dataset.pick); $$(".opt").forEach(b => b.setAttribute("aria-pressed", st.svcs.has(b.dataset.id))); upd(); });
+setDay(days.find(d => !d.off).k);
+
+// topo sólido, botão flutuante some no painel
+const nav = $("#nav"), fl = $("#waFloat");
+function onScroll(){ nav.classList.toggle("solid", scrollY > 40);
+  const r = $("#agendar").getBoundingClientRect(); const q = $("#cores").getBoundingClientRect(), dentro = b => b.top < innerHeight * .7 && b.bottom > innerHeight * .3; fl.classList.toggle("hide", dentro(r) || dentro(q)); }
+addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+// revelar ao rolar
+const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } }), { threshold: .12, rootMargin: "0px 0px -40px 0px" });
+$$(".rv,.rv-img").forEach(el => io.observe(el));
+
+// parallax leve na foto do espaço
+const par = $("[data-par]");
+if(par && !reduce) addEventListener("scroll", () => { const r = par.parentElement.getBoundingClientRect();
+  if(r.bottom < 0 || r.top > innerHeight) return; par.style.transform = "translate3d(0," + ((r.top / innerHeight) * -6).toFixed(2) + "%,0)"; }, { passive: true });
+
+// foto ampliada
+const lb = $("#lb");
+document.addEventListener("click", e => { const t = e.target.closest("[data-lb]"); if(!t) return; lb.querySelector("img").src = t.dataset.lb; lb.showModal(); });
+lb.addEventListener("click", e => { if(e.target !== lb.querySelector("img")) lb.close(); });
+</script>
 </body>
 </html>
