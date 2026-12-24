@@ -454,7 +454,7 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
 </script>
 <link rel="preload" href="img/logo-traco.png" as="image">
 <script src="img/logo-traco.js"></script>
-<script src="/carregamento/carregamento.js" data-nicho="barbearia" data-nome="Fleury Barbearia" data-cor="#4ba093" data-fundo="#070b0a" data-texto="#f8f3ec" data-fonte="Anton" data-traco="img/logo-traco.png"></script>
+<script src="/carregamento/carregamento.js" data-nicho="barbearia" data-nome="Fleury Barbearia" data-cor="#6cc860" data-fundo="#0c2038" data-texto="#ffffff" data-fonte="Anton" data-traco="img/logo-traco.png"></script>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -462,16 +462,18 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
 <header class="nav" id="nav">
   <div class="wrap">
     <a href="#topo" class="brand" aria-label="Fleury Barbearia, início">
+      <span class="lgc"><img src="img/logo.jpg" alt="" width="42" height="42"></span>
       <span><b>Fleury</b><small>Barbearia</small></span>
     </a>
     <span class="nav-status"><i></i><span id="clock">Samambaia Sul</span></span>
-    <nav class="nav-links" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <nav class="nav-links" aria-label="Seções"><a href="#galeria">Trabalhos</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
     <a href="#agendar" class="btn btn--gold">Agendar</a>
   </div>
 </header>
 
 <main id="topo">
-<section class="hero" aria-labelledby="h1">
+<section class="hero foto" aria-labelledby="h1">
+  <img class="hero-bg" src="img/08.jpg" alt="" fetchpriority="high">
   <canvas id="aurora" aria-hidden="true"></canvas>
   <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 40 L300 18 L460 110 L760 20 L930 120 L1210 30"/></svg>
   <div class="wrap">
@@ -498,6 +500,13 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <div><h3>Horário</h3><p>Seg e ter · 8h às 20h<br>Qua · 8h às 18h<br>Qui a sáb · 8h às 20h<br>Dom · 8h às 14h</p></div>
       <div><h3>No Google</h3><p>Nota 5,0 · 68 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Fleury%20Barbearia%20Samambaia%20Sul%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
     </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 class="display h-sec rv">Trabalhos<br>da casa.</h2></div><p class="rv">Fotos de Fleury Barbearia. Toque na foto para ampliar.</p></div>
+    <div class="cuts" id="cuts"><article class="cut rv"><button type="button" class="ph" data-lb="img/05.jpg" aria-label="Ampliar foto: Degradê"><img src="img/05.jpg" alt="Degradê, foto de Fleury Barbearia" loading="lazy"></button><div class="cut-meta"><span class="n">01</span><h3>Degradê</h3><span class="desc">Acabamento limpo na lateral</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/08.jpg" aria-label="Ampliar foto: Toalha quente"><img src="img/08.jpg" alt="Toalha quente, foto de Fleury Barbearia" loading="lazy"></button><div class="cut-meta"><span class="n">02</span><h3>Toalha quente</h3><span class="desc">Cuidado antes da barba</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/07.jpg" aria-label="Ampliar foto: Navalha"><img src="img/07.jpg" alt="Navalha, foto de Fleury Barbearia" loading="lazy"></button><div class="cut-meta"><span class="n">03</span><h3>Navalha</h3><span class="desc">Contorno feito com calma</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/03.jpg" aria-label="Ampliar foto: Barba"><img src="img/03.jpg" alt="Barba, foto de Fleury Barbearia" loading="lazy"></button><div class="cut-meta"><span class="n">04</span><h3>Barba</h3><span class="desc">Desenho alinhado</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/06.jpg" aria-label="Ampliar foto: Perfil"><img src="img/06.jpg" alt="Perfil, foto de Fleury Barbearia" loading="lazy"></button><div class="cut-meta"><span class="n">05</span><h3>Perfil</h3><span class="desc">Barba e degradê combinando</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/04.jpg" aria-label="Ampliar foto: Social"><img src="img/04.jpg" alt="Social, foto de Fleury Barbearia" loading="lazy"></button><div class="cut-meta"><span class="n">06</span><h3>Social</h3><span class="desc">Corte penteado para o dia a dia</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/02.jpg" aria-label="Ampliar foto: Para os pequenos"><img src="img/02.jpg" alt="Para os pequenos, foto de Fleury Barbearia" loading="lazy"></button><div class="cut-meta"><span class="n">07</span><h3>Para os pequenos</h3><span class="desc">Cadeira de carrinho</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/01.jpg" aria-label="Ampliar foto: A casa"><img src="img/01.jpg" alt="A casa, foto de Fleury Barbearia" loading="lazy"></button><div class="cut-meta"><span class="n">08</span><h3>A casa</h3><span class="desc">Fachada da Fleury</span></div></article></div>
   </div>
 </section>
 
