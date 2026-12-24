@@ -18,6 +18,7 @@
 
 <script type="importmap">{"imports":{"three":"/m2/lib/three.module.min.js"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NailSalon", "name": "Amanda Santos Nails", "url": "https://sitesprevias.github.io/amanda-santos-nails/", "telephone": "+5561999643215", "address": {"@type": "PostalAddress", "streetAddress": "EQNM 19/21", "addressLocality": "Brasília", "addressRegion": "DF", "postalCode": "72215-573", "addressCountry": "BR"}, "geo": {"@type": "GeoCoordinates", "latitude": -15.8235956, "longitude": -48.097865}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "16:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00"}], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "64"}}</script>
+<script src="/carregamento/carregamento.js" data-nicho="manicure" data-nome="Amanda Santos Nails"></script>
 </head>
 <body>
 <a class="pular" href="#servicos">Pular para os serviços</a>
@@ -156,6 +157,6 @@
 <script src="/m2/lib/gsap.min.js" defer></script>
 <script src="/m2/lib/ScrollTrigger.min.js" defer></script>
 <script src="/m2/lib/lenis.min.js" defer></script>
-<script type="module" src="/m2/m2.js"></script>
+<script type="module">const m2 = () => import("/m2/m2.js").then(() => window.ScrollTrigger?.refresh()); window.Carregamento ? Carregamento.pesado(m2) : m2();</script>
 </body>
 </html>

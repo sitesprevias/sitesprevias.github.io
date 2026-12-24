@@ -163,6 +163,6 @@
 <script src="/m2/lib/gsap.min.js" defer></script>
 <script src="/m2/lib/ScrollTrigger.min.js" defer></script>
 <script src="/m2/lib/lenis.min.js" defer></script>
-<script type="module" src="/m2/m2.js"></script>
+<script type="module">const m2 = () => import("/m2/m2.js").then(() => window.ScrollTrigger?.refresh()); window.Carregamento ? Carregamento.pesado(m2) : m2();</script>
 </body>
 </html>
