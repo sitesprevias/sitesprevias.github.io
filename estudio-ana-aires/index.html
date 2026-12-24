@@ -18,6 +18,7 @@
 
 <script type="importmap">{"imports":{"three":"/m2/lib/three.module.min.js"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "Estúdio de Beleza Ana Aires", "url": "https://sitesprevias.github.io/estudio-ana-aires/", "telephone": "+5561993487725", "address": {"@type": "PostalAddress", "streetAddress": "Feira do Guará, Corredor H, Box 265", "addressLocality": "Brasília", "addressRegion": "DF", "postalCode": "71025-100", "addressCountry": "BR"}, "geo": {"@type": "GeoCoordinates", "latitude": -15.8245645, "longitude": -47.9757455}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00"}], "sameAs": ["https://www.instagram.com/estudiodebelezaanaaires/"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "69"}}</script>
+<script src="/carregamento/carregamento.js" data-nicho="cilios" data-nome="Estúdio de Beleza Ana Aires"></script>
 </head>
 <body>
 <a class="pular" href="#servicos">Pular para os serviços</a>
@@ -157,6 +158,6 @@
 <script src="/m2/lib/gsap.min.js" defer></script>
 <script src="/m2/lib/ScrollTrigger.min.js" defer></script>
 <script src="/m2/lib/lenis.min.js" defer></script>
-<script type="module" src="/m2/m2.js"></script>
+<script type="module">const m2 = () => import("/m2/m2.js").then(() => window.ScrollTrigger?.refresh()); window.Carregamento ? Carregamento.pesado(m2) : m2();</script>
 </body>
 </html>

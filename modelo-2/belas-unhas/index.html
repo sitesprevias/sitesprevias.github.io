@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="/m2/m2.css">
 <script type="importmap">{"imports":{"three":"/m2/lib/three.module.min.js"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NailSalon", "name": "Belas Unhas e Depilação", "url": "https://sitesprevias.github.io/modelo-2/belas-unhas/", "telephone": "+5561991511242", "image": ["https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4sYRUfkm5eNxgrF9yct8uhH1wP7Bw7kaiiFgtcVqA5H_9_FCLIC6F6AdPoHhosqV9yI-vf3dw1dYsrkHq_PKetKi4vIgZrVQFmNGOTZ0l_HcNKp-3mZ4XptZKPSVLavBW5SFBu=w900-h1125-k-no", "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb73gw2c4kLDVhSAsfeInl9nboJP-wpjb7tBIgkUsmczafgLNpV3_icgUpGrVnYgczamcqZaAz8j0ohLxeC9sX2VnMpXQbpAj4Wvv6UBzTmn6azdnGcEsXsu30QlEmEyOcVp-5zI=w900-h1125-k-no", "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4OKi-721FhTzhzVpNjdrVRd5GszmZtqI4_Yje0e0jLure4OICFnkC8BApGkaPyiduKxSWlINT9VdnlYgLvqYIDloJ6phrVJGdl-BXs1MJZMP0msYU0oRkWcLbwoY7Jykhz2axN=w900-h1125-k-no"], "address": {"@type": "PostalAddress", "streetAddress": "Del Lago II, Quadra 377, Lote 21, Galeria Montenegro", "addressLocality": "Brasília", "addressRegion": "DF", "postalCode": "71593-610", "addressCountry": "BR"}, "geo": {"@type": "GeoCoordinates", "latitude": -15.7443971, "longitude": -47.7621706}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "08:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "08:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "08:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "08:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "19:00"}], "sameAs": ["https://www.instagram.com/belasunhas_oficiaal/"], "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "45"}}</script>
+<script src="/carregamento/carregamento.js" data-nicho="manicure" data-nome="Belas Unhas e Depilação"></script>
 </head>
 <body>
 <a class="pular" href="#servicos">Pular para os serviços</a>
@@ -162,6 +163,6 @@
 <script src="/m2/lib/gsap.min.js" defer></script>
 <script src="/m2/lib/ScrollTrigger.min.js" defer></script>
 <script src="/m2/lib/lenis.min.js" defer></script>
-<script type="module" src="/m2/m2.js"></script>
+<script type="module">const m2 = () => import("/m2/m2.js").then(() => window.ScrollTrigger?.refresh()); window.Carregamento ? Carregamento.pesado(m2) : m2();</script>
 </body>
 </html>
