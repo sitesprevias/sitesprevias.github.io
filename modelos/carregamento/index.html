@@ -46,11 +46,11 @@ const COM = {"barbearia": "A navalha desenha a logo e o site abre num corte.", "
 let comLogo = true;
 const $ = s => document.querySelector(s), raiz = document.documentElement;
 let atual = N[new URLSearchParams(location.search).get("n")] ? new URLSearchParams(location.search).get("n") : "barbearia";
-function toca() { const [, nome, cor, fundo, , mais] = N[atual]; Carregamento.toca({ nicho: atual, nome, cor, fundo, demo: true, ...mais, traco: comLogo ? LOGOS[atual] : null }); }
+function toca() { const [, nome, cor, fundo, , mais] = N[atual]; Carregamento.toca({ nicho: atual, nome, cor, fundo, demo: true, ...mais, traco: (comLogo ? LOGOS : NOMES)[atual] }); }
 function muda(k) {
   atual = k; const [, nome, cor, fundo, texto] = N[k];
   raiz.style.setProperty("--acento", cor); raiz.style.setProperty("--escuro", fundo);
-  $("#nome").textContent = nome; $("#texto").textContent = comLogo ? COM[k] : texto;
+  $("#nome").textContent = nome; $("#texto").textContent = comLogo ? COM[k] : COM[k].replace("desenha a logo", "escreve o nome");
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-pressed", b.dataset.n === k));
   if (!/[?&]parado/.test(location.search)) history.replaceState(null, "", "?n=" + k);
 }
