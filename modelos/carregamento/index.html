@@ -30,16 +30,17 @@ nav button[aria-pressed=true]{background:var(--claro);color:#0b0b0b;border-color
 <script>
 const N = {
   barbearia: ["Barbearia", "Sua Barbearia", "#d3a24c", "#0b0a09", "A navalha tira a espuma e revela o nome. O site abre num corte."],
-  manicure: ["Manicure", "Seu Estúdio de Unhas", "#ef5d8f", "#170b11", "O pincel pinta as unhas uma a uma. O esmalte escorre e mostra o site."],
+  manicure: ["Manicure", "Seu Estúdio de Unhas", "#c99385", "#150d10", "O pincel de esmalte escreve as iniciais com um floreio, o nome aparece e a tela sobe.", { cor2: "#f3d9cf", sub: "Nail designer", iniciais: "su" }],
   estetica: ["Clínica de estética", "Sua Clínica de Estética", "#d9b49a", "#14100e", "Uma gota cai, a água ondula e o nome aparece. O site abre em círculo."],
   odonto: ["Dentista", "Sua Clínica Odontológica", "#5cc6d6", "#07161b", "O dente se desenha, clareia e brilha. O site abre num sorriso."],
   cilios: ["Cílios e sobrancelhas", "Seu Estúdio de Cílios", "#d99a86", "#130d0c", "Os fios crescem um a um no olho fechado. O olho abre e mostra o site."],
   salao: ["Salão de beleza", "Seu Salão de Beleza", "#d98a54", "#120c08", "O pente desce e alinha os fios. O cabelo se abre como cortina."],
+  otica: ["Ótica", "Sua Ótica", "#6ea8ff", "#080d18", "Os óculos se desenham e o nome entra em foco. O site abre pelas lentes."],
   geral: ["Outros negócios", "Sua Loja", "#8fc57a", "#0b110a", "A inicial enche dentro do anel e a tela sobe. Serve para qualquer negócio."]
 };
 const $ = s => document.querySelector(s), raiz = document.documentElement;
 let atual = N[new URLSearchParams(location.search).get("n")] ? new URLSearchParams(location.search).get("n") : "barbearia";
-function toca() { const [, nome, cor, fundo] = N[atual]; Carregamento.toca({ nicho: atual, nome, cor, fundo, demo: true }); }
+function toca() { const [, nome, cor, fundo, , mais] = N[atual]; Carregamento.toca({ nicho: atual, nome, cor, fundo, demo: true, ...mais }); }
 function muda(k) {
   atual = k; const [, nome, cor, fundo, texto] = N[k];
   raiz.style.setProperty("--acento", cor); raiz.style.setProperty("--escuro", fundo);
