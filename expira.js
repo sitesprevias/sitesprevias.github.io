@@ -4,18 +4,39 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // lote 24/12, envio 24/12 de manhã
+    "barbearia-magalhaes": "2026-12-27T12:00:00-03:00",
+    "fleury-barbearia": "2026-12-27T12:00:00-03:00",
+    "esmalteria-rayane-barros": "2026-12-27T12:00:00-03:00",
+    "studio-laura-batista": "2026-12-27T12:00:00-03:00",
+    "espaco-thalyta-kellen": "2026-12-27T12:00:00-03:00",
+    "studio-fran-pessoa": "2026-12-27T12:00:00-03:00",
+    "darlla-keyse-beauty-studio": "2026-12-27T12:00:00-03:00",
+    "karina-aguiar-estetica": "2026-12-27T12:00:00-03:00",
+    "lennon-barber": "2026-12-27T12:00:00-03:00",
+    "barbearia-patrono": "2026-12-27T12:00:00-03:00",
+    // lote 26/12 (e reservas), envio 26/12 de manhã
+    "theo-do-corte": "2026-12-29T14:00:00-03:00",
+    "sabinos-barbearia": "2026-12-29T14:00:00-03:00",
+    "amanda-santos-nails": "2026-12-29T14:00:00-03:00",
+    "estudio-ana-aires": "2026-12-29T14:00:00-03:00",
+    "flavia-santos-studio": "2026-12-29T14:00:00-03:00",
+    "lus-estetica": "2026-12-29T14:00:00-03:00",
+    "barbearia-black-white": "2026-12-29T14:00:00-03:00",
+    "anna-falcao-estetica": "2026-12-29T14:00:00-03:00",
+    "valuri-odontologia": "2026-12-29T14:00:00-03:00",
     // lote 23/12 (misto, 15 + 4 reservas), envio 23/12 a partir das 8h
     "barbearia-faixa-preta": "2026-12-26T12:00:00-03:00",
     "barbearia-imperio-114": "2026-12-26T12:00:00-03:00",
     "belapele-estetica": "2026-12-26T12:00:00-03:00",
-    "cariocax-beauty": "2026-12-26T12:00:00-03:00",
+    "cariocax-beauty": "2026-12-29T14:00:00-03:00", // enviada em 26/12
     "edilene-machado-estetica": "2026-12-26T12:00:00-03:00",
     "estetica-requinte": "2026-12-26T12:00:00-03:00",
     "luana-sales-estetica-facial": "2026-12-26T12:00:00-03:00",
     "mary-help-cabeleireira": "2026-12-26T12:00:00-03:00",
-    "mm-studio": "2026-12-26T12:00:00-03:00",
+    "mm-studio": "2026-12-29T14:00:00-03:00", // enviada em 26/12
     "rosy-montalvao-studio": "2026-12-26T12:00:00-03:00",
-    "studio-anna-gomez": "2026-12-26T12:00:00-03:00",
+    "studio-anna-gomez": "2026-12-29T14:00:00-03:00", // enviada em 26/12
     "studio-az-irmas": "2026-12-26T12:00:00-03:00",
     "studio-barbearia-recanto": "2026-12-26T12:00:00-03:00",
     "studio-iasmim-rodrigues": "2026-12-26T12:00:00-03:00",
