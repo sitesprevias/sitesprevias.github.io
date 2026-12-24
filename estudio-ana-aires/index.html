@@ -442,7 +442,7 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
 </script>
 <link rel="preload" href="img/logo-traco.png" as="image">
 <script src="img/logo-traco.js"></script>
-<script src="/carregamento/carregamento.js" data-nicho="cilios" data-nome="Estúdio de Beleza Ana Aires" data-cor="#c9866b" data-fundo="#0c0a09" data-texto="#f8f3ec" data-fonte="Bodoni Moda" data-traco="img/logo-traco.png"></script>
+<script src="/carregamento/carregamento.js" data-nicho="cilios" data-nome="Estúdio de Beleza Ana Aires" data-cor="#a8782f" data-fundo="#fbe6cc" data-texto="#4a2a20" data-fonte="Bodoni Moda" data-traco="img/logo-traco.png"></script>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -450,16 +450,18 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
 <header class="nav" id="nav">
   <div class="wrap">
     <a href="#topo" class="brand" aria-label="Estúdio de Beleza Ana Aires, início">
+      <span class="lgc"><img src="img/logo.jpg" alt="" width="42" height="42"></span>
       <span><b>Ana Aires</b><small>Estúdio de beleza</small></span>
     </a>
     <span class="nav-status"><i></i><span id="clock">Guará II</span></span>
-    <nav class="nav-links" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <nav class="nav-links" aria-label="Seções"><a href="#galeria">Trabalhos</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
     <a href="#agendar" class="btn btn--gold">Agendar</a>
   </div>
 </header>
 
 <main id="topo">
-<section class="hero" aria-labelledby="h1">
+<section class="hero foto" aria-labelledby="h1">
+  <img class="hero-bg" src="img/04.jpg" alt="" fetchpriority="high">
   <canvas id="aurora" aria-hidden="true"></canvas>
   <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 60 C180 -30 330 150 560 78 S880 -20 1210 88"/></svg>
   <div class="wrap">
@@ -486,6 +488,13 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <div><h3>Horário</h3><p>Qua a dom · 9h às 18h<br>Seg e ter fechado</p></div>
       <div><h3>No Google</h3><p>Nota 5,0 · 69 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Est%C3%BAdio%20de%20Beleza%20Ana%20Aires%20Guar%C3%A1%20II%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
     </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 class="display h-sec rv">Trabalhos<br>da casa.</h2></div><p class="rv">Fotos de Estúdio de Beleza Ana Aires. Toque na foto para ampliar.</p></div>
+    <div class="cuts" id="cuts"><article class="cut rv"><button type="button" class="ph" data-lb="img/01.jpg" aria-label="Ampliar foto: Brow lamination"><img src="img/01.jpg" alt="Brow lamination, foto de Estúdio de Beleza Ana Aires" loading="lazy"></button><div class="cut-meta"><span class="n">01</span><h3>Brow lamination</h3><span class="desc">Fios alinhados</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/04.jpg" aria-label="Ampliar foto: Sobrancelhas"><img src="img/04.jpg" alt="Sobrancelhas, foto de Estúdio de Beleza Ana Aires" loading="lazy"></button><div class="cut-meta"><span class="n">02</span><h3>Sobrancelhas</h3><span class="desc">Desenho natural</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/05.jpg" aria-label="Ampliar foto: Fox eyes"><img src="img/05.jpg" alt="Fox eyes, foto de Estúdio de Beleza Ana Aires" loading="lazy"></button><div class="cut-meta"><span class="n">03</span><h3>Fox eyes</h3><span class="desc">Cílios alongados no canto</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/02.jpg" aria-label="Ampliar foto: Linha"><img src="img/02.jpg" alt="Linha, foto de Estúdio de Beleza Ana Aires" loading="lazy"></button><div class="cut-meta"><span class="n">04</span><h3>Linha</h3><span class="desc">Design feito com linha</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/06.jpg" aria-label="Ampliar foto: Design"><img src="img/06.jpg" alt="Design, foto de Estúdio de Beleza Ana Aires" loading="lazy"></button><div class="cut-meta"><span class="n">05</span><h3>Design</h3><span class="desc">Sobrancelha marcada</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/07.jpg" aria-label="Ampliar foto: Detalhe"><img src="img/07.jpg" alt="Detalhe, foto de Estúdio de Beleza Ana Aires" loading="lazy"></button><div class="cut-meta"><span class="n">06</span><h3>Detalhe</h3><span class="desc">Acabamento delicado</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/03.jpg" aria-label="Ampliar foto: Resultado"><img src="img/03.jpg" alt="Resultado, foto de Estúdio de Beleza Ana Aires" loading="lazy"></button><div class="cut-meta"><span class="n">07</span><h3>Resultado</h3><span class="desc">Olhar valorizado</span></div></article></div>
   </div>
 </section>
 
@@ -632,7 +641,7 @@ tick(); setInterval(tick, 30000);
 const pv = { usar: false }, ideia = () => "";
 
 // serviços
-const IC = {"sobra": "<path d=\"M3 13c4-6 11-7 18-3-6-1-12 0-18 3zM7 18c3 1.500 7 1.500 10 0\"/>", "mao": "<path d=\"M8 21c-2-2-4-5-4.500-8 0-1 1.400-1.400 2-.5L8 15V5.500a1.500 1.500 0 0 1 3 0V11V4a1.500 1.500 0 0 1 3 0v7V5.500a1.500 1.500 0 0 1 3 0V12V8a1.500 1.500 0 0 1 3 0v6c0 3-1.500 5-3 7z\"/>", "gota": "<path d=\"M12 3c3 4.500 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6.500 6-11z\"/><path d=\"M9.500 15a2.500 2.500 0 0 0 2.500 2.500\"/>"};
+const IC = {"sobra": "<path d=\"M3 13c4-6 11-7 18-3-6-1-12 0-18 3zM7 18c3 1.500 7 1.500 10 0\"/>", "gota": "<path d=\"M12 3c3 4.500 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6.500 6-11z\"/><path d=\"M9.500 15a2.500 2.500 0 0 0 2.500 2.500\"/>", "mao": "<path d=\"M8 21c-2-2-4-5-4.500-8 0-1 1.400-1.400 2-.5L8 15V5.500a1.500 1.500 0 0 1 3 0V11V4a1.500 1.500 0 0 1 3 0v7V5.500a1.500 1.500 0 0 1 3 0V12V8a1.500 1.500 0 0 1 3 0v6c0 3-1.500 5-3 7z\"/>"};
 const SERV = [{"id": "designdesobrancelha", "nome": "Sobrancelha", "titulo": "Design de sobrancelha", "sub": "a consultar", "desc": "Desenhada para o formato do seu rosto.", "preco": null, "ic": "sobra"}, {"id": "henna", "nome": "Henna", "titulo": "Henna", "sub": "a consultar", "desc": "Cor que preenche as falhas.", "preco": null, "ic": "sobra"}, {"id": "buço", "nome": "Buço", "titulo": "Buço", "sub": "a consultar", "desc": "Rápido, junto com a sobrancelha.", "preco": null, "ic": "gota"}, {"id": "manicure", "nome": "Manicure", "titulo": "Manicure", "sub": "a consultar", "desc": "Cutícula, lixa e esmalte na cor que você escolher.", "preco": null, "ic": "mao"}];
 // horário de cada dia da semana (0 = domingo)
 const HOR = {"1": null, "2": null, "3": [9.0, 18.0], "4": [9.0, 18.0], "5": [9.0, 18.0], "6": [9.0, 18.0], "0": [9.0, 18.0]};
