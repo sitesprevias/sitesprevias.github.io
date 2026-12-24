@@ -9,12 +9,15 @@
 <link rel="preload" href="/m2/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/m2/m2.css">
 <script src="/carregamento/carregamento.js"></script>
+<script src="logos.js"></script>
 <style>
 body{min-height:100dvh;display:flex;flex-direction:column;background:var(--escuro);transition:background .3s}
 main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;padding:40px var(--lado) 24px;max-width:900px}
 h1{font-family:var(--display);font-weight:700;font-size:clamp(2.2rem,9vw,5rem);line-height:1.05;letter-spacing:-.04em;margin:0;color:var(--acento);overflow-wrap:anywhere}
 main p{margin:0;max-width:44ch;font-size:1.05rem}
 .de-novo{align-self:flex-start;margin-top:8px;min-height:48px;padding:0 24px;border-radius:99px;background:var(--acento);color:#0b0b0b;font-weight:700}
+.acoes{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}.acoes .de-novo{margin:0}
+.troca{min-height:48px;padding:0 20px;border-radius:99px;border:1px solid var(--acento)}
 nav{display:flex;flex-wrap:wrap;gap:8px;padding:16px var(--lado) max(24px,env(safe-area-inset-bottom))}
 nav button{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid color-mix(in srgb,var(--claro) 28%,transparent)}
 nav button[aria-pressed=true]{background:var(--claro);color:#0b0b0b;border-color:var(--claro)}
@@ -24,7 +27,8 @@ nav button[aria-pressed=true]{background:var(--claro);color:#0b0b0b;border-color
 <main>
   <h1 id="nome"></h1>
   <p id="texto"></p>
-  <button class="de-novo" type="button" id="toca">Ver de novo</button>
+  <div class="acoes"><button class="de-novo" type="button" id="toca">Ver de novo</button>
+  <button class="troca" type="button" id="logo" aria-pressed="true">Com logo</button></div>
 </main>
 <nav aria-label="Nichos" id="nichos"></nav>
 <script>
@@ -38,19 +42,22 @@ const N = {
   otica: ["Ótica", "Sua Ótica", "#6ea8ff", "#080d18", "Os óculos se desenham e o nome entra em foco. O site abre pelas lentes."],
   geral: ["Outros negócios", "Sua Loja", "#8fc57a", "#0b110a", "A inicial enche dentro do anel e a tela sobe. Serve para qualquer negócio."]
 };
+const COM = {"barbearia": "A navalha desenha a logo e o site abre num corte.", "manicure": "O pincel de esmalte desenha a logo e a tela sobe.", "estetica": "O conta-gotas desenha a logo e o site abre em círculo.", "odonto": "A escova de dentes desenha a logo e o site abre num sorriso.", "cilios": "A pinça desenha a logo e o olho se abre para o site.", "salao": "A tesoura desenha a logo e o cabelo se abre como cortina.", "otica": "A lupa desenha a logo e o site abre pelas lentes.", "geral": "A caneta desenha a logo e a tela sobe."};
+let comLogo = true;
 const $ = s => document.querySelector(s), raiz = document.documentElement;
 let atual = N[new URLSearchParams(location.search).get("n")] ? new URLSearchParams(location.search).get("n") : "barbearia";
-function toca() { const [, nome, cor, fundo, , mais] = N[atual]; Carregamento.toca({ nicho: atual, nome, cor, fundo, demo: true, ...mais }); }
+function toca() { const [, nome, cor, fundo, , mais] = N[atual]; Carregamento.toca({ nicho: atual, nome, cor, fundo, demo: true, ...mais, traco: comLogo ? LOGOS[atual] : null }); }
 function muda(k) {
   atual = k; const [, nome, cor, fundo, texto] = N[k];
   raiz.style.setProperty("--acento", cor); raiz.style.setProperty("--escuro", fundo);
-  $("#nome").textContent = nome; $("#texto").textContent = texto;
+  $("#nome").textContent = nome; $("#texto").textContent = comLogo ? COM[k] : texto;
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-pressed", b.dataset.n === k));
   if (!/[?&]parado/.test(location.search)) history.replaceState(null, "", "?n=" + k);
 }
 $("#nichos").innerHTML = Object.keys(N).map(k => `<button type="button" data-n="${k}">${N[k][0]}</button>`).join("");
 $("#nichos").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { muda(b.dataset.n); toca(); } });
 $("#toca").addEventListener("click", toca);
+$("#logo").addEventListener("click", () => { comLogo = !comLogo; $("#logo").textContent = comLogo ? "Com logo" : "Sem logo"; $("#logo").setAttribute("aria-pressed", comLogo); muda(atual); toca(); });
 muda(atual); if (!/[?&]parado/.test(location.search)) toca();
 </script>
 </body>
