@@ -462,13 +462,14 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <span><b>Théo do Corte</b><small>Barbearia</small></span>
     </a>
     <span class="nav-status"><i></i><span id="clock">Santa Maria</span></span>
-    <nav class="nav-links" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
+    <nav class="nav-links" aria-label="Seções"><a href="#galeria">Trabalhos</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#local">Local</a></nav>
     <a href="#agendar" class="btn btn--gold">Agendar</a>
   </div>
 </header>
 
 <main id="topo">
-<section class="hero" aria-labelledby="h1">
+<section class="hero foto" aria-labelledby="h1">
+  <img class="hero-bg" src="img/04.jpg" alt="" fetchpriority="high">
   <canvas id="aurora" aria-hidden="true"></canvas>
   <svg class="led" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 40 L300 18 L460 110 L760 20 L930 120 L1210 30"/></svg>
   <div class="wrap">
@@ -495,6 +496,13 @@ dialog.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;bord
       <div><h3>Horário</h3><p>Seg a sex · 9h às 20h<br>Sáb · 8h às 20h<br>Dom fechado</p></div>
       <div><h3>No Google</h3><p>Nota 5,0 · 92 avaliações<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Th%C3%A9o%20do%20Corte%20Barbershop%20Santa%20Maria%20Bras%C3%ADlia" target="_blank" rel="noopener" style="color:var(--gold)">Ver no Google ↗</a></p></div>
     </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 class="display h-sec rv">Trabalhos<br>da casa.</h2></div><p class="rv">Fotos de Théo do Corte Barbershop. Toque na foto para ampliar.</p></div>
+    <div class="cuts" id="cuts"><article class="cut rv"><button type="button" class="ph" data-lb="img/02.jpg" aria-label="Ampliar foto: Social"><img src="img/02.jpg" alt="Social, foto de Théo do Corte Barbershop" loading="lazy"></button><div class="cut-meta"><span class="n">01</span><h3>Social</h3><span class="desc">Lateral baixa e topo penteado</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/01.jpg" aria-label="Ampliar foto: Penteado"><img src="img/01.jpg" alt="Penteado, foto de Théo do Corte Barbershop" loading="lazy"></button><div class="cut-meta"><span class="n">02</span><h3>Penteado</h3><span class="desc">Acabamento no detalhe</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/04.jpg" aria-label="Ampliar foto: Na cadeira"><img src="img/04.jpg" alt="Na cadeira, foto de Théo do Corte Barbershop" loading="lazy"></button><div class="cut-meta"><span class="n">03</span><h3>Na cadeira</h3><span class="desc">Barba feita com atenção</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/03.jpg" aria-label="Ampliar foto: Atendimento"><img src="img/03.jpg" alt="Atendimento, foto de Théo do Corte Barbershop" loading="lazy"></button><div class="cut-meta"><span class="n">04</span><h3>Atendimento</h3><span class="desc">Cliente satisfeito</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/05.jpg" aria-label="Ampliar foto: Tesoura e pente"><img src="img/05.jpg" alt="Tesoura e pente, foto de Théo do Corte Barbershop" loading="lazy"></button><div class="cut-meta"><span class="n">05</span><h3>Tesoura e pente</h3><span class="desc">Corte no capricho</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/07.jpg" aria-label="Ampliar foto: Máquina"><img src="img/07.jpg" alt="Máquina, foto de Théo do Corte Barbershop" loading="lazy"></button><div class="cut-meta"><span class="n">06</span><h3>Máquina</h3><span class="desc">Lateral alinhada</span></div></article><article class="cut rv"><button type="button" class="ph" data-lb="img/06.jpg" aria-label="Ampliar foto: Para os pequenos"><img src="img/06.jpg" alt="Para os pequenos, foto de Théo do Corte Barbershop" loading="lazy"></button><div class="cut-meta"><span class="n">07</span><h3>Para os pequenos</h3><span class="desc">Atendimento com paciência</span></div></article></div>
   </div>
 </section>
 
@@ -641,7 +649,7 @@ tick(); setInterval(tick, 30000);
 const pv = { usar: false }, ideia = () => "";
 
 // serviços
-const IC = {"gota": "<path d=\"M12 3c3 4.500 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6.500 6-11z\"/><path d=\"M9.500 15a2.500 2.500 0 0 0 2.500 2.500\"/>", "corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>", "barba": "<rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"1\" transform=\"rotate(-35 12 12)\"/><path d=\"M9 14l2 2\"/>", "maquina": "<path d=\"M8 8h8v11a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 8V4M10.700 8V4M13.300 8V4M16 8V4M12 12v3\"/>"};
+const IC = {"gota": "<path d=\"M12 3c3 4.500 6 8 6 11a6 6 0 0 1-12 0c0-3 3-6.500 6-11z\"/><path d=\"M9.500 15a2.500 2.500 0 0 0 2.500 2.500\"/>", "barba": "<rect x=\"3\" y=\"9\" width=\"18\" height=\"6\" rx=\"1\" transform=\"rotate(-35 12 12)\"/><path d=\"M9 14l2 2\"/>", "maquina": "<path d=\"M8 8h8v11a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 8V4M10.700 8V4M13.300 8V4M16 8V4M12 12v3\"/>", "corte": "<path d=\"M6 6l12 12M6 18L18 6\"/><circle cx=\"5\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/>"};
 const SERV = [{"id": "cortedecabelo", "nome": "Corte", "titulo": "Corte de cabelo", "sub": "a consultar", "desc": "Do jeito que você pedir.", "preco": null, "ic": "corte"}, {"id": "degradê", "nome": "Degradê", "titulo": "Degradê", "sub": "a consultar", "desc": "Baixo, médio ou alto, sem marca entre as alturas.", "preco": null, "ic": "maquina"}, {"id": "barba", "nome": "Barba", "titulo": "Barba", "sub": "a consultar", "desc": "Alinhada no desenho do rosto.", "preco": null, "ic": "barba"}, {"id": "pinturadecabelo", "nome": "Pintura", "titulo": "Pintura de cabelo", "sub": "a consultar", "desc": "Mude ou disfarce a cor do cabelo.", "preco": null, "ic": "gota"}];
 // horário de cada dia da semana (0 = domingo)
 const HOR = {"1": [9.0, 20.0], "2": [9.0, 20.0], "3": [9.0, 20.0], "4": [9.0, 20.0], "5": [9.0, 20.0], "6": [8.0, 20.0], "0": null};
