@@ -29,6 +29,7 @@
     "otica-da-quebrada": "2026-12-29T14:00:00-03:00",
     "otica-lay-recanto": "2026-12-29T14:00:00-03:00",
     "michelle-marques": "2026-12-29T14:00:00-03:00",
+    "mil-fogos": "2026-12-29T14:00:00-03:00",
     // lote 23/12 (misto, 15 + 4 reservas), envio 23/12 a partir das 8h
     "barbearia-faixa-preta": "2026-12-26T12:00:00-03:00",
     "barbearia-imperio-114": "2026-12-26T12:00:00-03:00",
