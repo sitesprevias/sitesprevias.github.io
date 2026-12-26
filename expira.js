@@ -9,7 +9,7 @@
     "fleury-barbearia": "2026-12-27T12:00:00-03:00",
     "esmalteria-rayane-barros": "2026-12-27T12:00:00-03:00",
     "studio-laura-batista": "2026-12-27T12:00:00-03:00",
-    "espaco-thalyta-kellen": "2026-12-27T12:00:00-03:00",
+    "espaco-thalyta-kellen": "2026-12-30T21:00:00-03:00",
     "studio-fran-pessoa": "2026-12-27T12:00:00-03:00",
     "darlla-keyse-beauty-studio": "2026-12-27T12:00:00-03:00",
     "karina-aguiar-estetica": "2026-12-27T12:00:00-03:00",
