@@ -84,24 +84,24 @@
     "barbearia-florencio": "2026-12-26T18:00:00-03:00", // reativada 23/12 (follow-up)
     "movi-saude-e-bem-estar": "2026-12-26T18:00:00-03:00", // reativada 23/12 (follow-up)
     // lote 17/12 (Asa Norte, Asa Sul, Lago Sul, Lago Norte, Sobradinho II + DG Barbershop), envio 17/12 ~13h
-    "dg-barbershop": "2026-12-20T13:00:00-03:00",
+    "dg-barbershop": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
     "antonio-barbearia": "2026-12-26T18:00:00-03:00", // reativada 23/12 (follow-up)
     "caraiva-barbearia": "2026-12-21T16:30:00-03:00",
     "procurados-barbearia": "2026-12-26T18:00:00-03:00", // reativada 23/12 (follow-up)
     "ohmem-barbearia": "2026-12-20T13:00:00-03:00",
     "barbearia-leozin-du-corte": "2026-12-26T18:00:00-03:00", // reativada 23/12 (follow-up)
     "barbearia-dn-cortes": "2026-12-26T18:00:00-03:00", // reativada 23/12 (follow-up)
-    "barbearia-distrito-44": "2026-12-20T13:00:00-03:00",
+    "barbearia-distrito-44": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
     "barbearia-do-carlos": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
     "barbearia-shaolin": "2026-12-20T13:00:00-03:00",
-    "andre-elite-barber-shop": "2026-12-20T13:00:00-03:00",
-    "maria-fashion-salao": "2026-12-20T13:00:00-03:00",
-    "rose-paz-conceito-de-beleza": "2026-12-20T13:00:00-03:00",
-    "studio-classe-a": "2026-12-20T13:00:00-03:00",
-    "meire-reis-momento-de-beleza": "2026-12-20T13:00:00-03:00",
-    "the-beauty-spa": "2026-12-20T13:00:00-03:00",
-    "lilih-salao-e-esmalteria": "2026-12-20T13:00:00-03:00",
-    "dimaria-fashion-hair": "2026-12-20T13:00:00-03:00",
+    "andre-elite-barber-shop": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "maria-fashion-salao": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "rose-paz-conceito-de-beleza": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "studio-classe-a": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "meire-reis-momento-de-beleza": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "the-beauty-spa": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "lilih-salao-e-esmalteria": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "dimaria-fashion-hair": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
     "studio-fabiana-rodrigues": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
     "helo-ferreira-cabeleireira": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
     "espaco-88-barbearia": "2026-12-26T18:00:00-03:00", // reativada 23/12 (follow-up)
@@ -111,8 +111,8 @@
     "premium-barber-shop-taguatinga": "2026-12-19T15:00:00-03:00",
     "paula-lopes-studio-hair": "2026-12-19T15:00:00-03:00",
     "adelma-veras-hair": "2026-12-19T15:00:00-03:00",
-    "eg-barbearia": "2026-12-19T15:00:00-03:00",
-    "mv-barbershop": "2026-12-19T15:00:00-03:00",
+    "eg-barbearia": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "mv-barbershop": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
     "barbatum-barbearia": "2026-12-19T15:00:00-03:00",
     "premium-barbearia-arniqueira": "2026-12-19T15:00:00-03:00",
     "barbearia-borges": "2026-12-19T15:00:00-03:00",
