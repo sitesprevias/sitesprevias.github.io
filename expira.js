@@ -238,6 +238,8 @@
     "barbearia-pai-dos-cortes": "2026-12-16T17:00:00-03:00",
     "barbearia-viena": "2026-12-16T17:00:00-03:00",
     "brecho-lavo-ta-nova": "2026-12-30T21:00:00-03:00", // reativada 26/12 (follow-up)
+    "brecho-lavo-ilustrativo": "2026-12-30T21:00:00-03:00", // versão para a Márcia (27/12)
+    "brecho-lavo-enxuto": "2026-12-30T21:00:00-03:00", // versão para a Márcia (27/12)
     "clinica-blu-estetica": "2026-12-16T17:00:00-03:00",
     "clinica-dra-fernanda-alves": "2026-12-16T17:00:00-03:00",
     "clinica-elegance-estetica": "2026-12-16T17:00:00-03:00",
