@@ -4,6 +4,7 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    "otica-generica-express": "2026-12-31T12:00:00-03:00", // envio a decidir pelo Victor (28/12)
     "oticas-komfort-taguatinga": "2026-12-31T12:00:00-03:00", // envio 28/12 de manhã
     "amor-da-celia": "2026-12-29T23:30:00-03:00", // envio 26/12 à noite
     // lote 24/12, envio 24/12 de manhã
