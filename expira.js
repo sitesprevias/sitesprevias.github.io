@@ -151,7 +151,7 @@
     "barbearia-edward": "2026-12-18T08:00:00-03:00",
     "bernabeu-barbearia": "2026-12-18T08:00:00-03:00",
     "jp-barbearia-brazlandia": "2026-12-18T08:00:00-03:00",
-    "barber-ponto-chick": "2026-12-18T08:00:00-03:00",
+    "barber-ponto-chick": "2026-12-30T21:00:00-03:00", // reativada 26/12 (follow-up)
     "barbearia-kings-brazlandia": "2026-12-18T08:00:00-03:00",
     "barbearia-markosbraz": "2026-12-18T08:00:00-03:00",
     "barbearia-do-diego": "2026-12-18T08:00:00-03:00",
@@ -216,7 +216,7 @@
     "studio-maria-bonita": "2026-12-15T17:00:00-03:00",
     "espaco-da-beleza-benvina-anjos": "2026-12-15T17:00:00-03:00",
     "studio-leonardo-alves": "2026-12-15T17:00:00-03:00",
-    "eucilene-kamimura": "2026-12-15T17:00:00-03:00",
+    "eucilene-kamimura": "2026-12-30T21:00:00-03:00", // reativada 26/12 (follow-up)
     "studio-jessica-cunha": "2026-12-15T17:00:00-03:00",
     "dra-nayara-moema-beauty-clinic": "2026-12-15T17:00:00-03:00",
     "estetica-carla-medeiros": "2026-12-26T21:00:00-03:00",
@@ -235,7 +235,7 @@
     "barbearia-nunes-sudoeste": "2026-12-16T17:00:00-03:00",
     "barbearia-pai-dos-cortes": "2026-12-16T17:00:00-03:00",
     "barbearia-viena": "2026-12-16T17:00:00-03:00",
-    "brecho-lavo-ta-nova": "2026-12-16T17:00:00-03:00",
+    "brecho-lavo-ta-nova": "2026-12-30T21:00:00-03:00", // reativada 26/12 (follow-up)
     "clinica-blu-estetica": "2026-12-16T17:00:00-03:00",
     "clinica-dra-fernanda-alves": "2026-12-16T17:00:00-03:00",
     "clinica-elegance-estetica": "2026-12-16T17:00:00-03:00",
@@ -250,7 +250,7 @@
     "wellinson-barbearia": "2026-12-16T17:00:00-03:00",
     // Óticas Ohana (Recanto das Emas), envio previsto 09/12 de manhã
     "otica-ohana": "2026-12-12T09:00:00-03:00",
-    "otica-ohana-v2": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
+    "otica-ohana-v2": "2026-12-30T21:00:00-03:00", // reativada 26/12 (follow-up)
     "jhessy-nails": "2026-12-19T16:20:00-03:00", // Victor pediu fechar em 19/12 16h18 (ela já viu pelo Instagram)
     // JGCM Cirurgiões-Dentistas, envio programado pelo Victor 09/12 de manhã
     "jgcm-cirurgioes-dentistas": "2026-12-12T12:00:00-03:00",
