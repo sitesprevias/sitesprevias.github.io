@@ -38,7 +38,7 @@
     "oticas-paguemenos": "2026-12-29T14:00:00-03:00",
     "otica-da-quebrada": "2026-12-29T14:00:00-03:00",
     "otica-lay-recanto": "2026-12-29T14:00:00-03:00",
-    "michelle-marques": "2026-12-29T14:00:00-03:00",
+    "michelle-marques": "2026-12-31T18:00:00-03:00", // follow-up 28/12
     "mil-fogos": "2026-12-29T14:00:00-03:00",
     "fabrica-do-corte": "2026-12-29T14:00:00-03:00",
     // lote 23/12 (misto, 15 + 4 reservas), envio 23/12 a partir das 8h
@@ -108,10 +108,10 @@
     "maria-fashion-salao": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
     "rose-paz-conceito-de-beleza": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
     "studio-classe-a": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
-    "meire-reis-momento-de-beleza": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "meire-reis-momento-de-beleza": "2026-12-31T18:00:00-03:00", // follow-up 28/12
     "the-beauty-spa": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
     "lilih-salao-e-esmalteria": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
-    "dimaria-fashion-hair": "2026-12-29T18:00:00-03:00", // reativada 26/12 (follow-up)
+    "dimaria-fashion-hair": "2026-12-31T18:00:00-03:00", // follow-up 28/12
     "studio-fabiana-rodrigues": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
     "helo-ferreira-cabeleireira": "2026-12-25T18:00:00-03:00", // reativada 22/12 (follow-up)
     "espaco-88-barbearia": "2026-12-26T18:00:00-03:00", // reativada 23/12 (follow-up)
