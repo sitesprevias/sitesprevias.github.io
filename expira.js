@@ -24,6 +24,8 @@
     "barbearia-mustafa": "2026-12-31T14:00:00-03:00",
     "barbearia-bacana": "2026-12-31T14:00:00-03:00",
     "distribuidora-no-grau": "2026-12-31T14:00:00-03:00",
+    "barbearia-los-brabos": "2026-12-31T14:00:00-03:00",
+    "tok-cell-recanto": "2026-12-31T14:00:00-03:00",
     "otica-generica-express": "2026-12-31T12:00:00-03:00", // envio a decidir pelo Victor (28/12)
     "oticas-komfort-taguatinga": "2026-12-31T12:00:00-03:00", // envio 28/12 de manhã
     "amor-da-celia": "2026-12-29T23:30:00-03:00", // envio 26/12 à noite
