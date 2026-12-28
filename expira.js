@@ -46,6 +46,9 @@
     "mr-grill": "2027-01-02T18:00:00-03:00",
     "globo-celular": "2027-01-02T18:00:00-03:00",
     "the-ogro-store": "2027-01-02T18:00:00-03:00",
+    "panela-velha": "2027-01-02T18:00:00-03:00",
+    "studio-patricia-dantas": "2027-01-02T18:00:00-03:00",
+    "hudson-barbearia": "2027-01-02T18:00:00-03:00",
     "otica-generica-express": "2026-12-31T12:00:00-03:00", // envio a decidir pelo Victor (28/12)
     "oticas-komfort-taguatinga": "2026-12-31T12:00:00-03:00", // envio 28/12 de manhã
     "amor-da-celia": "2026-12-29T23:30:00-03:00", // envio 26/12 à noite
