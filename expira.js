@@ -4,6 +4,13 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // Avenida Potiguar, envio 28/12
+    "tech-cell-recanto": "2026-12-31T14:00:00-03:00",
+    "otica-exclusiva-recanto": "2026-12-31T14:00:00-03:00",
+    "oticas-imperatriz-recanto": "2026-12-31T14:00:00-03:00",
+    "closet-majohn": "2026-12-31T14:00:00-03:00",
+    "hoomau-store-recanto": "2026-12-31T14:00:00-03:00",
+    "alo-digitall": "2026-12-31T14:00:00-03:00",
     "otica-generica-express": "2026-12-31T12:00:00-03:00", // envio a decidir pelo Victor (28/12)
     "oticas-komfort-taguatinga": "2026-12-31T12:00:00-03:00", // envio 28/12 de manhã
     "amor-da-celia": "2026-12-29T23:30:00-03:00", // envio 26/12 à noite
