@@ -11,6 +11,19 @@
     "closet-majohn": "2026-12-31T14:00:00-03:00",
     "hoomau-store-recanto": "2026-12-31T14:00:00-03:00",
     "alo-digitall": "2026-12-31T14:00:00-03:00",
+    "agropets-recanto": "2026-12-31T14:00:00-03:00",
+    "moveis-potiguar": "2026-12-31T14:00:00-03:00",
+    "barbearia-5370": "2026-12-31T14:00:00-03:00",
+    "super-10-confeccoes": "2026-12-31T14:00:00-03:00",
+    "adega-abduzion": "2026-12-31T14:00:00-03:00",
+    "claudia-coiffeur": "2026-12-31T14:00:00-03:00",
+    "life-pratas": "2026-12-31T14:00:00-03:00",
+    "point-do-peixe": "2026-12-31T14:00:00-03:00",
+    "agroshop-vet": "2026-12-31T14:00:00-03:00",
+    "piff-paff-bar": "2026-12-31T14:00:00-03:00",
+    "barbearia-mustafa": "2026-12-31T14:00:00-03:00",
+    "barbearia-bacana": "2026-12-31T14:00:00-03:00",
+    "distribuidora-no-grau": "2026-12-31T14:00:00-03:00",
     "otica-generica-express": "2026-12-31T12:00:00-03:00", // envio a decidir pelo Victor (28/12)
     "oticas-komfort-taguatinga": "2026-12-31T12:00:00-03:00", // envio 28/12 de manhã
     "amor-da-celia": "2026-12-29T23:30:00-03:00", // envio 26/12 à noite
