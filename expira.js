@@ -4,6 +4,8 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // Dingo Barber (Limeira-SP), envio 29/12
+    "dingo-barber": "2027-01-01T10:00:00-03:00",
     // Avenida Potiguar, envio 28/12
     "tech-cell-recanto": "2026-12-31T14:00:00-03:00",
     "otica-exclusiva-recanto": "2026-12-31T14:00:00-03:00",
