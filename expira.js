@@ -45,7 +45,7 @@
     "artcopy-papelaria": "2027-01-02T18:00:00-03:00",
     "t2-papelaria": "2027-01-02T18:00:00-03:00",
     "sula-esmalteria": "2027-01-02T18:00:00-03:00",
-    "barbearia-estilos": "2027-01-02T18:00:00-03:00",
+    "barbearia-estilos": "2026-12-31T16:07:00-03:00", // Victor, 30/12: fecha em 24h
     "amarelinha-embalagens": "2027-01-02T18:00:00-03:00",
     "mr-grill": "2027-01-02T18:00:00-03:00",
     "globo-celular": "2027-01-02T18:00:00-03:00",
