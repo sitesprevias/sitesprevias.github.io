@@ -4,6 +4,8 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // Bonita Layssa Laner (Ceilândia), envio previsto 31/12
+    "bonita-layssa-laner": "2027-01-03T18:00:00-03:00",
     // Dingo Barber (Limeira-SP), envio 29/12
     "dingo-barber": "2027-01-01T12:00:00-03:00",
     // Avenida Potiguar, envio 28/12
