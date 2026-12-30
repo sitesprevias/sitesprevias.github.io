@@ -52,7 +52,7 @@
     "the-ogro-store": "2027-01-02T18:00:00-03:00",
     "panela-velha": "2027-01-02T18:00:00-03:00",
     "studio-patricia-dantas": "2027-01-02T18:00:00-03:00",
-    "hudson-barbearia": "2027-01-02T18:00:00-03:00",
+    "hudson-barbearia": "2027-01-03T12:00:00-03:00",
     "fauna-brazil-vet": "2027-01-03T12:00:00-03:00",
     "mr-studio-miriam-ramos": "2027-01-03T12:00:00-03:00",
     "estudio-depiladona": "2027-01-03T12:00:00-03:00",
