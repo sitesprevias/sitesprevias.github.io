@@ -4,6 +4,10 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    "sunsaki": "2027-01-03T12:00:00-03:00",
+    "noru-sushi": "2027-01-03T12:00:00-03:00",
+    "pao-recheado": "2027-01-03T12:00:00-03:00",
+    "world-magic-burger": "2027-01-03T12:00:00-03:00",
     "the-seven-burguer": "2027-01-03T12:00:00-03:00",
     "royal-burger": "2027-01-03T12:00:00-03:00",
     "389-burger": "2027-01-03T12:00:00-03:00",
