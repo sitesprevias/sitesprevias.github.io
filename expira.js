@@ -6,8 +6,8 @@
   var VALIDADE = {
     // Sōdai Sushi, versão com fotos: fechada a pedido do Victor em 31/12 (a versão motion continua no ar)
     "sodai-sushi": "2026-12-31T01:50:00-03:00",
-    // Bonita Layssa Laner (Ceilândia), envio previsto 31/12
-    "bonita-layssa-laner": "2027-01-03T18:00:00-03:00",
+    // Bonita Layssa Laner (Ceilândia), envio adiado, previsto 02/01
+    "bonita-layssa-laner": "2027-01-05T12:00:00-03:00",
     // Dingo Barber (Limeira-SP), envio 29/12
     "dingo-barber": "2027-01-01T12:00:00-03:00",
     // Avenida Potiguar, envio 28/12
