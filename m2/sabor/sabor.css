@@ -163,3 +163,22 @@ section{scroll-margin-top:0}
   .hero p{max-width:34em}
 }
 @media (min-width:861px) and (max-width:1240px){.rapidos{grid-template-columns:repeat(4,minmax(0,1fr))}.rapidos img{max-width:84px;margin-inline:auto}}
+
+/* cena com fotos (2D) */
+#peca{position:fixed;left:0;top:0;width:0;height:0;z-index:1;pointer-events:none;will-change:transform;transform-origin:0 0}
+#peca img{position:absolute;left:0;top:0;max-width:none;will-change:transform}
+.vitrine{position:absolute;inset:0;margin:auto;width:100%;aspect-ratio:4/3;max-height:100%;border-radius:32px;overflow:hidden;background:var(--escuro)}
+.vitrine img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto .cardapio [data-palco]{cursor:auto;z-index:auto}
+.bandeja{position:absolute;inset:0;margin:auto;height:min(100%,400px);border-radius:32px;background:var(--escuro);box-shadow:inset 0 0 0 10px color-mix(in srgb,var(--escuro) 86%,#fff)}
+.bandeja.vazia::after{content:"Bandeja vazia";position:absolute;inset:0;display:grid;place-items:center;color:color-mix(in srgb,var(--claro) 72%,var(--escuro))}
+.prato{position:absolute;left:0;top:0;width:100px;height:100px;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.prato img{width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:0 5px 12px rgba(0,0,0,.45)}
+.voa{position:fixed;left:0;top:0;width:120px;height:120px;border-radius:50%;z-index:60;pointer-events:none}
+.foto .rapidos img,.foto .escolhidos img{border-radius:50%;object-fit:cover}.foto .rapidos img{margin-bottom:6px}
+@media (max-width:860px){.vitrine{width:calc(100% - 40px);border-radius:24px}.bandeja{border-radius:24px;box-shadow:inset 0 0 0 7px color-mix(in srgb,var(--escuro) 86%,#fff)}}
+.vitrine{aspect-ratio:6/5}
+.bandeja{background:var(--cartao,var(--claro));box-shadow:inset 0 0 0 10px color-mix(in srgb,var(--cartao,var(--claro)) 80%,var(--escuro))}
+.bandeja.vazia::after{color:var(--escuro)}
+.prato img{border:3px solid var(--claro)}
+@media (max-width:860px){.vitrine{aspect-ratio:11/10}.bandeja{box-shadow:inset 0 0 0 7px color-mix(in srgb,var(--cartao,var(--claro)) 80%,var(--escuro))}.foto .pedido [data-palco]{margin:16px 0}.montagem h2,.montagem .passos{position:relative;z-index:2}}
