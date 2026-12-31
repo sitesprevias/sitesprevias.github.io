@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR" style="--fundo:#c5d86d;--escuro:#14241b;--claro:#f7faf1;--destaque:#ff7442">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<script src="/protege.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Site 3D para restaurante de sushi</title>
+<meta name="description" content="Modelo de site com sushi em 3D: o cliente vê cada peça, monta a barca e manda o pedido pelo WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#c5d86d">
+<meta property="og:title" content="Site 3D para restaurante de sushi"><meta property="og:description" content="Modelo de site com sushi em 3D: o cliente vê cada peça, monta a barca e manda o pedido pelo WhatsApp."><meta property="og:image" content="https://sitesprevias.github.io/m2/sabor/img/sushi/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%229%22%20fill%3D%22%2314241b%22/%3E%3Crect%20x%3D%226%22%20y%3D%2215%22%20width%3D%2220%22%20height%3D%229%22%20rx%3D%224%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M4%2015q12-9%2024%200v3H4z%22%20fill%3D%22%23ff7442%22/%3E%3C/svg%3E">
+<link rel="preload" href="/m2/sabor/fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/m2/sabor/sabor.css">
+<script type="importmap">{"imports":{"three":"/m2/lib/three.module.min.js"}}</script>
+<link rel="modulepreload" href="/m2/lib/three.module.min.js"><link rel="modulepreload" href="/m2/sabor/kit3d.js"><link rel="modulepreload" href="/m2/sabor/temas/sushi.js">
+</head>
+<body>
+<div class="carrega" aria-hidden="true"><div class="carrega__meio">Nome do restaurante<div class="tira"></div><i class="hashi hashi--a"></i><i class="hashi hashi--b"></i></div></div>
+<script>(function(){var h=document.documentElement,t=performance.now(),m=matchMedia("(prefers-reduced-motion: reduce)").matches,v=0,f=0;try{v=sessionStorage.getItem("visto"+location.pathname);sessionStorage.setItem("visto"+location.pathname,1)}catch(e){}var min=m||v?0:1900;function abre(){if(f)return;f=1;h.classList.add("aberto");dispatchEvent(new Event("sabor-abre"))}addEventListener("sabor-pronto",function(){setTimeout(abre,Math.max(0,min-(performance.now()-t)))});setTimeout(abre,4500);document.querySelector(".carrega").addEventListener("click",abre)})()</script>
+<a class="pular" href="#cardapio">Pular para o cardápio</a>
+<canvas id="cena" aria-hidden="true"></canvas>
+<header class="topo"><div class="wrap"><a class="marca" href="#inicio" aria-label="Nome do restaurante, início"><span>Nome do restaurante</span></a><a class="sacola" href="#pedir">Pedido <b data-total>0</b></a></div></header>
+<main>
+<section class="hero" id="inicio" tabindex="-1">
+  <div class="palavra" aria-hidden="true" style="--larg:4.347"><span style="--i:0">S</span><span style="--i:1">U</span><span style="--i:2">S</span><span style="--i:3">H</span><span style="--i:4">I</span></div>
+  <div data-palco="hero"><img class="reserva" src="/m2/sabor/img/sushi/niguiri.webp" alt=""></div>
+  <div class="hero__pe frente"><div class="wrap"><div><h1>Monte sua barca de sushi e peça pelo WhatsApp</h1><p>Escolha as peças, veja a barca encher e mande o pedido pronto.</p></div><a class="bt" href="#cardapio">Ver o cardápio</a></div></div>
+</section>
+<section class="montagem" id="montagem" style="--n:4">
+  <div class="montagem__fixo"><div class="wrap"><div class="frente"><h2>Como se monta um niguiri</h2><ol class="passos" id="passos"><li><h3>Arroz</h3><div class="corpo"><p>Temperado com vinagre de arroz e moldado na mão, ainda morno.</p></div></li>
+<li><h3>Wasabi</h3><div class="corpo"><p>Uma pincelada fina entre o arroz e o peixe.</p></div></li>
+<li><h3>Salmão</h3><div class="corpo"><p>A fatia cobre o arroz e cai um pouco nas pontas.</p></div></li>
+<li><h3>Nori</h3><div class="corpo"><p>A tira de alga prende o peixe no arroz.</p></div></li></ol></div>
+  <div data-palco="montagem"><img class="reserva" src="/m2/sabor/img/sushi/niguiri.webp" alt=""></div></div></div>
+</section>
+<section class="cardapio" id="cardapio" tabindex="-1">
+  <div class="wrap"><div data-palco="cardapio"><img class="reserva" id="vitrine-img" src="/m2/sabor/img/sushi/niguiri.webp" alt=""></div>
+  <div class="texto frente"><h2>Cardápio</h2><ol class="itens"><li data-item="0"><button class="sel" type="button" aria-pressed="false"><strong>Niguiri de salmão</strong><span>Arroz, fatia de salmão e tira de nori</span></button><div class="conta"><button type="button" data-menos aria-label="Tirar Niguiri de salmão">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Niguiri de salmão no pedido">+</button></div></li>
+<li data-item="1"><button class="sel" type="button" aria-pressed="false"><strong>Uramaki</strong><span>Arroz por fora, salmão, abacate e gergelim</span></button><div class="conta"><button type="button" data-menos aria-label="Tirar Uramaki">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Uramaki no pedido">+</button></div></li>
+<li data-item="2"><button class="sel" type="button" aria-pressed="false"><strong>Hot roll</strong><span>Empanado e frito, com cream cheese e cebolinha</span></button><div class="conta"><button type="button" data-menos aria-label="Tirar Hot roll">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Hot roll no pedido">+</button></div></li>
+<li data-item="3"><button class="sel" type="button" aria-pressed="false"><strong>Temaki de salmão</strong><span>Cone de nori com arroz, salmão e pepino</span></button><div class="conta"><button type="button" data-menos aria-label="Tirar Temaki de salmão">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Temaki de salmão no pedido">+</button></div></li>
+<li data-item="4"><button class="sel" type="button" aria-pressed="false"><strong>Sashimi de salmão</strong><span>Cinco fatias sobre nabo ralado</span></button><div class="conta"><button type="button" data-menos aria-label="Tirar Sashimi de salmão">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Sashimi de salmão no pedido">+</button></div></li>
+<li data-item="5"><button class="sel" type="button" aria-pressed="false"><strong>Hossomaki</strong><span>Enrolado fino de nori, arroz e salmão</span></button><div class="conta"><button type="button" data-menos aria-label="Tirar Hossomaki">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Hossomaki no pedido">+</button></div></li>
+<li data-item="6"><button class="sel" type="button" aria-pressed="false"><strong>Gunkan de ikura</strong><span>Ovas de salmão sobre arroz, com nori em volta</span></button><div class="conta"><button type="button" data-menos aria-label="Tirar Gunkan de ikura">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Gunkan de ikura no pedido">+</button></div></li></ol></div></div>
+</section>
+<section class="pedido" id="pedir" tabindex="-1">
+  <div class="wrap">
+    <div class="pedido__cena"><div class="frente"><h2>Sua barca</h2><p>Toque nas peças para colocar na barca.</p></div><div data-palco="barca"></div><ul class="rapidos frente" id="rapidos"><li data-item="0"><button type="button" data-mais aria-label="Pôr Niguiri de salmão no pedido"><img src="/m2/sabor/img/sushi/niguiri.webp" alt="" width="240" height="240" loading="lazy">Niguiri<i data-n aria-hidden="true">0</i></button></li>
+<li data-item="1"><button type="button" data-mais aria-label="Pôr Uramaki no pedido"><img src="/m2/sabor/img/sushi/uramaki.webp" alt="" width="240" height="240" loading="lazy">Uramaki<i data-n aria-hidden="true">0</i></button></li>
+<li data-item="2"><button type="button" data-mais aria-label="Pôr Hot roll no pedido"><img src="/m2/sabor/img/sushi/hot.webp" alt="" width="240" height="240" loading="lazy">Hot roll<i data-n aria-hidden="true">0</i></button></li>
+<li data-item="3"><button type="button" data-mais aria-label="Pôr Temaki de salmão no pedido"><img src="/m2/sabor/img/sushi/temaki.webp" alt="" width="240" height="240" loading="lazy">Temaki<i data-n aria-hidden="true">0</i></button></li>
+<li data-item="4"><button type="button" data-mais aria-label="Pôr Sashimi de salmão no pedido"><img src="/m2/sabor/img/sushi/sashimi.webp" alt="" width="240" height="240" loading="lazy">Sashimi<i data-n aria-hidden="true">0</i></button></li>
+<li data-item="5"><button type="button" data-mais aria-label="Pôr Hossomaki no pedido"><img src="/m2/sabor/img/sushi/hossomaki.webp" alt="" width="240" height="240" loading="lazy">Hossomaki<i data-n aria-hidden="true">0</i></button></li>
+<li data-item="6"><button type="button" data-mais aria-label="Pôr Gunkan de ikura no pedido"><img src="/m2/sabor/img/sushi/gunkan.webp" alt="" width="240" height="240" loading="lazy">Gunkan<i data-n aria-hidden="true">0</i></button></li></ul></div>
+    <form class="folha frente" id="pedido" novalidate>
+      <h3>Seu pedido</h3><p id="vazio">A barca está vazia. Escolha a primeira peça.</p><ul class="escolhidos"><li data-item="0"><img src="/m2/sabor/img/sushi/niguiri.webp" alt="" width="52" height="52" loading="lazy"><span>Niguiri de salmão</span><div class="conta"><button type="button" data-menos aria-label="Tirar Niguiri de salmão">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Niguiri de salmão no pedido">+</button></div></li>
+<li data-item="1"><img src="/m2/sabor/img/sushi/uramaki.webp" alt="" width="52" height="52" loading="lazy"><span>Uramaki</span><div class="conta"><button type="button" data-menos aria-label="Tirar Uramaki">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Uramaki no pedido">+</button></div></li>
+<li data-item="2"><img src="/m2/sabor/img/sushi/hot.webp" alt="" width="52" height="52" loading="lazy"><span>Hot roll</span><div class="conta"><button type="button" data-menos aria-label="Tirar Hot roll">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Hot roll no pedido">+</button></div></li>
+<li data-item="3"><img src="/m2/sabor/img/sushi/temaki.webp" alt="" width="52" height="52" loading="lazy"><span>Temaki de salmão</span><div class="conta"><button type="button" data-menos aria-label="Tirar Temaki de salmão">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Temaki de salmão no pedido">+</button></div></li>
+<li data-item="4"><img src="/m2/sabor/img/sushi/sashimi.webp" alt="" width="52" height="52" loading="lazy"><span>Sashimi de salmão</span><div class="conta"><button type="button" data-menos aria-label="Tirar Sashimi de salmão">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Sashimi de salmão no pedido">+</button></div></li>
+<li data-item="5"><img src="/m2/sabor/img/sushi/hossomaki.webp" alt="" width="52" height="52" loading="lazy"><span>Hossomaki</span><div class="conta"><button type="button" data-menos aria-label="Tirar Hossomaki">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Hossomaki no pedido">+</button></div></li>
+<li data-item="6"><img src="/m2/sabor/img/sushi/gunkan.webp" alt="" width="52" height="52" loading="lazy"><span>Gunkan de ikura</span><div class="conta"><button type="button" data-menos aria-label="Tirar Gunkan de ikura">−</button><b data-n>0</b><button type="button" data-mais aria-label="Pôr Gunkan de ikura no pedido">+</button></div></li></ul><p id="soma" hidden>Total dos itens <b></b></p><span class="erro" id="erro-itens" role="alert"></span>
+      <fieldset class="modo"><legend class="so-leitor">Como quer receber</legend><label><input type="radio" name="modo" value="Entrega" checked><span>Entrega</span></label><label><input type="radio" name="modo" value="Retirada"><span>Retirada</span></label></fieldset>
+      <label class="campo"><span>Nome</span><input name="nome" autocomplete="name"><span class="erro" role="alert"></span></label>
+      <label class="campo" id="campo-endereco"><span>Endereço</span><input name="endereco" autocomplete="street-address"><span class="erro" role="alert"></span></label>
+      <label class="campo"><span>Observação (opcional)</span><textarea name="obs" rows="2" autocomplete="off"></textarea></label>
+      <button class="bt" type="submit">Enviar pedido no WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="fim"><div class="wrap frente"><div class="fim__linha"><h2>Bateu a fome? Peça sua barca.</h2><a class="bt bt--destaque" href="#pedir">Montar pedido</a></div>
+<footer class="rodape"><span>Nome do restaurante</span><a href="https://wa.me/5561981806139?text=Ol%C3%A1%2C%20Victor%21%20Vi%20um%20site%20de%20restaurante%20seu%20e%20quero%20um%20assim." target="_blank" rel="noopener">Criado por Victor · quero um site assim</a></footer></div></section>
+</main>
+<div class="so-leitor" id="aviso" role="status"></div>
+<script type="application/json" id="sabor-dados">{"tema": "sushi", "itens": [{"nome": "Niguiri de salmão", "curto": "Niguiri", "desc": "Arroz, fatia de salmão e tira de nori", "peca": "niguiri", "img": "/m2/sabor/img/sushi/niguiri.webp"}, {"nome": "Uramaki", "desc": "Arroz por fora, salmão, abacate e gergelim", "peca": "uramaki", "img": "/m2/sabor/img/sushi/uramaki.webp"}, {"nome": "Hot roll", "desc": "Empanado e frito, com cream cheese e cebolinha", "peca": "hot", "img": "/m2/sabor/img/sushi/hot.webp"}, {"nome": "Temaki de salmão", "curto": "Temaki", "desc": "Cone de nori com arroz, salmão e pepino", "peca": "temaki", "img": "/m2/sabor/img/sushi/temaki.webp"}, {"nome": "Sashimi de salmão", "curto": "Sashimi", "desc": "Cinco fatias sobre nabo ralado", "peca": "sashimi", "img": "/m2/sabor/img/sushi/sashimi.webp"}, {"nome": "Hossomaki", "desc": "Enrolado fino de nori, arroz e salmão", "peca": "hossomaki", "img": "/m2/sabor/img/sushi/hossomaki.webp"}, {"nome": "Gunkan de ikura", "curto": "Gunkan", "desc": "Ovas de salmão sobre arroz, com nori em volta", "peca": "gunkan", "img": "/m2/sabor/img/sushi/gunkan.webp"}], "textos": {"erro_vazio": "Escolha pelo menos uma peça."}}</script>
+<script src="/m2/lib/lenis.min.js" defer></script>
+<script type="module" src="/m2/sabor/sabor.js"></script>
+</body>
+</html>
