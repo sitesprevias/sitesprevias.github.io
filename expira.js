@@ -4,6 +4,10 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    "mizzo-sushi": "2027-01-03T12:00:00-03:00",
+    "wrap-roll-sushi": "2027-01-03T12:00:00-03:00",
+    "bulls-carne-e-ponto": "2027-01-03T12:00:00-03:00",
+    "reds-burguer": "2027-01-03T12:00:00-03:00",
     // Foster's Burger (modelo motion), envio 31/12
     "fosters-burger": "2027-01-03T12:00:00-03:00",
     // Sōdai Sushi, versão com fotos: fechada a pedido do Victor em 31/12 (a versão motion continua no ar)
