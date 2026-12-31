@@ -1,0 +1,28 @@
+/* versão motion graphics */
+.quadros{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.quadro{position:absolute;inset:0;background:var(--qf);color:var(--qt);display:flex;flex-direction:column;justify-content:center;overflow:hidden;visibility:hidden}
+.quadro__linha{font-family:Titulo;white-space:pre;line-height:.98;width:max-content;color:color-mix(in srgb,var(--qt) 24%,var(--qf));will-change:transform;text-transform:uppercase}
+.quadro__linha.cheia{color:var(--qt)}
+.quadro--leve{visibility:visible;clip-path:var(--de);transition:clip-path .55s cubic-bezier(.6,0,.1,1)}.quadro--leve.on{clip-path:var(--ate)}
+.quadro--leve .quadro__linha,.quadro--leve .cheia{color:color-mix(in srgb,var(--qt) 9%,var(--qf))}
+html{overflow-x:clip}.arte{transition:opacity .6s .1s}.em-vinheta .arte{opacity:0;transition:none}
+.hero__pe,.palavra{transition:opacity .2s}.em-vinheta .hero__pe,.em-vinheta .palavra{opacity:0}
+.montagem{height:calc(100vh + var(--n)*78vh)}
+.montagem .wrap{position:relative}.montagem h2,.montagem .passos{color:var(--mt,var(--claro));transition:color .3s;border-color:currentColor}
+.passos li,.passos li.ativo{color:inherit;border-color:color-mix(in srgb,currentColor 35%,transparent)}.passos li{opacity:.78;transition:opacity .3s}.passos li.ativo{opacity:1}
+.passos h3{transform-origin:0 50%;transition:transform .5s cubic-bezier(.2,1.7,.4,1)}.passos li.ativo h3{color:inherit;transform:scale(1.5);margin-block:.25em}
+.estouro{position:absolute;overflow:visible;fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round}.estouro circle{stroke-width:0}
+/* faixas */
+.faixas{position:relative;z-index:3;background:var(--claro);overflow:clip;padding:clamp(64px,11vh,120px) 0 0;margin-top:-1px}
+.faixa{background:var(--destaque);color:var(--sobre-destaque);transform:rotate(-3deg) scale(1.04);padding:.18em 0}.faixa+.faixa{background:var(--sobre);color:var(--fundo);transform:rotate(2.2deg) scale(1.04);margin-top:.3em;z-index:-1;position:relative}
+.faixa{font-family:Titulo;font-size:clamp(2.4rem,6.4vw,6.4rem);line-height:1.1}.faixa__corre{display:flex;align-items:center;gap:.4em;width:max-content;white-space:nowrap;will-change:transform}.faixa img{width:1.05em;height:1.05em;border-radius:50%;object-fit:cover;flex:none}
+/* cardápio */
+.vitrine{overflow:visible;background:none}.vitrine img{border-radius:32px}
+.selo{position:absolute;right:-14px;top:-30px;z-index:900;width:132px;height:132px;display:grid;place-content:center;text-align:center;background:var(--destaque);color:var(--sobre-destaque);font-weight:700;font-size:.9rem;line-height:1.1;clip-path:polygon(50% 0,59.6% 14.5%,75% 6.7%,76.2% 23.8%,93.3% 25%,85.5% 40.4%,100% 50%,85.5% 59.6%,93.3% 75%,76.2% 76.2%,75% 93.3%,59.6% 85.5%,50% 100%,40.4% 85.5%,25% 93.3%,23.8% 76.2%,6.7% 75%,14.5% 59.6%,0 50%,14.5% 40.4%,6.7% 25%,23.8% 23.8%,25% 6.7%,40.4% 14.5%)}
+.selo b{display:block;font-size:1.55rem;font-variant-numeric:tabular-nums}
+.itens>li{transition:background-color .25s,transform .45s cubic-bezier(.2,1.7,.4,1)}@media (min-width:861px){.itens>li.ativo{transform:translateX(-14px) scale(1.02)}}
+/* títulos e fotos */
+.sobe{display:inline-block;overflow:hidden;padding:.12em .04em .2em;margin:-.12em -.04em -.2em;vertical-align:top}.sobe>span{display:inline-block;transform:translateY(125%) rotate(9deg);transform-origin:0 100%;transition:transform .75s cubic-bezier(.2,1.35,.35,1) calc(var(--i)*80ms)}.visto .sobe>span{transform:none}
+.fotos__grade>div{position:relative}.fotos__grade>div::after{content:"";position:absolute;inset:0;background:var(--destaque);transform-origin:100% 0;transition:transform .7s cubic-bezier(.7,0,.15,1) calc(var(--o)*90ms)}.fotos__grade>div:nth-child(even)::after{background:var(--sobre)}.fotos__grade>div.visto::after{transform:scaleX(0)}
+.denovo{position:relative;background:none;border:0;padding:0;min-height:44px;margin-top:6px;text-decoration:underline;text-underline-offset:4px;font-weight:650}
+@media (max-width:860px){.montagem h2,.montagem .passos{z-index:2}.selo{width:104px;height:104px;right:0;top:-34px;font-size:.78rem}.selo b{font-size:1.2rem}.passos li.ativo h3{transform:scale(1.25)}.vitrine img{border-radius:24px}.denovo{margin-top:2px}}

@@ -4,6 +4,8 @@
    Prévia que não está na lista não expira. */
 (function () {
   var VALIDADE = {
+    // Foster's Burger (modelo motion), envio 31/12
+    "fosters-burger": "2027-01-03T12:00:00-03:00",
     // Sōdai Sushi, versão com fotos: fechada a pedido do Victor em 31/12 (a versão motion continua no ar)
     "sodai-sushi": "2026-12-31T01:50:00-03:00",
     // Bonita Layssa Laner (Ceilândia), envio adiado, previsto 02/01
