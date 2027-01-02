@@ -77,7 +77,7 @@
     "tauanne-lash": "2027-01-05T12:00:00-03:00",
     "arizon-barbearia": "2027-01-05T12:00:00-03:00",
     "salao-da-leude": "2027-01-05T12:00:00-03:00",
-    "nobrega-solucoes-automotivas": "2027-01-05T12:00:00-03:00",
+    "nobrega-solucoes-automotivas": "2027-01-08T12:00:00-03:00",
     "rodrigues-auto-center": "2027-01-05T12:00:00-03:00",
     "otica-generica-express": "2026-12-31T12:00:00-03:00", // envio a decidir pelo Victor (28/12)
     "oticas-komfort-taguatinga": "2026-12-31T12:00:00-03:00", // envio 28/12 de manhã
